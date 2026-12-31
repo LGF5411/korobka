@@ -1171,7 +1171,7 @@
    "version": "5.133.2",
    "publisher": "Яндекс Музыка",
    "arch": {
-    "x64": null
+    "x64": 108798904
    },
    "icon": "icons/yandex-music.webp"
   },
@@ -2270,7 +2270,7 @@
    "version": "6.38.0.7290",
    "publisher": "Softdeluxe",
    "arch": {
-    "x64": null
+    "x64": 54556344
    },
    "icon": "icons/softdeluxe-freedownloadmanager.webp"
   },
@@ -2278,9 +2278,9 @@
    "version": "2.0",
    "publisher": "AppWork GmbH",
    "arch": {
-    "x64": null,
-    "x86": null,
-    "arm64": null
+    "x64": 30903880,
+    "x86": 31156296,
+    "arm64": 74030152
    },
    "icon": "icons/appwork-jdownloader.webp"
   },
@@ -2525,7 +2525,7 @@
    "version": "6.0.6.633",
    "publisher": "BleachBit",
    "arch": {
-    "x86": null
+    "x86": 15140856
    },
    "icon": "icons/bleachbit-bleachbit.webp"
   },
