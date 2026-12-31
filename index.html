@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Коробка: программы для Windows одной командой winget</title>
+<meta name="description" content="Каталог программ для Windows с версиями и размерами. Отметьте нужное или возьмите готовый набор и получите одну команду winget install.">
+<meta property="og:title" content="Коробка: программы для Windows одной командой">
+<meta property="og:description" content="Каталог программ, готовые наборы и одна команда winget, которая всё установит.">
+<meta name="theme-color" content="#ffc400">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/sofia-sans-extra-condensed-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/sofia-sans-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="catalog/catalog.json" as="fetch" crossorigin>
+<link rel="preload" href="data/apps.json" as="fetch" crossorigin>
+<script src="js/theme.js"></script>
+<link rel="stylesheet" href="css/site.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#search">К поиску программ</a>
+
+<div class="layout">
+  <nav class="rail" aria-label="Категории">
+    <a class="logo" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 10 16 4l13 6v13l-13 6-13-6z" fill="#ffc400"/><path d="M3 10l13 6 13-6M16 16v13" fill="none" stroke="#16191c" stroke-width="2.2" stroke-linejoin="round"/></svg>Коробка</a>
+    <ul id="rail"></ul>
+  </nav>
+
+  <main id="main">
+    <header class="intro">
+      <div class="intro-text">
+        <a class="logo logo-top" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 10 16 4l13 6v13l-13 6-13-6z" fill="#ffc400"/><path d="M3 10l13 6 13-6M16 16v13" fill="none" stroke="#16191c" stroke-width="2.2" stroke-linejoin="round"/></svg>Коробка</a>
+        <h1>Отметьте программы, заберите одну команду</h1>
+        <p>Вставьте её в Терминал, и Windows сама скачает и поставит всё через winget. Он уже встроен в Windows 10 и 11.</p>
+      </div>
+      <button type="button" class="plain" id="theme"></button>
+    </header>
+
+    <div class="finder" role="search">
+      <label class="search">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>
+        <span class="sr">Найти программу</span>
+        <input id="search" type="search" placeholder="Найти программу" autocomplete="off" spellcheck="false">
+      </label>
+      <label class="field jump"><span>Категория</span><select id="jump" aria-label="Категория"></select></label>
+      <label class="field"><span>Windows</span>
+        <select id="system" aria-label="Разрядность Windows">
+          <option value="x64">64-разрядная</option>
+          <option value="x86">32-разрядная</option>
+          <option value="arm64">ARM64</option>
+        </select>
+      </label>
+    </div>
+
+    <p class="status sr" id="found" role="status"></p>
+    <section id="packs" class="packs" hidden aria-labelledby="packs-title">
+      <div class="head"><h2 id="packs-title">Готовые наборы</h2><p>Добавьте набор целиком, потом уберите из него лишнее.</p></div>
+      <div class="pack-grid" id="pack-grid"></div>
+    </section>
+    <div id="catalog"></div>
+    <noscript><p class="loading">Сайту нужен JavaScript: он собирает команду прямо в браузере. Включите его для этой страницы.</p></noscript>
+    <section id="more" class="cat" hidden aria-labelledby="more-title">
+      <div class="head"><h2 id="more-title">Ещё в winget</h2><p>Пакеты не из каталога. Проверьте, что ID принадлежит нужному издателю и подходит вашей Windows.</p></div>
+      <ul class="apps more" id="more-list"></ul>
+      <button type="button" class="soft" id="more-next" hidden>Показать ещё</button>
+    </section>
+    <div id="nothing" class="nothing" hidden></div>
+    <footer id="footer"></footer>
+  </main>
+
+  <aside class="box" id="box" aria-label="Коробка с выбранными программами">
+    <button type="button" class="box-bar" id="box-bar" aria-expanded="false" aria-controls="box-body">
+      <span id="bar-text">Коробка пуста</span><span class="bar-action" id="bar-action">Открыть</span>
+    </button>
+    <div class="box-body" id="box-body">
+      <div class="weight">
+        <p id="weight" class="weight-value">0 МБ</p>
+        <div class="weight-side">
+          <p id="count"></p>
+          <button type="button" class="link" id="clear" hidden>Очистить</button>
+        </div>
+      </div>
+      <div class="crate" id="crate"></div>
+      <p class="hint" id="hint"></p>
+      <details class="fold" id="list-fold" hidden><summary>Показать списком</summary><ul class="picked" id="picked"></ul></details>
+
+      <div class="label" id="label">
+        <div class="label-top">
+          <fieldset class="shell"><legend class="sr">Где запускать</legend>
+            <label><input type="radio" name="shell" value="powershell" checked><span>PowerShell</span></label>
+            <label><input type="radio" name="shell" value="cmd"><span>cmd</span></label>
+          </fieldset>
+        </div>
+        <pre id="command" tabindex="0" aria-label="Команда для установки"></pre>
+        <p id="too-long" class="too-long" role="status" hidden>Для cmd команда слишком длинная. Переключитесь на PowerShell или скачайте файл .cmd.</p>
+        <div id="user-part" hidden>
+          <p id="user-note"></p>
+          <pre id="user-command" tabindex="0" aria-label="Команда без прав администратора"></pre>
+          <button type="button" class="soft small" id="copy-user">Скопировать вторую команду</button>
+        </div>
+      </div>
+
+      <button type="button" class="main-action" id="copy" disabled>Скопировать команду</button>
+      <div class="actions">
+        <button type="button" class="ghost" id="download" disabled>Скачать файл .cmd</button>
+        <button type="button" class="ghost" id="share" disabled>Ссылка на набор</button>
+      </div>
+
+      <details class="fold"><summary>Параметры команды</summary>
+        <label class="opt"><input type="checkbox" data-opt="silent"><span>Без окон установщиков <small>программы ставятся с настройками по умолчанию</small></span></label>
+        <label class="opt"><input type="checkbox" data-opt="agree"><span>Принимать лицензии автоматически <small>иначе winget спросит о каждой</small></span></label>
+        <label class="opt"><input type="checkbox" data-opt="noUpgrade"><span>Не обновлять то, что уже стоит <small>по умолчанию winget поставит свежую версию</small></span></label>
+        <label class="opt"><input type="checkbox" data-opt="single"><span>Всё одним вызовом winget <small>короче, но если одна программа не подойдёт, не поставится ни одна; нужен winget 1.5 или новее</small></span></label>
+      </details>
+      <details class="fold" id="howto"><summary>Как запустить</summary>
+        <ol>
+          <li>Нажмите правой кнопкой на «Пуск» и выберите «Терминал (администратор)» или «Windows PowerShell (администратор)».</li>
+          <li>Вставьте команду: Ctrl+V или правая кнопка мыши.</li>
+          <li>Нажмите Enter и подождите. Окно покажет, что уже установлено.</li>
+        </ol>
+        <p>Если Windows не знает команду winget, обновите «Установщик приложения» в <a href="https://apps.microsoft.com/detail/9NBLGGH4NNS1" target="_blank" rel="noopener">Microsoft Store</a>.</p>
+        <p>Файл .cmd делает то же самое двойным щелчком: сам попросит права и в конце назовёт программы, которые не установились.</p>
+      </details>
+    </div>
+  </aside>
+</div>
+
+<div class="toast" id="toast" role="status" hidden><span></span><button type="button" hidden></button></div>
+</body>
+</html>

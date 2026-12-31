@@ -1,0 +1,76 @@
+name: Сайт
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '20 4 * * *' # каждый день: свежие версии и размеры
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  # Запускается и после push: поправили каталог — версии, размеры и иконки соберутся здесь.
+  update:
+    name: Обновить версии и размеры
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run update
+      - run: npm run check
+      - name: Сохранить изменения
+        run: |
+          git add data icons
+          if git diff --cached --quiet; then echo 'Изменений нет'; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Обновлены версии и размеры программ'
+          git pull --rebase # за это время в main мог появиться новый коммит
+          git push
+
+  deploy:
+    name: Опубликовать
+    needs: update
+    # Свои правки публикуем, даже если источник версий сейчас недоступен.
+    if: ${{ !cancelled() && (needs.update.result == 'success' || github.event_name == 'push') }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }} # с коммитом, который только что сделал update
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run check
+      - name: Собрать файлы сайта
+        run: |
+          mkdir _site
+          cp -r index.html favicon.svg css js fonts icons catalog data _site/
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v5

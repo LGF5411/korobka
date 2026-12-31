@@ -1,0 +1,3729 @@
+{
+  "categories": [
+    {
+      "slug": "runtimes",
+      "name": "Системные компоненты",
+      "group": "base",
+      "apps": [
+        {
+          "id": "vcredist-v14",
+          "name": "Visual C++ 2015–2026",
+          "desc": "Библиотеки C++ для большинства новых программ и игр",
+          "search": "вижуал редистрибутив vcredist 2017 2019 2022",
+          "source": "winget",
+          "variants": {
+            "x64": "Microsoft.VCRedist.2015+.x64",
+            "x86": "Microsoft.VCRedist.2015+.x86",
+            "arm64": "Microsoft.VCRedist.2015+.arm64"
+          }
+        },
+        {
+          "id": "vcredist-2013",
+          "name": "Visual C++ 2013",
+          "desc": "Библиотеки C++ для программ, собранных в Visual Studio 2013",
+          "search": "вижуал редистрибутив vcredist msvcr120 msvcp120",
+          "source": "winget",
+          "variants": {
+            "x64": "Microsoft.VCRedist.2013.x64",
+            "x86": "Microsoft.VCRedist.2013.x86"
+          }
+        },
+        {
+          "id": "vcredist-2012",
+          "name": "Visual C++ 2012",
+          "desc": "Библиотеки C++ для программ, собранных в Visual Studio 2012",
+          "search": "вижуал редистрибутив vcredist msvcr110 msvcp110",
+          "source": "winget",
+          "variants": {
+            "x64": "Microsoft.VCRedist.2012.x64",
+            "x86": "Microsoft.VCRedist.2012.x86"
+          }
+        },
+        {
+          "id": "vcredist-2010",
+          "name": "Visual C++ 2010",
+          "desc": "Библиотеки C++ для программ, собранных в Visual Studio 2010",
+          "search": "вижуал редистрибутив vcredist msvcr100 msvcp100",
+          "source": "winget",
+          "variants": {
+            "x64": "Microsoft.VCRedist.2010.x64",
+            "x86": "Microsoft.VCRedist.2010.x86"
+          }
+        },
+        {
+          "id": "vcredist-2008",
+          "name": "Visual C++ 2008",
+          "desc": "Библиотеки C++ для старых программ и игр 2008–2010 годов",
+          "search": "вижуал редистрибутив vcredist msvcr90",
+          "source": "winget",
+          "variants": {
+            "x64": "Microsoft.VCRedist.2008.x64",
+            "x86": "Microsoft.VCRedist.2008.x86"
+          }
+        },
+        {
+          "id": "vcredist-2005",
+          "name": "Visual C++ 2005",
+          "desc": "Библиотеки C++ для старых программ и игр 2005–2008 годов",
+          "search": "вижуал редистрибутив vcredist msvcr80",
+          "source": "winget",
+          "variants": {
+            "x64": "Microsoft.VCRedist.2005.x64",
+            "x86": "Microsoft.VCRedist.2005.x86"
+          }
+        },
+        {
+          "id": "Microsoft.DirectX",
+          "name": "DirectX",
+          "desc": "Старые библиотеки DirectX 9–11 для игр: d3dx9, XInput, XAudio",
+          "search": "директикс дайрект d3dx9_43 xinput1_3",
+          "source": "winget",
+          "web": true,
+          "installerType": "exe",
+          "force": true
+        },
+        {
+          "id": "Microsoft.DotNet.DesktopRuntime.10",
+          "name": ".NET Desktop Runtime 10",
+          "desc": "Для программ на .NET 10, поддержка до ноября 2028 (LTS)",
+          "search": "дотнет нет рантайм десктоп",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.DotNet.DesktopRuntime.8",
+          "name": ".NET Desktop Runtime 8",
+          "desc": "Нужен многим программам; поддержка кончилась в ноябре 2026",
+          "search": "дотнет нет рантайм десктоп",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.DotNet.DesktopRuntime.6",
+          "name": ".NET Desktop Runtime 6",
+          "desc": "Для старых программ на .NET 6; без поддержки с 2024 года",
+          "search": "дотнет нет рантайм десктоп",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.DotNet.DesktopRuntime.9",
+          "name": ".NET Desktop Runtime 9",
+          "desc": "Для программ на .NET 9; поддержка кончилась в ноябре 2026",
+          "search": "дотнет нет рантайм десктоп",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.DotNet.DesktopRuntime.7",
+          "name": ".NET Desktop Runtime 7",
+          "desc": "Для старых программ на .NET 7; без поддержки с 2024 года",
+          "search": "дотнет нет рантайм десктоп",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.DotNet.DesktopRuntime.11",
+          "name": ".NET Desktop Runtime 11",
+          "desc": "Для новых программ на .NET 11, поддержка до ноября 2028",
+          "search": "дотнет нет рантайм десктоп",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.DotNet.DesktopRuntime.5",
+          "name": ".NET Desktop Runtime 5",
+          "desc": "Для старых программ на .NET 5; без поддержки с 2022 года",
+          "search": "дотнет нет рантайм десктоп",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.DotNet.DesktopRuntime.3_1",
+          "name": ".NET Desktop Runtime 3.1",
+          "desc": "Для старых программ на .NET Core 3.1; без поддержки с 2022",
+          "search": "дотнет кор рантайм десктоп",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.DotNet.Framework.Runtime",
+          "name": ".NET Framework 4.8.1",
+          "desc": "Для обычных программ Windows; в Windows 11 уже встроен",
+          "search": "дотнет нет фреймворк netfx",
+          "source": "winget"
+        },
+        {
+          "id": "CreativeTechnology.OpenAL",
+          "name": "OpenAL",
+          "desc": "Объёмный звук в играх, исправляет ошибку «нет OpenAL32.dll»",
+          "search": "опенал аудио oalinst creative",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.XNARedist",
+          "name": "XNA Framework 4.0",
+          "desc": "Для инди-игр на XNA 4.0, например Terraria",
+          "search": "хна фреймворк террария stardew",
+          "source": "winget"
+        },
+        {
+          "id": "Nvidia.PhysX",
+          "name": "NVIDIA PhysX",
+          "desc": "Физика в играх на движке NVIDIA PhysX",
+          "search": "физикс нвидиа physxloader",
+          "source": "winget"
+        },
+        {
+          "id": "Nvidia.PhysXLegacy",
+          "name": "NVIDIA PhysX Legacy",
+          "desc": "Для игр с PhysX, вышедших до 2008 года",
+          "search": "физикс нвидиа старый physxloader",
+          "source": "winget"
+        },
+        {
+          "id": "KhronosGroup.VulkanRT",
+          "name": "Vulkan Runtime",
+          "desc": "Загрузчик Vulkan, если его не поставил драйвер видеокарты",
+          "search": "вулкан рантайм vulkan-1.dll графика",
+          "source": "winget"
+        },
+        {
+          "id": "Oracle.JavaRuntimeEnvironment",
+          "name": "Java 8 (Oracle)",
+          "desc": "Java с java.com; бесплатна только для личного использования",
+          "search": "джава ява jre оракл",
+          "source": "winget"
+        },
+        {
+          "id": "EclipseAdoptium.Temurin.8.JRE",
+          "name": "Temurin JRE 8",
+          "desc": "Открытая замена Oracle Java 8, подходит и для организаций",
+          "search": "джава ява openjdk adoptium темурин",
+          "source": "winget"
+        },
+        {
+          "id": "EclipseAdoptium.Temurin.21.JRE",
+          "name": "Temurin JRE 21",
+          "desc": "Открытая Java 21, нужна Minecraft 1.20.5–1.21",
+          "search": "джава ява openjdk adoptium майнкрафт",
+          "source": "winget"
+        },
+        {
+          "id": "EclipseAdoptium.Temurin.17.JRE",
+          "name": "Temurin JRE 17",
+          "desc": "Открытая Java 17, нужна Minecraft 1.18–1.20.4",
+          "search": "джава ява openjdk adoptium майнкрафт",
+          "source": "winget"
+        },
+        {
+          "id": "EclipseAdoptium.Temurin.25.JRE",
+          "name": "Temurin JRE 25",
+          "desc": "Открытая Java 25, нужна Minecraft 26.1 и новее",
+          "search": "джава ява openjdk adoptium майнкрафт",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.EdgeWebView2Runtime",
+          "name": "WebView2 Runtime",
+          "desc": "Показывает веб-страницы внутри программ; в Windows 11 есть",
+          "search": "вебвью эдж edge рантайм",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.VSTOR",
+          "name": "VSTO Runtime",
+          "desc": "Для надстроек Word, Excel и Outlook на базе .NET",
+          "search": "офис office visual studio tools vstor",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.WindowsAppRuntime.1.8",
+          "name": "Windows App Runtime 1.8",
+          "desc": "Для программ на WinUI 3 и Windows App SDK 1.8",
+          "search": "виндовс рантайм winappsdk винюай",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.DotNet.AspNetCore.10",
+          "name": "ASP.NET Core Runtime 10",
+          "desc": "Для веб-серверов на .NET 10; нужен ещё .NET Runtime",
+          "search": "асп дотнет кор aspnet сайт",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.DotNet.AspNetCore.8",
+          "name": "ASP.NET Core Runtime 8",
+          "desc": "Для веб-серверов на .NET 8; поддержка кончилась в ноябре 2026",
+          "search": "асп дотнет кор aspnet сайт",
+          "source": "winget"
+        },
+        {
+          "id": "9MVZQVXJBQ9V",
+          "name": "AV1 Video Extension",
+          "desc": "Видео AV1 в стандартных приложениях Windows",
+          "search": "кодек ав1 расширение",
+          "source": "msstore"
+        },
+        {
+          "id": "9PMMSR1CGPWG",
+          "name": "HEIF Image Extension",
+          "desc": "Фото HEIF и AVIF в Windows; для HEIC нужен ещё платный HEVC",
+          "search": "кодек айфон iphone снимки расширение",
+          "source": "msstore"
+        },
+        {
+          "id": "ViGEm.ViGEmBus",
+          "name": "ViGEmBus",
+          "desc": "Драйвер виртуального геймпада для DS4Windows и Sunshine",
+          "search": "вигем джойстик контроллер dualshock dualsense",
+          "source": "winget"
+        },
+        {
+          "id": "WinFsp.WinFsp",
+          "name": "WinFsp",
+          "desc": "Подключает облака и SSH как диски: rclone, SSHFS, Cryptomator",
+          "search": "винфсп fuse файловая система монтирование",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.AccessDatabaseEngine.2016",
+          "name": "Access Database Engine 2016",
+          "desc": "Чтение файлов Access и Excel из других программ",
+          "search": "аксесс эксель ace oledb accdb",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "browsers",
+      "name": "Браузеры",
+      "group": "daily",
+      "apps": [
+        {
+          "id": "Google.Chrome",
+          "name": "Google Chrome",
+          "desc": "Браузер Google с синхронизацией через аккаунт",
+          "search": "хром хроме гугл интернет",
+          "source": "winget"
+        },
+        {
+          "id": "Yandex.Browser",
+          "name": "Яндекс Браузер",
+          "desc": "Алиса, перевод страниц и видео, сервисы Яндекса",
+          "search": "yandex browser янднекс интернет",
+          "source": "winget"
+        },
+        {
+          "id": "Mozilla.Firefox.ru",
+          "name": "Firefox",
+          "desc": "Браузер Mozilla на своём движке, русская версия",
+          "search": "фаерфокс файрфокс мозила лиса",
+          "source": "winget"
+        },
+        {
+          "id": "Opera.Opera",
+          "name": "Opera",
+          "desc": "Браузер с панелью мессенджеров и встроенным VPN",
+          "search": "опера впн интернет",
+          "source": "winget"
+        },
+        {
+          "id": "Opera.OperaGX",
+          "name": "Opera GX",
+          "desc": "Opera для игроков: лимиты на память, процессор и сеть",
+          "search": "опера гх игровой геймерский браузер",
+          "source": "winget"
+        },
+        {
+          "id": "Brave.Brave",
+          "name": "Brave",
+          "desc": "Chromium с блокировкой рекламы и трекеров из коробки",
+          "search": "брейв браузер адблок приватный",
+          "source": "winget"
+        },
+        {
+          "id": "Vivaldi.Vivaldi",
+          "name": "Vivaldi",
+          "desc": "Тонкая настройка вкладок, панелей и жестов мыши",
+          "search": "вивальди браузер интернет",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.Edge",
+          "name": "Microsoft Edge",
+          "desc": "Браузер Microsoft, обычно уже есть в Windows",
+          "search": "эдж едж майкрософт",
+          "source": "winget"
+        },
+        {
+          "id": "TorProject.TorBrowser",
+          "name": "Tor Browser",
+          "desc": "Выход в интернет через сеть Tor, скрывает IP-адрес",
+          "search": "тор браузер анонимный onion",
+          "source": "winget"
+        },
+        {
+          "id": "Zen-Team.Zen-Browser",
+          "name": "Zen Browser",
+          "desc": "На базе Firefox: вертикальные вкладки и рабочие области",
+          "search": "зен дзен браузер arc",
+          "source": "winget"
+        },
+        {
+          "id": "LibreWolf.LibreWolf",
+          "name": "LibreWolf",
+          "desc": "Firefox без телеметрии, с жёсткими настройками приватности",
+          "search": "либревольф либреволф браузер",
+          "source": "winget"
+        },
+        {
+          "id": "CryptoPro.Chromium-Gost",
+          "name": "Chromium-Gost",
+          "desc": "Chromium с шифрованием ГОСТ для госсайтов и ЭЦП",
+          "search": "криптопро госуслуги хромиум подпись браузер",
+          "source": "winget"
+        },
+        {
+          "id": "Waterfox.Waterfox",
+          "name": "Waterfox",
+          "desc": "Форк Firefox с отключённой телеметрией",
+          "search": "ватерфокс вотерфокс браузер",
+          "source": "winget"
+        },
+        {
+          "id": "eloston.ungoogled-chromium",
+          "name": "ungoogled-chromium",
+          "desc": "Chromium без сервисов и запросов к Google",
+          "search": "хромиум хром гугл браузер приватный",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "chat",
+      "name": "Общение",
+      "group": "daily",
+      "apps": [
+        {
+          "id": "Telegram.TelegramDesktop",
+          "name": "Telegram",
+          "desc": "Мессенджер с каналами, группами и облачной историей",
+          "search": "телеграм телеграмм телега тг",
+          "source": "winget"
+        },
+        {
+          "id": "9NKSQGP7F2NH",
+          "name": "WhatsApp",
+          "desc": "Переписка и звонки, привязка к телефону",
+          "search": "вотсап ватсап вацап мессенджер",
+          "source": "msstore"
+        },
+        {
+          "id": "CommunicationPlatform.MAX",
+          "name": "MAX",
+          "desc": "Мессенджер от VK: чаты, звонки, каналы, мини-приложения",
+          "search": "макс вк национальный",
+          "source": "winget"
+        },
+        {
+          "id": "discord",
+          "name": "Discord",
+          "desc": "Голосовые каналы и серверы сообществ, показ экрана",
+          "search": "дискорд дс голосовой чат игровой",
+          "source": "winget",
+          "variants": {
+            "x64": "Discord.Discord",
+            "arm64": "Discord.Discord.arm64"
+          }
+        },
+        {
+          "id": "Zoom.Zoom",
+          "name": "Zoom",
+          "desc": "Видеовстречи по ссылке, бесплатно до 40 минут",
+          "search": "зум конференция созвон видеосвязь",
+          "source": "winget"
+        },
+        {
+          "id": "Rakuten.Viber",
+          "name": "Viber",
+          "desc": "Мессенджер с привязкой к номеру телефона, есть звонки",
+          "search": "вайбер вибер",
+          "source": "winget"
+        },
+        {
+          "id": "OpenWhisperSystems.Signal",
+          "name": "Signal",
+          "desc": "Мессенджер со сквозным шифрованием и открытым кодом",
+          "search": "сигнал приватный защищённый",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.Teams",
+          "name": "Microsoft Teams",
+          "desc": "Рабочие чаты и видеовстречи, связан с Microsoft 365",
+          "search": "тимс майкрософт конференция созвон",
+          "source": "winget"
+        },
+        {
+          "id": "SlackTechnologies.Slack",
+          "name": "Slack",
+          "desc": "Рабочие каналы и треды, интеграции с сервисами",
+          "search": "слак корпоративный мессенджер чат команда",
+          "source": "winget"
+        },
+        {
+          "id": "TeamSpeakSystems.TeamSpeakClient",
+          "name": "TeamSpeak 3",
+          "desc": "Голосовая связь для игр на отдельных серверах",
+          "search": "тимспик тс3 ts3 голосовой чат",
+          "source": "winget"
+        },
+        {
+          "id": "TrueConf.TrueConf",
+          "name": "TrueConf",
+          "desc": "Российская видеосвязь, работает и в локальной сети",
+          "search": "труконф конференция совещание созвон",
+          "source": "winget"
+        },
+        {
+          "id": "Element.Element",
+          "name": "Element",
+          "desc": "Клиент сети Matrix: шифрование, можно свой сервер",
+          "search": "элемент матрикс мессенджер riot",
+          "source": "winget"
+        },
+        {
+          "id": "Mattermost.MattermostDesktop",
+          "name": "Mattermost",
+          "desc": "Рабочий чат на своём сервере, аналог Slack",
+          "search": "маттермост корпоративный мессенджер команда",
+          "source": "winget"
+        },
+        {
+          "id": "Jitsi.Meet",
+          "name": "Jitsi Meet",
+          "desc": "Видеосвязь с открытым кодом, можно на своём сервере",
+          "search": "джитси конференция созвон видеозвонки",
+          "source": "winget"
+        },
+        {
+          "id": "Mumble.Mumble.Client",
+          "name": "Mumble",
+          "desc": "Голосовая связь с малой задержкой, открытый код",
+          "search": "мамбл голосовой чат игры",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "mail",
+      "name": "Почта и календарь",
+      "group": "daily",
+      "apps": [
+        {
+          "id": "Mozilla.Thunderbird.ru",
+          "name": "Thunderbird",
+          "desc": "Почта, календарь и RSS от Mozilla, русская версия",
+          "search": "тандерберд сандерберд мозила imap клиент",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.Outlook",
+          "name": "Outlook",
+          "desc": "Новый Outlook для Windows: почта и календарь Microsoft",
+          "search": "аутлук оутлук майкрософт",
+          "source": "winget"
+        },
+        {
+          "id": "eMClient.eMClient",
+          "name": "eM Client",
+          "desc": "Почта, календарь, контакты и задачи в одном окне",
+          "search": "ем клиент почтовый imap gmail",
+          "source": "winget"
+        },
+        {
+          "id": "Foundry376.Mailspring",
+          "name": "Mailspring",
+          "desc": "Почтовый клиент: все ящики в одном списке писем",
+          "search": "мейлспринг почта imap gmail",
+          "source": "winget"
+        },
+        {
+          "id": "Proton.ProtonMail",
+          "name": "Proton Mail",
+          "desc": "Почта со сквозным шифрованием, нужен аккаунт Proton",
+          "search": "протон мейл защищённая email",
+          "source": "winget"
+        },
+        {
+          "id": "Notion.NotionCalendar",
+          "name": "Notion Calendar",
+          "desc": "Календарь: события Google и базы Notion вместе",
+          "search": "ноушен нотион расписание встречи cron",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "office",
+      "name": "Офис и PDF",
+      "group": "daily",
+      "apps": [
+        {
+          "id": "Microsoft.Office",
+          "name": "Microsoft 365",
+          "desc": "Word, Excel, PowerPoint по подписке; удаляет старый MSI-Office",
+          "search": "майкрософт офис ворд эксель office",
+          "source": "winget",
+          "web": true
+        },
+        {
+          "id": "TheDocumentFoundation.LibreOffice",
+          "name": "LibreOffice",
+          "desc": "Бесплатный офис: тексты, таблицы, презентации, базы",
+          "search": "либреофис либра ворд эксель",
+          "source": "winget"
+        },
+        {
+          "id": "ONLYOFFICE.DesktopEditors",
+          "name": "ONLYOFFICE",
+          "desc": "Бесплатный офис, точнее держит вёрстку DOCX и XLSX",
+          "search": "онлиофис ворд эксель таблицы презентации",
+          "source": "winget"
+        },
+        {
+          "id": "acrobat-reader",
+          "name": "Adobe Acrobat Reader",
+          "desc": "Просмотр, печать и подпись PDF от создателей формата",
+          "search": "адобе акробат ридер пдф",
+          "source": "winget",
+          "variants": {
+            "x64": "Adobe.Acrobat.Reader.64-bit",
+            "x86": "Adobe.Acrobat.Reader.32-bit"
+          }
+        },
+        {
+          "id": "SumatraPDF.SumatraPDF",
+          "name": "SumatraPDF",
+          "desc": "Просмотр PDF, DjVu, EPUB, FB2 и CHM, открытый код",
+          "search": "суматра пдф дежавю читалка",
+          "source": "winget"
+        },
+        {
+          "id": "Kingsoft.WPSOffice",
+          "name": "WPS Office",
+          "desc": "Офис с интерфейсом как у Microsoft; есть реклама и подписка",
+          "search": "впс kingsoft ворд эксель",
+          "source": "winget"
+        },
+        {
+          "id": "geeksoftwareGmbH.PDF24Creator",
+          "name": "PDF24 Creator",
+          "desc": "Набор для PDF: склейка, сжатие, конвертация, принтер в PDF",
+          "search": "пдф24 объединить сжать виртуальный",
+          "source": "winget"
+        },
+        {
+          "id": "Foxit.FoxitReader",
+          "name": "Foxit PDF Reader",
+          "desc": "Просмотр PDF с пометками, формами и подписью",
+          "search": "фоксит ридер пдф",
+          "source": "winget"
+        },
+        {
+          "id": "TrackerSoftware.PDF-XChangeEditor",
+          "name": "PDF-XChange Editor",
+          "desc": "Правка текста в PDF, пометки, OCR; часть функций платная",
+          "search": "пдф редактор распознавание иксчендж",
+          "source": "winget"
+        },
+        {
+          "id": "PDFgear.PDFgear",
+          "name": "PDFgear",
+          "desc": "Бесплатная правка, конвертация и подпись PDF",
+          "search": "пдф гир редактор конвертер",
+          "source": "winget"
+        },
+        {
+          "id": "Cyanfish.NAPS2",
+          "name": "NAPS2",
+          "desc": "Сканирование в PDF с распознаванием текста",
+          "search": "сканер напс документы ocr",
+          "source": "winget"
+        },
+        {
+          "id": "PDFsam.PDFsam",
+          "name": "PDFsam Basic",
+          "desc": "Разделить, склеить и повернуть PDF целыми файлами",
+          "search": "пдф сам объединить разрезать",
+          "source": "winget"
+        },
+        {
+          "id": "PDFArranger.PDFArranger",
+          "name": "PDF Arranger",
+          "desc": "Страницы PDF мышью: переставить, удалить, обрезать",
+          "search": "пдф порядок листов объединить",
+          "source": "winget"
+        },
+        {
+          "id": "SoftMaker.FreeOffice.2024",
+          "name": "FreeOffice",
+          "desc": "Офис из трёх программ: тексты, таблицы, презентации",
+          "search": "фриофис softmaker ворд эксель",
+          "source": "winget"
+        },
+        {
+          "id": "KDE.Okular",
+          "name": "Okular",
+          "desc": "Просмотр PDF, DjVu, EPUB и комиксов от KDE, с пометками",
+          "search": "окуляр читалка пдф",
+          "source": "winget"
+        },
+        {
+          "id": "StirlingTools.StirlingPDF",
+          "name": "Stirling PDF",
+          "desc": "Десятки операций с PDF, работает локально",
+          "search": "стирлинг пдф конвертер объединить ocr",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.PowerBI",
+          "name": "Power BI",
+          "desc": "Отчёты и диаграммы по данным из Excel, баз и сервисов",
+          "search": "повер би аналитика дашборд bi",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "notes",
+      "name": "Заметки и планы",
+      "group": "daily",
+      "apps": [
+        {
+          "id": "Obsidian.Obsidian",
+          "name": "Obsidian",
+          "desc": "Заметки в файлах Markdown на диске, со связями между ними",
+          "search": "обсидиан база знаний zettelkasten",
+          "source": "winget"
+        },
+        {
+          "id": "Notion.Notion",
+          "name": "Notion",
+          "desc": "Заметки, базы данных и задачи в облаке, для себя и команды",
+          "search": "ноушен вики планер",
+          "source": "winget"
+        },
+        {
+          "id": "XPFFZHVGQWWLHB",
+          "name": "OneNote",
+          "desc": "Блокноты с рукописным вводом и синхронизацией от Microsoft",
+          "search": "ваннот записная книжка заметки",
+          "source": "msstore",
+          "web": true
+        },
+        {
+          "id": "Doist.Todoist",
+          "name": "Todoist",
+          "desc": "Список дел с проектами, метками и повторами",
+          "search": "тудуист задачи планировщик",
+          "source": "winget"
+        },
+        {
+          "id": "9NBLGGH5R558",
+          "name": "Microsoft To Do",
+          "desc": "Простые списки дел, связаны с задачами Outlook",
+          "search": "туду напоминания планировщик майкрософт",
+          "source": "msstore"
+        },
+        {
+          "id": "Appest.TickTick",
+          "name": "TickTick",
+          "desc": "Задачи, календарь, привычки и помодоро в одном окне",
+          "search": "тиктик список дел планировщик",
+          "source": "winget"
+        },
+        {
+          "id": "Evernote.Evernote",
+          "name": "Evernote",
+          "desc": "Облачные заметки с вырезками страниц и поиском по фото",
+          "search": "эверноут блокнот клиппер",
+          "source": "winget"
+        },
+        {
+          "id": "Joplin.Joplin",
+          "name": "Joplin",
+          "desc": "Заметки с открытым кодом, синхронизация через своё облако",
+          "search": "джоплин markdown блокнот",
+          "source": "winget"
+        },
+        {
+          "id": "Xmind.Xmind",
+          "name": "Xmind",
+          "desc": "Интеллект-карты и схемы идей",
+          "search": "иксмайнд майндмап ментальные mindmap",
+          "source": "winget"
+        },
+        {
+          "id": "Logseq.Logseq",
+          "name": "Logseq",
+          "desc": "Заметки-списки по дням со ссылками, хранятся на диске",
+          "search": "логсек база знаний outliner",
+          "source": "winget"
+        },
+        {
+          "id": "AnyAssociation.Anytype",
+          "name": "Anytype",
+          "desc": "Замена Notion с шифрованием, работает без сети",
+          "search": "энитайп заметки база знаний",
+          "source": "winget"
+        },
+        {
+          "id": "Automattic.Simplenote",
+          "name": "Simplenote",
+          "desc": "Текстовые заметки без оформления, с синхронизацией",
+          "search": "симплноут блокнот automattic",
+          "source": "winget"
+        },
+        {
+          "id": "JohannesMillan.superProductivity",
+          "name": "Super Productivity",
+          "desc": "Задачи с учётом времени и таймером помодоро, без аккаунта",
+          "search": "трекер планировщик todo jira",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "reading",
+      "name": "Книги и учёба",
+      "group": "daily",
+      "apps": [
+        {
+          "id": "calibre.calibre",
+          "name": "calibre",
+          "desc": "Библиотека электронных книг и конвертер форматов",
+          "search": "калибре читалка epub fb2 mobi",
+          "source": "winget"
+        },
+        {
+          "id": "Anki.Anki",
+          "name": "Anki",
+          "desc": "Карточки для запоминания с интервальным повторением",
+          "search": "анки флешкарты слова языки",
+          "source": "winget"
+        },
+        {
+          "id": "DeepL.DeepL",
+          "name": "DeepL",
+          "desc": "Перевод выделенного текста и документов горячей клавишей",
+          "search": "дипл переводчик английский translate",
+          "source": "winget",
+          "web": true
+        },
+        {
+          "id": "DigitalScholar.Zotero",
+          "name": "Zotero",
+          "desc": "Сбор источников и оформление списка литературы",
+          "search": "зотеро библиография ссылки диплом",
+          "source": "winget"
+        },
+        {
+          "id": "GeoGebra.Classic",
+          "name": "GeoGebra Classic",
+          "desc": "Геометрия, графики, алгебра и таблицы для школы и вуза",
+          "search": "геогебра математика функции чертёж",
+          "source": "winget"
+        },
+        {
+          "id": "9PMZ94127M4G",
+          "name": "FBReader",
+          "desc": "Читалка FB2, EPUB и MOBI с сетевыми каталогами",
+          "search": "фбридер электронные книги",
+          "source": "msstore"
+        },
+        {
+          "id": "MITMediaLab.Scratch.3",
+          "name": "Scratch",
+          "desc": "Программирование из блоков для детей и школы",
+          "search": "скретч скрэтч уроки кодинг",
+          "source": "winget"
+        },
+        {
+          "id": "Stellarium.Stellarium",
+          "name": "Stellarium",
+          "desc": "Планетарий: звёздное небо из любой точки и на любую дату",
+          "search": "стеллариум астрономия звёзды космос",
+          "source": "winget"
+        },
+        {
+          "id": "KDE.CrowTranslate",
+          "name": "Crow Translate",
+          "desc": "Перевод выделенного текста через Google, Яндекс и Bing",
+          "search": "кроу переводчик translator",
+          "source": "winget"
+        },
+        {
+          "id": "xiaoyifang.GoldenDict-ng",
+          "name": "GoldenDict-ng",
+          "desc": "Оболочка для словарей StarDict, Lingvo DSL и MDict",
+          "search": "голдендикт словарь переводчик лингво",
+          "source": "winget"
+        },
+        {
+          "id": "chrox.Readest",
+          "name": "Readest",
+          "desc": "Читалка EPUB, MOBI и FB2 с синхронизацией устройств",
+          "search": "ридест электронные книги",
+          "source": "winget"
+        },
+        {
+          "id": "SMath.SMathStudio",
+          "name": "SMath Studio",
+          "desc": "Расчёты с формулами на листе и единицами измерения",
+          "search": "смат маткад mathcad математика",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "ai",
+      "name": "ИИ-помощники",
+      "group": "daily",
+      "apps": [
+        {
+          "id": "OpenAI.ChatGPT",
+          "name": "ChatGPT",
+          "desc": "Клиент OpenAI: чат, работа с файлами и агент Codex",
+          "search": "чатгпт гпт нейросеть ии",
+          "source": "winget"
+        },
+        {
+          "id": "Anthropic.Claude",
+          "name": "Claude",
+          "desc": "Клиент Anthropic: чат, документы и код",
+          "search": "клод клауд нейросеть ии",
+          "source": "winget"
+        },
+        {
+          "id": "Google.GeminiDesktop",
+          "name": "Gemini",
+          "desc": "Клиент Google: вызов горячей клавишей, тексты и сводки",
+          "search": "гемини джемини нейросеть ии",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.Copilot",
+          "name": "Microsoft Copilot",
+          "desc": "Ассистент Microsoft: ответы, тексты, картинки",
+          "search": "копилот нейросеть ии чат",
+          "source": "winget"
+        },
+        {
+          "id": "9P9XG917PWCJ",
+          "name": "Perplexity",
+          "desc": "Поиск с ответами и ссылками на источники",
+          "search": "перплексити нейросеть ии",
+          "source": "msstore"
+        },
+        {
+          "id": "ElementLabs.LMStudio",
+          "name": "LM Studio",
+          "desc": "Каталог локальных моделей и чат с ними без интернета",
+          "search": "лм нейросеть llm ии",
+          "source": "winget"
+        },
+        {
+          "id": "Ollama.Ollama",
+          "name": "Ollama",
+          "desc": "Запуск локальных моделей командой, API для других программ",
+          "search": "оллама нейросеть llm ии",
+          "source": "winget"
+        },
+        {
+          "id": "Jan.Jan",
+          "name": "Jan",
+          "desc": "Локальный чат с открытым кодом, умеет и облачные модели",
+          "search": "джан нейросеть llm ии",
+          "source": "winget"
+        },
+        {
+          "id": "kangfenmao.CherryStudio",
+          "name": "Cherry Studio",
+          "desc": "Один чат для разных моделей по своим ключам API",
+          "search": "черри нейросеть llm клиент",
+          "source": "winget"
+        },
+        {
+          "id": "Comfy.ComfyUI-Desktop",
+          "name": "ComfyUI",
+          "desc": "Генерация картинок и видео схемами из узлов на видеокарте",
+          "search": "комфи stable diffusion flux нейросеть",
+          "source": "winget",
+          "web": true
+        },
+        {
+          "id": "Anthropic.ClaudeCode",
+          "name": "Claude Code",
+          "desc": "ИИ-агент для кода от Anthropic, работает в терминале",
+          "search": "клод код нейросеть программирование cli",
+          "source": "winget"
+        },
+        {
+          "id": "OpenAI.Codex",
+          "name": "Codex CLI",
+          "desc": "ИИ-агент для кода от OpenAI, работает в терминале",
+          "search": "кодекс нейросеть программирование chatgpt",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "access",
+      "name": "Ввод и доступность",
+      "group": "daily",
+      "apps": [
+        {
+          "id": "SergeyMoskalev.CarambaSwitcher",
+          "name": "Caramba Switcher",
+          "desc": "Автосмена раскладки от автора Punto Switcher",
+          "search": "пунто карамба свитчер клавиатура",
+          "source": "winget"
+        },
+        {
+          "id": "Ditto.Ditto",
+          "name": "Ditto",
+          "desc": "История буфера обмена с поиском",
+          "search": "дитто clipboard копирование вставка",
+          "source": "winget"
+        },
+        {
+          "id": "AutoHotkey.AutoHotkey",
+          "name": "AutoHotkey",
+          "desc": "Скрипты для горячих клавиш, автозамены и макросов",
+          "search": "автохоткей ahk автоматизация",
+          "source": "winget"
+        },
+        {
+          "id": "cjpais.Handy",
+          "name": "Handy",
+          "desc": "Диктовка голосом в любое окно, распознаёт без интернета",
+          "search": "хэнди голосовой ввод whisper речь",
+          "source": "winget"
+        },
+        {
+          "id": "NVAccess.NVDA",
+          "name": "NVDA",
+          "desc": "Читает экран вслух для незрячих, с поддержкой Брайля",
+          "search": "нвда скринридер озвучка доступность",
+          "source": "winget"
+        },
+        {
+          "id": "Espanso.Espanso",
+          "name": "Espanso",
+          "desc": "Разворачивает сокращения в готовый текст в любой программе",
+          "search": "эспансо шаблоны сниппеты автозамена",
+          "source": "winget"
+        },
+        {
+          "id": "Highresolution.X-MouseButtonControl",
+          "name": "X-Mouse Button Control",
+          "desc": "Свои действия на кнопки и колесо мыши",
+          "search": "мышка переназначить xmbc клавиши",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "players",
+      "name": "Музыка и видео",
+      "group": "media",
+      "apps": [
+        {
+          "id": "VideoLAN.VLC",
+          "name": "VLC",
+          "desc": "Видео и аудио любых форматов без отдельных кодеков",
+          "search": "влс видеоплеер медиаплеер проигрыватель фильмы",
+          "source": "winget"
+        },
+        {
+          "id": "Yandex.Music",
+          "name": "Яндекс Музыка",
+          "desc": "Стриминг Яндекса с персональными рекомендациями",
+          "search": "yandex music моя волна песни подкасты",
+          "source": "winget"
+        },
+        {
+          "id": "Spotify.Spotify",
+          "name": "Spotify",
+          "desc": "Стриминг музыки и подкастов, есть бесплатный тариф",
+          "search": "спотифай песни плейлисты",
+          "source": "winget"
+        },
+        {
+          "id": "9PCLLLH15SMT",
+          "name": "AIMP",
+          "desc": "Аудиоплеер с эквалайзером, плейлистами и интернет-радио",
+          "search": "аимп музыка плеер mp3 flac",
+          "source": "msstore"
+        },
+        {
+          "id": "Daum.PotPlayer",
+          "name": "PotPlayer",
+          "desc": "Видеоплеер с тонкой настройкой картинки, звука и субтитров",
+          "search": "потплеер пот плеер daum kakao проигрыватель",
+          "source": "winget"
+        },
+        {
+          "id": "CodecGuide.K-LiteCodecPack.Standard",
+          "name": "K-Lite Codec Pack",
+          "desc": "Набор кодеков для Windows вместе с плеером MPC-HC",
+          "search": "клайт кодеки видео hevc directshow",
+          "source": "winget"
+        },
+        {
+          "id": "clsid2.mpc-hc",
+          "name": "MPC-HC",
+          "desc": "Видеоплеер с классическим интерфейсом, занимает мало места",
+          "search": "media player classic home cinema проигрыватель",
+          "source": "winget"
+        },
+        {
+          "id": "PeterPawlowski.foobar2000",
+          "name": "foobar2000",
+          "desc": "Аудиоплеер с настраиваемым окном и дополнениями",
+          "search": "фубар музыка плеер flac lossless",
+          "source": "winget"
+        },
+        {
+          "id": "9P4CLT2RJ1RS",
+          "name": "MusicBee",
+          "desc": "Медиатека для своих аудиофайлов с правкой тегов",
+          "search": "мьюзикби музыка плеер mp3 flac",
+          "source": "msstore"
+        },
+        {
+          "id": "Apple.iTunes",
+          "name": "iTunes",
+          "desc": "Медиатека Apple, синхронизация и копии iPhone и iPad",
+          "search": "айтюнс айфон айпад эпл бэкап",
+          "source": "winget"
+        },
+        {
+          "id": "9PFHDD62MXS1",
+          "name": "Apple Music",
+          "desc": "Стриминг музыки Apple по подписке",
+          "search": "эпл мьюзик айфон песни",
+          "source": "msstore"
+        },
+        {
+          "id": "XBMCFoundation.Kodi",
+          "name": "Kodi",
+          "desc": "Медиацентр для телевизора: фильмы, сериалы, музыка",
+          "search": "коди xbmc тв приставка htpc",
+          "source": "winget"
+        },
+        {
+          "id": "mpv-player.mpv",
+          "name": "mpv",
+          "desc": "Видеоплеер почти без кнопок, управление с клавиатуры",
+          "search": "мпв проигрыватель минималистичный консоль",
+          "source": "winget"
+        },
+        {
+          "id": "MPC-BE.MPC-BE",
+          "name": "MPC-BE",
+          "desc": "Плеер на основе Media Player Classic со своими фильтрами",
+          "search": "black edition видеоплеер проигрыватель",
+          "source": "winget"
+        },
+        {
+          "id": "Plex.Plex",
+          "name": "Plex",
+          "desc": "Просмотр своей медиатеки с домашнего сервера Plex",
+          "search": "плекс фильмы сериалы клиент",
+          "source": "winget"
+        },
+        {
+          "id": "Stremio.Stremio",
+          "name": "Stremio",
+          "desc": "Каталог фильмов и сериалов, источники через дополнения",
+          "search": "стремио кино онлайн аддоны",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "photo",
+      "name": "Фото и скриншоты",
+      "group": "media",
+      "apps": [
+        {
+          "id": "ShareX.ShareX",
+          "name": "ShareX",
+          "desc": "Снимки и запись экрана, пометки, отправка по ссылке",
+          "search": "шарекс скриншот скрин gif",
+          "source": "winget"
+        },
+        {
+          "id": "Skillbrains.Lightshot",
+          "name": "Lightshot",
+          "desc": "Снимок области с пометками и ссылкой в два клика",
+          "search": "лайтшот скриншот скрин prntscr",
+          "source": "winget"
+        },
+        {
+          "id": "9PJZ3BTL5PV6",
+          "name": "IrfanView",
+          "desc": "Просмотр и пакетная конвертация картинок",
+          "search": "ирфан вью просмотрщик фото изображений",
+          "source": "msstore"
+        },
+        {
+          "id": "FastStone.Viewer",
+          "name": "FastStone Image Viewer",
+          "desc": "Просмотр, сравнение и простая правка фото, пакетный режим",
+          "search": "фастстоун просмотрщик картинок изображений",
+          "source": "winget"
+        },
+        {
+          "id": "DuongDieuPhap.ImageGlass",
+          "name": "ImageGlass",
+          "desc": "Просмотр картинок в чистом окне, более 80 форматов",
+          "search": "имаджгласс просмотрщик фото webp heic",
+          "source": "winget"
+        },
+        {
+          "id": "XnSoft.XnViewMP",
+          "name": "XnView MP",
+          "desc": "Каталог и просмотр фото, RAW, пакетная обработка",
+          "search": "иксэн вью просмотрщик картинок конвертер",
+          "source": "winget"
+        },
+        {
+          "id": "Greenshot.Greenshot",
+          "name": "Greenshot",
+          "desc": "Снимки экрана со своим редактором, без записи видео",
+          "search": "гриншот скриншот скрин",
+          "source": "winget"
+        },
+        {
+          "id": "liule.Snipaste",
+          "name": "Snipaste",
+          "desc": "Снимок экрана можно закрепить поверх всех окон",
+          "search": "снипейст скриншот скрин пипетка",
+          "source": "winget"
+        },
+        {
+          "id": "Flameshot.Flameshot",
+          "name": "Flameshot",
+          "desc": "Снимок области с пометками, открытый код",
+          "search": "флеймшот скриншот скрин экран",
+          "source": "winget"
+        },
+        {
+          "id": "NGWIN.PicPick",
+          "name": "PicPick",
+          "desc": "Снимки экрана, линейка, пипетка и редактор",
+          "search": "пикпик скриншот скрин прокрутка",
+          "source": "winget"
+        },
+        {
+          "id": "KDE.digiKam",
+          "name": "digiKam",
+          "desc": "Фотоархив: альбомы, метки, поиск по лицам",
+          "search": "дигикам каталог фотографий picasa галерея",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "graphics",
+      "name": "Графика и дизайн",
+      "group": "media",
+      "apps": [
+        {
+          "id": "dotPDN.PaintDotNet",
+          "name": "Paint.NET",
+          "desc": "Растровый редактор со слоями, проще GIMP и Photoshop",
+          "search": "паинт нет пейнт фоторедактор рисовалка",
+          "source": "winget"
+        },
+        {
+          "id": "GIMP.GIMP.3",
+          "name": "GIMP",
+          "desc": "Растровый редактор с открытым кодом, замена Photoshop",
+          "search": "гимп фоторедактор фотошоп ретушь",
+          "source": "winget"
+        },
+        {
+          "id": "KDE.Krita",
+          "name": "Krita",
+          "desc": "Рисование кистями: иллюстрации, комиксы, анимация",
+          "search": "крита планшет арт рисовалка",
+          "source": "winget"
+        },
+        {
+          "id": "Figma.Figma",
+          "name": "Figma",
+          "desc": "Макеты интерфейсов и совместная работа в облаке",
+          "search": "фигма ui ux прототип сайт",
+          "source": "winget"
+        },
+        {
+          "id": "Canva.Canva",
+          "name": "Canva",
+          "desc": "Дизайн по шаблонам: посты, презентации, баннеры",
+          "search": "канва открытки соцсети логотип",
+          "source": "winget"
+        },
+        {
+          "id": "Adobe.CreativeCloud",
+          "name": "Adobe Creative Cloud",
+          "desc": "Установка Photoshop, Illustrator и других программ Adobe",
+          "search": "адоб фотошоп иллюстратор premiere after effects",
+          "source": "winget",
+          "web": true
+        },
+        {
+          "id": "Inkscape.Inkscape",
+          "name": "Inkscape",
+          "desc": "Векторный редактор с открытым кодом, работает с SVG",
+          "search": "инкскейп вектор иллюстратор корел логотип",
+          "source": "winget"
+        },
+        {
+          "id": "Canva.Affinity",
+          "name": "Affinity",
+          "desc": "Вектор, растр и вёрстка в одной программе от Canva",
+          "search": "аффинити designer photo publisher serif",
+          "source": "winget"
+        },
+        {
+          "id": "JGraph.Draw",
+          "name": "draw.io",
+          "desc": "Блок-схемы и диаграммы, файлы хранятся у вас",
+          "search": "дроу ио diagrams visio uml",
+          "source": "winget"
+        },
+        {
+          "id": "Celsys.ClipStudioPaint",
+          "name": "Clip Studio Paint",
+          "desc": "Рисование манги, комиксов и иллюстраций, платная",
+          "search": "клип студио csp планшет аниме",
+          "source": "winget"
+        },
+        {
+          "id": "darktable.darktable",
+          "name": "darktable",
+          "desc": "Проявка RAW и каталог фотографий",
+          "search": "лайтрум lightroom цветокоррекция обработка фото",
+          "source": "winget"
+        },
+        {
+          "id": "Icons8.Lunacy",
+          "name": "Lunacy",
+          "desc": "Макеты интерфейсов, открывает файлы Sketch, есть офлайн",
+          "search": "лунаси icons8 ui аналог figma",
+          "source": "winget"
+        },
+        {
+          "id": "Medibang.MediBangPaintPro",
+          "name": "MediBang Paint",
+          "desc": "Бесплатное рисование комиксов, кисти и облако",
+          "search": "медибанг манга планшет арт",
+          "source": "winget"
+        },
+        {
+          "id": "Upscayl.Upscayl",
+          "name": "Upscayl",
+          "desc": "Увеличение картинок нейросетью на вашем компьютере",
+          "search": "апскейл улучшить качество фото ai",
+          "source": "winget"
+        },
+        {
+          "id": "OramaInteractive.Pixelorama",
+          "name": "Pixelorama",
+          "desc": "Пиксель-арт и спрайты с покадровой анимацией",
+          "search": "пиксели aseprite аналог игры",
+          "source": "winget"
+        },
+        {
+          "id": "Scribus.Scribus",
+          "name": "Scribus",
+          "desc": "Вёрстка журналов, буклетов и книг для печати",
+          "search": "скрибус indesign publisher pdf",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "video",
+      "name": "Монтаж и запись",
+      "group": "media",
+      "apps": [
+        {
+          "id": "OBSProject.OBSStudio",
+          "name": "OBS Studio",
+          "desc": "Запись экрана и прямые трансляции, сцены и источники",
+          "search": "обс стрим twitch youtube захват",
+          "source": "winget"
+        },
+        {
+          "id": "ByteDance.CapCut",
+          "name": "CapCut",
+          "desc": "Монтаж роликов с шаблонами, эффектами и автосубтитрами",
+          "search": "капкут видеоредактор тикток bytedance",
+          "source": "winget"
+        },
+        {
+          "id": "HandBrake.HandBrake",
+          "name": "HandBrake",
+          "desc": "Сжатие и конвертация видео в MP4, MKV и WebM",
+          "search": "хендбрейк конвертер перекодировать h264 h265",
+          "source": "winget"
+        },
+        {
+          "id": "Meltytech.Shotcut",
+          "name": "Shotcut",
+          "desc": "Монтаж с открытым кодом, без водяных знаков и подписки",
+          "search": "шоткат видеоредактор бесплатный",
+          "source": "winget"
+        },
+        {
+          "id": "KDE.Kdenlive",
+          "name": "Kdenlive",
+          "desc": "Многодорожечный монтаж с открытым кодом от KDE",
+          "search": "кденлайв видеоредактор бесплатный",
+          "source": "winget"
+        },
+        {
+          "id": "Movavi.MovaviVideoEditor",
+          "name": "Movavi Video Editor",
+          "desc": "Платный монтаж для новичков, есть пробная версия",
+          "search": "мовави видеоредактор",
+          "source": "winget"
+        },
+        {
+          "id": "Wondershare.Filmora",
+          "name": "Filmora",
+          "desc": "Монтаж с готовыми эффектами, экспорт без знака платный",
+          "search": "фильмора wondershare видеоредактор",
+          "source": "winget"
+        },
+        {
+          "id": "9P1J8S7CCWWT",
+          "name": "Clipchamp",
+          "desc": "Монтаж от Microsoft: шаблоны, субтитры, запись экрана",
+          "search": "клипчамп видеоредактор майкрософт",
+          "source": "msstore"
+        },
+        {
+          "id": "BandicamCompany.Bandicam",
+          "name": "Bandicam",
+          "desc": "Запись экрана и игр, без лицензии с водяным знаком",
+          "search": "бандикам захват видео геймплей",
+          "source": "winget"
+        },
+        {
+          "id": "NickeManarin.ScreenToGif",
+          "name": "ScreenToGif",
+          "desc": "Запись экрана в GIF с покадровым редактором",
+          "search": "гифка анимация захват",
+          "source": "winget"
+        },
+        {
+          "id": "Streamlabs.Streamlabs",
+          "name": "Streamlabs",
+          "desc": "OBS с готовыми оповещениями и виджетами для стримов",
+          "search": "стримлабс донаты twitch трансляция",
+          "source": "winget"
+        },
+        {
+          "id": "Gyan.FFmpeg",
+          "name": "FFmpeg",
+          "desc": "Конвертация и обработка видео из командной строки",
+          "search": "ффмпег ffprobe консоль кодировщик",
+          "source": "winget"
+        },
+        {
+          "id": "MoritzBunkus.MKVToolNix",
+          "name": "MKVToolNix",
+          "desc": "Сборка и разборка MKV: дорожки, субтитры, главы",
+          "search": "мкв matroska mkvmerge склеить",
+          "source": "winget"
+        },
+        {
+          "id": "Nikse.SubtitleEdit",
+          "name": "Subtitle Edit",
+          "desc": "Создание, перевод и синхронизация субтитров",
+          "search": "сабы титры srt ass редактор",
+          "source": "winget"
+        },
+        {
+          "id": "MediaArea.MediaInfo.GUI",
+          "name": "MediaInfo",
+          "desc": "Показывает кодеки, битрейт и дорожки видео и аудио",
+          "search": "медиаинфо сведения о файле формат",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "audio",
+      "name": "Работа со звуком",
+      "group": "media",
+      "apps": [
+        {
+          "id": "Audacity.Audacity",
+          "name": "Audacity",
+          "desc": "Запись и монтаж звука на нескольких дорожках",
+          "search": "аудасити аудиоредактор обрезать mp3 микрофон",
+          "source": "winget"
+        },
+        {
+          "id": "VB-Audio.Voicemeeter.Banana",
+          "name": "Voicemeeter Banana",
+          "desc": "Виртуальный микшер: сводит микрофон, игры и музыку",
+          "search": "войсмитер банана vb-audio виртуальный кабель",
+          "source": "winget"
+        },
+        {
+          "id": "File-New-Project.EarTrumpet",
+          "name": "EarTrumpet",
+          "desc": "Громкость каждой программы отдельно, прямо из трея",
+          "search": "микшер громкости звук приложения",
+          "source": "winget"
+        },
+        {
+          "id": "FxSound.FxSound",
+          "name": "FxSound",
+          "desc": "Эквалайзер и усиление звука для всей системы",
+          "search": "басы громкость наушники equalizer",
+          "source": "winget"
+        },
+        {
+          "id": "Cockos.REAPER",
+          "name": "REAPER",
+          "desc": "Студия для записи и сведения, 60 дней пробного периода",
+          "search": "рипер daw vst midi",
+          "source": "winget"
+        },
+        {
+          "id": "FlorianHeidenreich.Mp3tag",
+          "name": "Mp3tag",
+          "desc": "Правка тегов и обложек у MP3, FLAC и других файлов",
+          "search": "мп3 тег id3 метаданные редактор",
+          "source": "winget"
+        },
+        {
+          "id": "LMMS.LMMS",
+          "name": "LMMS",
+          "desc": "Создание музыки: синтезаторы, сэмплы, пиано-ролл",
+          "search": "daw биты fl studio бесплатный аналог",
+          "source": "winget"
+        },
+        {
+          "id": "Musescore.Musescore",
+          "name": "MuseScore",
+          "desc": "Набор, проигрывание и печать нот",
+          "search": "мьюзскор нотный редактор партитура",
+          "source": "winget"
+        },
+        {
+          "id": "AtomixProductions.VirtualDJ",
+          "name": "VirtualDJ",
+          "desc": "Диджейский пульт: сведение треков и видео",
+          "search": "виртуал диджей dj микс вечеринка",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "threed",
+      "name": "3D и САПР",
+      "group": "media",
+      "apps": [
+        {
+          "id": "BlenderFoundation.Blender",
+          "name": "Blender",
+          "desc": "Моделирование, анимация, рендер и монтаж",
+          "search": "блендер 3д графика скульптинг",
+          "source": "winget"
+        },
+        {
+          "id": "Autodesk.Fusion",
+          "name": "Autodesk Fusion",
+          "desc": "Инженерное 3D от Autodesk: детали, сборки, ЧПУ",
+          "search": "фьюжн 360 автодеск cad cam сапр",
+          "source": "winget",
+          "web": true
+        },
+        {
+          "id": "FreeCAD.FreeCAD",
+          "name": "FreeCAD",
+          "desc": "Параметрическое моделирование деталей, открытый код",
+          "search": "фрикад сапр чертежи step компас аналог",
+          "source": "winget"
+        },
+        {
+          "id": "Trimble.SketchUp.2027",
+          "name": "SketchUp 2027",
+          "desc": "Моделирование зданий и интерьеров, платная",
+          "search": "скетчап архитектура дизайн 3д trimble",
+          "source": "winget"
+        },
+        {
+          "id": "Ultimaker.Cura",
+          "name": "UltiMaker Cura",
+          "desc": "Слайсер UltiMaker с профилями для множества принтеров",
+          "search": "кура 3д печать gcode stl",
+          "source": "winget"
+        },
+        {
+          "id": "SoftFever.OrcaSlicer",
+          "name": "OrcaSlicer",
+          "desc": "Слайсер с калибровками для Bambu, Creality, Voron и других",
+          "search": "орка 3д принтер печать gcode",
+          "source": "winget"
+        },
+        {
+          "id": "Bambulab.Bambustudio",
+          "name": "Bambu Studio",
+          "desc": "Слайсер для принтеров Bambu Lab с отправкой по сети",
+          "search": "бамбу студио 3д печать ams",
+          "source": "winget"
+        },
+        {
+          "id": "Prusa3D.PrusaSlicer",
+          "name": "PrusaSlicer",
+          "desc": "Слайсер Prusa для FDM и фотополимерной печати",
+          "search": "пруса 3д принтер gcode sla",
+          "source": "winget"
+        },
+        {
+          "id": "eTeks.SweetHome3D",
+          "name": "Sweet Home 3D",
+          "desc": "Планировка квартиры: стены, мебель и вид в 3D",
+          "search": "свит хоум дизайн интерьера ремонт дом",
+          "source": "winget"
+        },
+        {
+          "id": "LibreCAD.LibreCAD",
+          "name": "LibreCAD",
+          "desc": "Двумерные чертежи, работа с файлами DXF",
+          "search": "либрекад автокад autocad dwg сапр",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "games",
+      "name": "Игры и лаунчеры",
+      "group": "media",
+      "apps": [
+        {
+          "id": "Valve.Steam",
+          "name": "Steam",
+          "desc": "Магазин и библиотека игр Valve, сообщество и моды",
+          "search": "стим клиент лаунчер",
+          "source": "winget",
+          "web": true
+        },
+        {
+          "id": "EpicGames.EpicGamesLauncher",
+          "name": "Epic Games Launcher",
+          "desc": "Магазин Epic с еженедельными раздачами, Fortnite",
+          "search": "эпик геймс фортнайт лаунчер",
+          "source": "winget"
+        },
+        {
+          "id": "Blizzard.BattleNet",
+          "name": "Battle.net",
+          "desc": "Игры Blizzard: World of Warcraft, Diablo, Overwatch",
+          "search": "батлнет близзард вов баттл",
+          "source": "winget",
+          "web": true
+        },
+        {
+          "id": "9MV0B5HZVK9Z",
+          "name": "Xbox",
+          "desc": "Игры Microsoft и каталог по подписке Game Pass",
+          "search": "иксбокс хбокс геймпасс",
+          "source": "msstore"
+        },
+        {
+          "id": "ElectronicArts.EADesktop",
+          "name": "EA app",
+          "desc": "Игры Electronic Arts: EA FC, Battlefield, The Sims",
+          "search": "еа ориджин origin fifa симс",
+          "source": "winget",
+          "web": true
+        },
+        {
+          "id": "Ubisoft.Connect",
+          "name": "Ubisoft Connect",
+          "desc": "Игры Ubisoft: Assassin’s Creed, Far Cry, Rainbow Six",
+          "search": "юбисофт коннект uplay юплей",
+          "source": "winget"
+        },
+        {
+          "id": "GOG.Galaxy",
+          "name": "GOG Galaxy",
+          "desc": "Магазин игр без DRM, собирает библиотеки других лаунчеров",
+          "search": "гог гэлакси галакси",
+          "source": "winget"
+        },
+        {
+          "id": "RockstarGames.Launcher",
+          "name": "Rockstar Games Launcher",
+          "desc": "Запуск GTA и Red Dead Redemption",
+          "search": "рокстар гта rdr лаунчер",
+          "source": "winget"
+        },
+        {
+          "id": "Mojang.MinecraftLauncher",
+          "name": "Minecraft Launcher",
+          "desc": "Официальный лаунчер Minecraft: Java Edition",
+          "search": "майнкрафт mojang майн",
+          "source": "winget",
+          "web": true
+        },
+        {
+          "id": "PrismLauncher.PrismLauncher",
+          "name": "Prism Launcher",
+          "desc": "Несколько сборок Minecraft с разными модами и версиями",
+          "search": "призм майнкрафт multimc модпак",
+          "source": "winget"
+        },
+        {
+          "id": "Playnite.Playnite",
+          "name": "Playnite",
+          "desc": "Одна библиотека для игр из Steam, Epic, GOG и эмуляторов",
+          "search": "плейнайт лаунчер каталог",
+          "source": "winget"
+        },
+        {
+          "id": "Libretro.RetroArch",
+          "name": "RetroArch",
+          "desc": "Единая оболочка для эмуляторов ретро-приставок",
+          "search": "ретроарч денди сега nes snes",
+          "source": "winget"
+        },
+        {
+          "id": "PCSX2Team.PCSX2",
+          "name": "PCSX2",
+          "desc": "Эмулятор PlayStation 2",
+          "search": "пс2 ps2 плейстейшен",
+          "source": "winget"
+        },
+        {
+          "id": "PPSSPPTeam.PPSSPP",
+          "name": "PPSSPP",
+          "desc": "Эмулятор PlayStation Portable",
+          "search": "псп psp плейстейшен",
+          "source": "winget"
+        },
+        {
+          "id": "MoonlightGameStreamingProject.Moonlight",
+          "name": "Moonlight",
+          "desc": "Играть на этом устройстве в игры с другого компьютера",
+          "search": "мунлайт стриминг gamestream",
+          "source": "winget"
+        },
+        {
+          "id": "LizardByte.Sunshine",
+          "name": "Sunshine",
+          "desc": "Транслирует игры с этого компьютера в Moonlight",
+          "search": "саншайн стриминг сервер gamestream",
+          "source": "winget"
+        },
+        {
+          "id": "NexusMods.Vortex",
+          "name": "Vortex",
+          "desc": "Моды с Nexus Mods для Skyrim, Fallout, Cyberpunk 2077",
+          "search": "вортекс нексус скайрим менеджер модов",
+          "source": "winget"
+        },
+        {
+          "id": "BlueStack.BlueStacks",
+          "name": "BlueStacks",
+          "desc": "Эмулятор Android для запуска мобильных игр на компьютере",
+          "search": "блюстакс андроид apk телефон",
+          "source": "winget"
+        },
+        {
+          "id": "HeroicGamesLauncher.HeroicGamesLauncher",
+          "name": "Heroic",
+          "desc": "Лаунчер для игр из Epic, GOG и Amazon с открытым кодом",
+          "search": "героик эпик геймс запуск игр",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "archive",
+      "name": "Архиваторы",
+      "group": "windows",
+      "apps": [
+        {
+          "id": "7zip.7zip",
+          "name": "7-Zip",
+          "desc": "Архиватор: 7z, ZIP, RAR, ISO",
+          "search": "севен зип семизип распаковать архив",
+          "source": "winget"
+        },
+        {
+          "id": "RARLab.WinRAR",
+          "name": "WinRAR",
+          "desc": "Создаёт и распаковывает RAR и ZIP, есть пробный период",
+          "search": "винрар архиватор рар",
+          "source": "winget"
+        },
+        {
+          "id": "M2Team.NanaZip",
+          "name": "NanaZip",
+          "desc": "7-Zip с пунктами в новом контекстном меню Windows 11",
+          "search": "нана зип архиватор",
+          "source": "winget"
+        },
+        {
+          "id": "Bandisoft.Bandizip",
+          "name": "Bandizip",
+          "desc": "Архиватор для ZIP, 7Z и RAR; бесплатная версия с рекламой",
+          "search": "бандизип архивы зип",
+          "source": "winget"
+        },
+        {
+          "id": "Giorgiotani.Peazip",
+          "name": "PeaZip",
+          "desc": "Открытый архиватор: более 200 форматов, шифрование",
+          "search": "пизип горошек архивы",
+          "source": "winget"
+        },
+        {
+          "id": "mcmilk.7zip-zstd",
+          "name": "7-Zip ZS",
+          "desc": "7-Zip с поддержкой Zstandard, Brotli и LZ4",
+          "search": "архиватор zstd зстд",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "files",
+      "name": "Файлы и поиск",
+      "group": "windows",
+      "apps": [
+        {
+          "id": "voidtools.Everything",
+          "name": "Everything",
+          "desc": "Поиск файлов и папок по имени, результаты по мере ввода",
+          "search": "эврисинг эверифинг найти файл",
+          "source": "winget"
+        },
+        {
+          "id": "Ghisler.TotalCommander",
+          "name": "Total Commander",
+          "desc": "Двухпанельный файловый менеджер с плагинами, условно-платный",
+          "search": "тотал коммандер командер тс",
+          "source": "winget"
+        },
+        {
+          "id": "AntibodySoftware.WizTree",
+          "name": "WizTree",
+          "desc": "Чем занят диск: быстрое чтение таблицы NTFS",
+          "search": "визтри место размер папок анализ",
+          "source": "winget"
+        },
+        {
+          "id": "QL-Win.QuickLook",
+          "name": "QuickLook",
+          "desc": "Просмотр файла по пробелу, как в macOS",
+          "search": "квиклук предпросмотр быстрый",
+          "source": "winget"
+        },
+        {
+          "id": "alexx2000.DoubleCommander",
+          "name": "Double Commander",
+          "desc": "Две панели, бесплатный аналог Total Commander",
+          "search": "дабл коммандер файловый менеджер",
+          "source": "winget"
+        },
+        {
+          "id": "FilesCommunity.Files",
+          "name": "Files",
+          "desc": "Файловый менеджер с вкладками в стиле Windows 11",
+          "search": "файлс проводник замена",
+          "source": "winget"
+        },
+        {
+          "id": "CodeSector.TeraCopy",
+          "name": "TeraCopy",
+          "desc": "Копирование файлов с очередью и проверкой целостности",
+          "search": "теракопи перенос быстрое",
+          "source": "winget"
+        },
+        {
+          "id": "WinDirStat.WinDirStat",
+          "name": "WinDirStat",
+          "desc": "Чем занят диск: карта файлов по размеру, открытый код",
+          "search": "виндирстат место анализ",
+          "source": "winget"
+        },
+        {
+          "id": "Flow-Launcher.Flow-Launcher",
+          "name": "Flow Launcher",
+          "desc": "Строка запуска программ и поиска по горячей клавише",
+          "search": "флоу лаунчер spotlight альфред",
+          "source": "winget"
+        },
+        {
+          "id": "FarManager.FarManager",
+          "name": "Far Manager",
+          "desc": "Двухпанельный файловый менеджер в консоли",
+          "search": "фар манагер нортон коммандер",
+          "source": "winget"
+        },
+        {
+          "id": "TGRMNSoftware.BulkRenameUtility",
+          "name": "Bulk Rename Utility",
+          "desc": "Массовое переименование файлов по правилам",
+          "search": "пакетное переименовать имена",
+          "source": "winget"
+        },
+        {
+          "id": "JAMSoftware.TreeSize.Free",
+          "name": "TreeSize Free",
+          "desc": "Чем занят диск: дерево папок с размерами",
+          "search": "трисайз место анализ",
+          "source": "winget"
+        },
+        {
+          "id": "qarmin.czkawka.gui",
+          "name": "Czkawka",
+          "desc": "Ищет дубликаты, похожие картинки и пустые папки",
+          "search": "чкавка одинаковые файлы копии",
+          "source": "winget"
+        },
+        {
+          "id": "MilosParipovic.OneCommander",
+          "name": "OneCommander",
+          "desc": "Файловый менеджер с колонками, вкладками и двумя панелями",
+          "search": "ван коммандер проводник",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "cloud",
+      "name": "Облако",
+      "group": "windows",
+      "apps": [
+        {
+          "id": "Yandex.Disk",
+          "name": "Яндекс Диск",
+          "desc": "Облако Яндекса: папка на ПК и скриншоты со ссылкой",
+          "search": "yandex disk хранилище файлы",
+          "source": "winget"
+        },
+        {
+          "id": "Google.GoogleDrive",
+          "name": "Google Drive",
+          "desc": "Google Диск отдельным диском в проводнике",
+          "search": "гугл драйв облако хранилище",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.OneDrive",
+          "name": "OneDrive",
+          "desc": "Облако Microsoft, обычно уже есть в Windows",
+          "search": "ван драйв онедрайв майкрософт хранилище",
+          "source": "winget"
+        },
+        {
+          "id": "Dropbox.Dropbox",
+          "name": "Dropbox",
+          "desc": "Синхронизация папок, история версий файлов",
+          "search": "дропбокс облако хранилище",
+          "source": "winget"
+        },
+        {
+          "id": "9PKTQ5699M62",
+          "name": "iCloud",
+          "desc": "Фото, файлы и пароли с iPhone на компьютере",
+          "search": "айклауд облако apple эпл айфон",
+          "source": "msstore"
+        },
+        {
+          "id": "Mega.MEGASync",
+          "name": "MEGA",
+          "desc": "Облако со сквозным шифрованием, 20 ГБ бесплатно",
+          "search": "мега megasync хранилище",
+          "source": "winget"
+        },
+        {
+          "id": "Nextcloud.NextcloudDesktop",
+          "name": "Nextcloud",
+          "desc": "Синхронизация с собственным сервером Nextcloud",
+          "search": "некстклауд облако owncloud хранилище",
+          "source": "winget"
+        },
+        {
+          "id": "Syncthing.Syncthing",
+          "name": "Syncthing",
+          "desc": "Синхронизация папок между своими устройствами без облака",
+          "search": "синктинг p2p файлы",
+          "source": "winget"
+        },
+        {
+          "id": "pCloudAG.pCloudDrive",
+          "name": "pCloud",
+          "desc": "Облако сетевым диском, есть пожизненный тариф",
+          "search": "пклауд хранилище файлы",
+          "source": "winget"
+        },
+        {
+          "id": "Proton.ProtonDrive",
+          "name": "Proton Drive",
+          "desc": "Облако со сквозным шифрованием от авторов Proton Mail",
+          "search": "протон драйв диск хранилище",
+          "source": "winget"
+        },
+        {
+          "id": "Rclone.Rclone",
+          "name": "rclone",
+          "desc": "Копирует файлы между облаками, командная строка",
+          "search": "рклон rsync s3 webdav консоль",
+          "source": "winget"
+        },
+        {
+          "id": "Google.QuickShare",
+          "name": "Quick Share",
+          "desc": "Передача файлов между компьютером и телефоном Android",
+          "search": "быстрая отправка nearby share андроид airdrop",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "downloads",
+      "name": "Загрузки, торренты",
+      "group": "windows",
+      "apps": [
+        {
+          "id": "qBittorrent.qBittorrent",
+          "name": "qBittorrent",
+          "desc": "Торрент-клиент без рекламы со встроенным поиском",
+          "search": "кубиторрент битторрент utorrent скачать",
+          "source": "winget"
+        },
+        {
+          "id": "SoftDeluxe.FreeDownloadManager",
+          "name": "Free Download Manager",
+          "desc": "Загрузка файлов в несколько потоков, умеет торренты",
+          "search": "fdm фдм менеджер загрузок скачать",
+          "source": "winget"
+        },
+        {
+          "id": "AppWork.JDownloader",
+          "name": "JDownloader",
+          "desc": "Пакетные загрузки с файлообменников и видеосайтов",
+          "search": "джейдаунлоадер менеджер загрузок скачать",
+          "source": "winget"
+        },
+        {
+          "id": "Transmission.Transmission",
+          "name": "Transmission",
+          "desc": "Торрент-клиент с минимумом настроек",
+          "search": "трансмишн битторрент скачать",
+          "source": "winget"
+        },
+        {
+          "id": "yt-dlp.yt-dlp",
+          "name": "yt-dlp",
+          "desc": "Видео и аудио с YouTube и других сайтов, командная строка",
+          "search": "ютуб скачать youtube-dl ролики",
+          "source": "winget"
+        },
+        {
+          "id": "Nickvision.Parabolic",
+          "name": "Parabolic",
+          "desc": "yt-dlp с окном: видео и аудио без командной строки",
+          "search": "параболик ютуб youtube скачать ролики",
+          "source": "winget"
+        },
+        {
+          "id": "amir1376.ABDownloadManager",
+          "name": "AB Download Manager",
+          "desc": "Менеджер загрузок с очередями и расписанием",
+          "search": "аб скачать файлы idm замена",
+          "source": "winget"
+        },
+        {
+          "id": "agalwood.Motrix",
+          "name": "Motrix",
+          "desc": "HTTP, FTP, торренты и magnet в одном окне",
+          "search": "мотрикс менеджер загрузок скачать",
+          "source": "winget"
+        },
+        {
+          "id": "subhra74.XtremeDownloadManager",
+          "name": "Xtreme Download Manager",
+          "desc": "Загрузка в несколько потоков, ловит видео в браузере",
+          "search": "xdm менеджер загрузок idm скачать",
+          "source": "winget"
+        },
+        {
+          "id": "aria2.aria2",
+          "name": "aria2",
+          "desc": "Загрузчик для командной строки: HTTP, FTP, торренты",
+          "search": "ария консоль скачать metalink",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "tweaks",
+      "name": "Настройка Windows",
+      "group": "windows",
+      "apps": [
+        {
+          "id": "Microsoft.PowerToys",
+          "name": "PowerToys",
+          "desc": "Набор Microsoft: раскладка окон, пипетка, замена клавиш",
+          "search": "повертойс fancyzones утилиты",
+          "source": "winget"
+        },
+        {
+          "id": "StartIsBack.StartAllBack",
+          "name": "StartAllBack",
+          "desc": "Классический пуск и панель задач в Windows 11, платная",
+          "search": "стартолбэк startisback меню",
+          "source": "winget"
+        },
+        {
+          "id": "Rainmeter.Rainmeter",
+          "name": "Rainmeter",
+          "desc": "Виджеты и скины на рабочем столе",
+          "search": "рейнметр часы погода оформление",
+          "source": "winget"
+        },
+        {
+          "id": "CharlesMilette.TranslucentTB",
+          "name": "TranslucentTB",
+          "desc": "Прозрачная панель задач",
+          "search": "транслюсент таскбар прозрачность",
+          "source": "winget"
+        },
+        {
+          "id": "RamenSoftware.Windhawk",
+          "name": "Windhawk",
+          "desc": "Каталог модов для панели задач, пуска и проводника",
+          "search": "виндхок моды кастомизация",
+          "source": "winget"
+        },
+        {
+          "id": "valinet.ExplorerPatcher",
+          "name": "ExplorerPatcher",
+          "desc": "Панель задач и проводник из Windows 10 в Windows 11",
+          "search": "эксплорер патчер таскбар",
+          "source": "winget"
+        },
+        {
+          "id": "Open-Shell.Open-Shell-Menu",
+          "name": "Open-Shell",
+          "desc": "Меню «Пуск» в стиле Windows 7, открытый код",
+          "search": "опен шелл классик classic start",
+          "source": "winget"
+        },
+        {
+          "id": "rocksdanister.LivelyWallpaper",
+          "name": "Lively Wallpaper",
+          "desc": "Живые обои: видео, GIF и веб-страницы",
+          "search": "лайвли анимированные рабочий стол",
+          "source": "winget"
+        },
+        {
+          "id": "Devolutions.UniGetUI",
+          "name": "UniGetUI",
+          "desc": "Окно для winget, Scoop и Chocolatey: установка и обновления",
+          "search": "wingetui вингет менеджер пакетов",
+          "source": "winget"
+        },
+        {
+          "id": "ArminOsaj.AutoDarkMode",
+          "name": "Auto Dark Mode",
+          "desc": "Переключает светлую и тёмную тему по расписанию",
+          "search": "темная ночная автоматически",
+          "source": "winget"
+        },
+        {
+          "id": "OO-Software.ShutUp10",
+          "name": "O&O ShutUp10",
+          "desc": "Отключает телеметрию и слежку Windows, без установки",
+          "search": "шатап приватность шпионство",
+          "source": "winget"
+        },
+        {
+          "id": "flux.flux",
+          "name": "f.lux",
+          "desc": "Тёплый цвет экрана вечером по времени заката",
+          "search": "флюкс ночной режим синий свет",
+          "source": "winget"
+        },
+        {
+          "id": "xanderfrangos.twinkletray",
+          "name": "Twinkle Tray",
+          "desc": "Яркость внешних мониторов из трея",
+          "search": "твинкл регулировка подсветка",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.Sysinternals.Autoruns",
+          "name": "Autoruns",
+          "desc": "Показывает и отключает всё, что запускается с Windows",
+          "search": "авторанс автозагрузка sysinternals",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "cleanup",
+      "name": "Удаление, очистка",
+      "group": "windows",
+      "apps": [
+        {
+          "id": "RevoUninstaller.RevoUninstaller",
+          "name": "Revo Uninstaller",
+          "desc": "Удаляет программу и ищет её остатки в файлах и реестре",
+          "search": "рево анинсталлер деинсталлятор",
+          "source": "winget"
+        },
+        {
+          "id": "Klocman.BulkCrapUninstaller",
+          "name": "BCUninstaller",
+          "desc": "Удаляет много программ сразу, открытый код",
+          "search": "bulk crap uninstaller деинсталлятор",
+          "source": "winget"
+        },
+        {
+          "id": "GeekUninstaller.GeekUninstaller",
+          "name": "Geek Uninstaller",
+          "desc": "Удаление программ одним файлом, без установки",
+          "search": "гик анинсталлер деинсталлятор",
+          "source": "winget"
+        },
+        {
+          "id": "CrystalIDEASoftware.UninstallTool",
+          "name": "Uninstall Tool",
+          "desc": "Удаляет программы и следит за установкой новых, платная",
+          "search": "анинсталл тул деинсталлятор",
+          "source": "winget"
+        },
+        {
+          "id": "lostindark.DriverStoreExplorer",
+          "name": "Driver Store Explorer",
+          "desc": "Удаляет старые версии драйверов из хранилища Windows",
+          "search": "rapr очистка место",
+          "source": "winget"
+        },
+        {
+          "id": "CrystalRich.LockHunter",
+          "name": "LockHunter",
+          "desc": "Показывает, чем занят файл, и снимает блокировку",
+          "search": "локхантер unlocker не удаляется",
+          "source": "winget"
+        },
+        {
+          "id": "BleachBit.BleachBit",
+          "name": "BleachBit",
+          "desc": "Удаляет кэш, историю и временные файлы программ, открытый код",
+          "search": "бличбит очистка мусор чистка диска кэш cleaner",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "hardware",
+      "name": "Железо",
+      "group": "windows",
+      "apps": [
+        {
+          "id": "CPUID.CPU-Z",
+          "name": "CPU-Z",
+          "desc": "Сведения о процессоре, памяти и материнской плате",
+          "search": "цпу з проц озу информация",
+          "source": "winget"
+        },
+        {
+          "id": "TechPowerUp.GPU-Z",
+          "name": "GPU-Z",
+          "desc": "Сведения о видеокарте и её датчики",
+          "search": "гпу з видюха графика",
+          "source": "winget"
+        },
+        {
+          "id": "REALiX.HWiNFO",
+          "name": "HWiNFO",
+          "desc": "Всё о железе и показания всех датчиков",
+          "search": "хвинфо температура мониторинг",
+          "source": "winget"
+        },
+        {
+          "id": "CrystalDewWorld.CrystalDiskInfo",
+          "name": "CrystalDiskInfo",
+          "desc": "Здоровье и температура SSD и HDD по SMART",
+          "search": "кристалл диск инфо состояние",
+          "source": "winget"
+        },
+        {
+          "id": "Guru3D.Afterburner",
+          "name": "MSI Afterburner",
+          "desc": "Разгон видеокарты и счётчик FPS в играх",
+          "search": "афтербернер кулер мониторинг",
+          "source": "winget"
+        },
+        {
+          "id": "CrystalDewWorld.CrystalDiskMark",
+          "name": "CrystalDiskMark",
+          "desc": "Скорость чтения и записи диска",
+          "search": "кристалл марк тест ssd",
+          "source": "winget"
+        },
+        {
+          "id": "XP8CLZL93F5Z4P",
+          "name": "NVIDIA App",
+          "desc": "Драйверы GeForce, настройки видеокарты, запись игр",
+          "search": "нвидиа experience джифорс shadowplay",
+          "source": "msstore"
+        },
+        {
+          "id": "Wagnardsoft.DisplayDriverUninstaller",
+          "name": "DDU",
+          "desc": "Полностью удаляет драйверы видеокарты перед переустановкой",
+          "search": "display driver uninstaller дду",
+          "source": "winget"
+        },
+        {
+          "id": "Rem0o.FanControl",
+          "name": "FanControl",
+          "desc": "Кривые скорости вентиляторов по температуре",
+          "search": "фан контрол кулеры обороты",
+          "source": "winget"
+        },
+        {
+          "id": "OCBase.OCCT.Personal",
+          "name": "OCCT",
+          "desc": "Стресс-тест процессора, памяти, видеокарты и питания",
+          "search": "оцт стабильность нагрузка",
+          "source": "winget"
+        },
+        {
+          "id": "Geeks3D.FurMark.2",
+          "name": "FurMark 2",
+          "desc": "Стресс-тест видеокарты с контролем температуры",
+          "search": "фурмарк бублик нагрев",
+          "source": "winget"
+        },
+        {
+          "id": "Maxon.CinebenchR23",
+          "name": "Cinebench R23",
+          "desc": "Тест процессора рендером, баллы для сравнения",
+          "search": "синебенч бенчмарк",
+          "source": "winget"
+        },
+        {
+          "id": "Victoria.Victoria",
+          "name": "Victoria",
+          "desc": "Проверка дисков на битые секторы, SMART",
+          "search": "виктория hdd жесткий поверхность",
+          "source": "winget"
+        },
+        {
+          "id": "GlennDelahoy.SnappyDriverInstallerOrigin",
+          "name": "Snappy Driver Installer Origin",
+          "desc": "Ищет и ставит драйверы, может работать без интернета",
+          "search": "sdi sdio снаппи драйвера",
+          "source": "winget"
+        },
+        {
+          "id": "Intel.IntelDriverAndSupportAssistant",
+          "name": "Intel DSA",
+          "desc": "Обновляет драйверы Intel: графика, Wi-Fi, Bluetooth",
+          "search": "driver support assistant интел",
+          "source": "winget"
+        },
+        {
+          "id": "Logitech.GHUB",
+          "name": "Logitech G HUB",
+          "desc": "Настройка игровых мышей, клавиатур и гарнитур Logitech G",
+          "search": "логитек джи хаб",
+          "source": "winget",
+          "web": true
+        },
+        {
+          "id": "CPUID.HWMonitor",
+          "name": "HWMonitor",
+          "desc": "Температуры, напряжения и обороты вентиляторов в списке",
+          "search": "монитор датчики температура процессора cpuid",
+          "source": "winget"
+        },
+        {
+          "id": "RazerInc.RazerInstaller.Synapse4",
+          "name": "Razer Synapse",
+          "desc": "Настройка мышей, клавиатур и подсветки Razer",
+          "search": "рейзер синапс драйвер мышь rgb",
+          "source": "winget",
+          "web": true
+        },
+        {
+          "id": "XPDDT99J9GKB5C",
+          "name": "Samsung Magician",
+          "desc": "Состояние, прошивка и тест скорости SSD Samsung",
+          "search": "самсунг магишн накопитель диск ссд",
+          "source": "msstore"
+        }
+      ]
+    },
+    {
+      "slug": "disks",
+      "name": "Диски и образы",
+      "group": "windows",
+      "apps": [
+        {
+          "id": "Rufus.Rufus",
+          "name": "Rufus",
+          "desc": "Загрузочная флешка из ISO, обход требований Windows 11",
+          "search": "руфус записать образ usb",
+          "source": "winget"
+        },
+        {
+          "id": "Ventoy.Ventoy",
+          "name": "Ventoy",
+          "desc": "Мультизагрузочная флешка: образы копируются файлами",
+          "search": "вентой iso usb",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.MediaCreationTool",
+          "name": "Media Creation Tool",
+          "desc": "Скачивает Windows 11 и пишет её на флешку",
+          "search": "установочная винда образ microsoft",
+          "source": "winget",
+          "web": true
+        },
+        {
+          "id": "Piriform.Recuva",
+          "name": "Recuva",
+          "desc": "Возвращает удалённые файлы с дисков и флешек",
+          "search": "рекува восстановление данных",
+          "source": "winget"
+        },
+        {
+          "id": "MiniTool.PartitionWizard.Free",
+          "name": "MiniTool Partition Wizard",
+          "desc": "Меняет размер разделов, форматирует и проверяет диски",
+          "search": "минитул партишн разметка диска",
+          "source": "winget"
+        },
+        {
+          "id": "EZBSystems.UltraISO",
+          "name": "UltraISO",
+          "desc": "Правит, создаёт и записывает ISO-образы, пробная версия",
+          "search": "ультра исо образ диска",
+          "source": "winget"
+        },
+        {
+          "id": "Balena.Etcher",
+          "name": "balenaEtcher",
+          "desc": "Запись образов на флешки и SD-карты в три шага",
+          "search": "этчер балена usb linux",
+          "source": "winget"
+        },
+        {
+          "id": "DMDE.DataRecovery.GUI",
+          "name": "DMDE",
+          "desc": "Поиск потерянных разделов и файлов, редактор диска",
+          "search": "дмде восстановление данных",
+          "source": "winget"
+        },
+        {
+          "id": "R-Tools.R-Studio",
+          "name": "R-Studio",
+          "desc": "Восстановление данных с повреждённых дисков и RAID, платная",
+          "search": "р студио файлы рейд",
+          "source": "winget"
+        },
+        {
+          "id": "CGSecurity.TestDisk",
+          "name": "TestDisk и PhotoRec",
+          "desc": "Чинит разделы и достаёт файлы, работает в консоли",
+          "search": "тестдиск фоторек восстановление",
+          "source": "winget"
+        },
+        {
+          "id": "Hasleo.BackupSuiteFree",
+          "name": "Hasleo Backup Suite",
+          "desc": "Образ системы и клонирование диска, бесплатно",
+          "search": "хаслео бэкап резервная копия",
+          "source": "winget"
+        },
+        {
+          "id": "Veeam.VeeamAgent",
+          "name": "Veeam Agent",
+          "desc": "Резервные копии ПК по расписанию, загрузочный диск",
+          "search": "виам бэкап backup образ",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "security",
+      "name": "Безопасность",
+      "group": "net",
+      "apps": [
+        {
+          "id": "Bitwarden.Bitwarden",
+          "name": "Bitwarden",
+          "desc": "Пароли с бесплатной синхронизацией между устройствами",
+          "search": "битварден менеджер паролей",
+          "source": "winget"
+        },
+        {
+          "id": "KeePassXCTeam.KeePassXC",
+          "name": "KeePassXC",
+          "desc": "Пароли в зашифрованном файле, без облака",
+          "search": "кипас менеджер паролей kdbx",
+          "source": "winget"
+        },
+        {
+          "id": "Malwarebytes.Malwarebytes",
+          "name": "Malwarebytes",
+          "desc": "Проверка на вирусы; защита в реальном времени платная",
+          "search": "малваребайтс антивирус сканер троян",
+          "source": "winget"
+        },
+        {
+          "id": "Malwarebytes.AdwCleaner",
+          "name": "AdwCleaner",
+          "desc": "Удаляет рекламные программы и панели браузера",
+          "search": "адвклинер реклама вирус adware",
+          "source": "winget"
+        },
+        {
+          "id": "IDRIX.VeraCrypt",
+          "name": "VeraCrypt",
+          "desc": "Шифрование дисков, флешек и файлов-контейнеров",
+          "search": "веракрипт truecrypt зашифровать",
+          "source": "winget"
+        },
+        {
+          "id": "DominikReichl.KeePass",
+          "name": "KeePass",
+          "desc": "Исходный KeePass для Windows, расширяется плагинами",
+          "search": "кипас менеджер паролей kdbx",
+          "source": "winget"
+        },
+        {
+          "id": "AgileBits.1Password",
+          "name": "1Password",
+          "desc": "Пароли для семьи и команды, только по подписке",
+          "search": "ванпассворд менеджер паролей",
+          "source": "winget"
+        },
+        {
+          "id": "Proton.ProtonPass",
+          "name": "Proton Pass",
+          "desc": "Пароли и почтовые псевдонимы от создателей Proton Mail",
+          "search": "протон пасс менеджер паролей",
+          "source": "winget"
+        },
+        {
+          "id": "XPDNZJFNCR1B07",
+          "name": "Avast Free Antivirus",
+          "desc": "Бесплатный антивирус с постоянной защитой",
+          "search": "аваст вирусы",
+          "source": "msstore"
+        },
+        {
+          "id": "ESET.Nod32",
+          "name": "ESET NOD32",
+          "desc": "Антивирус по подписке, есть пробный период",
+          "search": "есет нод32 вирусы",
+          "source": "winget"
+        },
+        {
+          "id": "Proton.ProtonAuthenticator",
+          "name": "Proton Authenticator",
+          "desc": "Одноразовые коды для двухфакторного входа",
+          "search": "аутентификатор 2fa totp протон",
+          "source": "winget"
+        },
+        {
+          "id": "Henry++.simplewall",
+          "name": "simplewall",
+          "desc": "Разрешает или запрещает программам доступ в интернет",
+          "search": "фаервол брандмауэр симплволл firewall",
+          "source": "winget"
+        },
+        {
+          "id": "Safing.Portmaster",
+          "name": "Portmaster",
+          "desc": "Показывает соединения программ, блокирует слежку и рекламу",
+          "search": "портмастер фаервол брандмауэр трекеры",
+          "source": "winget"
+        },
+        {
+          "id": "Cryptomator.Cryptomator",
+          "name": "Cryptomator",
+          "desc": "Шифрует папки перед отправкой в облако",
+          "search": "криптоматор шифрование сейф",
+          "source": "winget"
+        },
+        {
+          "id": "Sandboxie.Plus",
+          "name": "Sandboxie-Plus",
+          "desc": "Запускает программы в изолированной песочнице",
+          "search": "сандбокси sandbox изоляция",
+          "source": "winget"
+        },
+        {
+          "id": "GnuPG.Gpg4win",
+          "name": "Gpg4win",
+          "desc": "Шифрование и подпись писем и файлов ключами OpenPGP",
+          "search": "гпг pgp kleopatra клеопатра",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "vpn",
+      "name": "VPN и приватность",
+      "group": "net",
+      "apps": [
+        {
+          "id": "AmneziaVPN.AmneziaVPN",
+          "name": "AmneziaVPN",
+          "desc": "Разворачивает личный VPN на вашем сервере",
+          "search": "амнезия впн self-hosted",
+          "source": "winget"
+        },
+        {
+          "id": "WireGuard.WireGuard",
+          "name": "WireGuard",
+          "desc": "Клиент протокола WireGuard, подключение по файлу .conf",
+          "search": "вайргард вг впн туннель",
+          "source": "winget"
+        },
+        {
+          "id": "OpenVPNTechnologies.OpenVPN",
+          "name": "OpenVPN",
+          "desc": "Клиент протокола OpenVPN, подключение по файлу .ovpn",
+          "search": "опенвпн впн корпоративный",
+          "source": "winget"
+        },
+        {
+          "id": "Proton.ProtonVPN",
+          "name": "Proton VPN",
+          "desc": "VPN из Швейцарии, есть бесплатный тариф без лимита трафика",
+          "search": "протон впн",
+          "source": "winget"
+        },
+        {
+          "id": "Cloudflare.Warp",
+          "name": "Cloudflare WARP",
+          "desc": "Шифрует трафик через сеть Cloudflare, DNS 1.1.1.1",
+          "search": "варп клаудфлер впн one client",
+          "source": "winget"
+        },
+        {
+          "id": "Tailscale.Tailscale",
+          "name": "Tailscale",
+          "desc": "Связывает свои устройства в частную сеть без настройки роутера",
+          "search": "тейлскейл mesh впн vpn",
+          "source": "winget"
+        },
+        {
+          "id": "Famatech.RadminVPN",
+          "name": "Radmin VPN",
+          "desc": "Виртуальная локальная сеть, часто для игр по LAN",
+          "search": "радмин впн хамачи hamachi",
+          "source": "winget"
+        },
+        {
+          "id": "Hiddify.Next",
+          "name": "Hiddify",
+          "desc": "Клиент для VLESS, Trojan, Shadowsocks и Hysteria",
+          "search": "хиддифай влесс прокси xray",
+          "source": "winget"
+        },
+        {
+          "id": "2dust.v2rayN",
+          "name": "v2rayN",
+          "desc": "Клиент для Xray и sing-box с подробными настройками",
+          "search": "в2рей vless vmess прокси",
+          "source": "winget"
+        },
+        {
+          "id": "ZeroTier.ZeroTierOne",
+          "name": "ZeroTier",
+          "desc": "Виртуальная локальная сеть с управлением через сайт",
+          "search": "зеротир впн vpn lan",
+          "source": "winget"
+        },
+        {
+          "id": "Windscribe.Windscribe",
+          "name": "Windscribe",
+          "desc": "VPN с блокировкой рекламы, бесплатно с лимитом трафика",
+          "search": "виндскрайб впн",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "remote",
+      "name": "Удалённый доступ",
+      "group": "net",
+      "apps": [
+        {
+          "id": "AnyDesk.AnyDesk",
+          "name": "AnyDesk",
+          "desc": "Подключение по номеру, бесплатно для личных целей",
+          "search": "анидеск энидеск удалёнка рабочий стол",
+          "source": "winget"
+        },
+        {
+          "id": "TeamViewer.TeamViewer",
+          "name": "TeamViewer",
+          "desc": "Удалённая помощь и доступ, бесплатно для личных целей",
+          "search": "тимвивер тимвьювер рабочий стол",
+          "source": "winget"
+        },
+        {
+          "id": "TeamViewer.TeamViewer.QuickSupport",
+          "name": "TeamViewer QuickSupport",
+          "desc": "Для того, кому помогают: показывает ID и пароль",
+          "search": "тимвивер квиксаппорт поддержка qs",
+          "source": "winget"
+        },
+        {
+          "id": "Google.ChromeRemoteDesktopHost",
+          "name": "Chrome Remote Desktop",
+          "desc": "Доступ к этому компьютеру через браузер и аккаунт Google",
+          "search": "хром удалённый рабочий стол гугл",
+          "source": "winget"
+        },
+        {
+          "id": "Parsec.Parsec",
+          "name": "Parsec",
+          "desc": "Удалённый экран с малой задержкой: игры, монтаж, 3D",
+          "search": "парсек стриминг рабочий стол",
+          "source": "winget"
+        },
+        {
+          "id": "GlavSoft.TightVNC",
+          "name": "TightVNC",
+          "desc": "Сервер и клиент VNC с простыми настройками",
+          "search": "тайтвнц внц удалёнка",
+          "source": "winget"
+        },
+        {
+          "id": "uvncbvba.UltraVNC",
+          "name": "UltraVNC",
+          "desc": "Сервер и клиент VNC с передачей файлов и чатом",
+          "search": "ультравнц внц удалёнка",
+          "source": "winget"
+        },
+        {
+          "id": "RealVNC.VNCConnect.Viewer",
+          "name": "RealVNC Viewer",
+          "desc": "Только клиент: подключается к любым серверам VNC",
+          "search": "реалвнц внц вьювер",
+          "source": "winget"
+        },
+        {
+          "id": "Famatech.Radmin.Client",
+          "name": "Radmin Viewer",
+          "desc": "Подключение к компьютерам, где стоит Radmin Server",
+          "search": "радмин вьювер клиент администрирование",
+          "source": "winget"
+        },
+        {
+          "id": "Famatech.Radmin.Server",
+          "name": "Radmin Server",
+          "desc": "Открывает этот компьютер для подключений из Radmin Viewer",
+          "search": "радмин сервер администрирование",
+          "source": "winget"
+        },
+        {
+          "id": "NoMachine.NoMachine",
+          "name": "NoMachine",
+          "desc": "Удалённый стол со звуком и USB, в том числе для Linux",
+          "search": "ноумашин nx линукс",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "admin",
+      "name": "Сеть и админам",
+      "group": "net",
+      "apps": [
+        {
+          "id": "PuTTY.PuTTY",
+          "name": "PuTTY",
+          "desc": "Клиент SSH, Telnet и COM-порта",
+          "search": "путти терминал консоль",
+          "source": "winget"
+        },
+        {
+          "id": "WinSCP.WinSCP",
+          "name": "WinSCP",
+          "desc": "Файлы на сервере по SFTP, SCP, FTP и S3, две панели",
+          "search": "винсцп фтп клиент filezilla",
+          "source": "winget"
+        },
+        {
+          "id": "WiresharkFoundation.Wireshark",
+          "name": "Wireshark",
+          "desc": "Захват и разбор сетевого трафика",
+          "search": "вайршарк сниффер пакеты pcap",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.Sysinternals.Suite",
+          "name": "Sysinternals Suite",
+          "desc": "Утилиты Microsoft: Process Explorer, Autoruns, PsTools",
+          "search": "сисинтерналс procmon автозагрузка процессы",
+          "source": "winget"
+        },
+        {
+          "id": "Mikrotik.Winbox",
+          "name": "WinBox",
+          "desc": "Настройка роутеров MikroTik",
+          "search": "винбокс микротик routeros",
+          "source": "winget"
+        },
+        {
+          "id": "Famatech.AdvancedIPScanner",
+          "name": "Advanced IP Scanner",
+          "desc": "Находит устройства в сети, открывает общие папки и RDP",
+          "search": "айпи сканер адреса локальная",
+          "source": "winget"
+        },
+        {
+          "id": "Mobatek.MobaXterm",
+          "name": "MobaXterm",
+          "desc": "SSH, RDP, VNC, SFTP и X-сервер во вкладках",
+          "search": "мобаикстерм терминал консоль",
+          "source": "winget"
+        },
+        {
+          "id": "Insecure.Nmap",
+          "name": "Nmap",
+          "desc": "Сканирует порты и службы, с графической оболочкой Zenmap",
+          "search": "нмап сканер безопасность",
+          "source": "winget"
+        },
+        {
+          "id": "Termius.Termius",
+          "name": "Termius",
+          "desc": "SSH-клиент с синхронизацией серверов между устройствами",
+          "search": "термиус терминал консоль",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.Sysinternals.RDCMan",
+          "name": "RDCMan",
+          "desc": "Много подключений RDP в одном окне, от Microsoft",
+          "search": "рдп менеджер remote desktop connection",
+          "source": "winget"
+        },
+        {
+          "id": "angryziber.AngryIPScanner",
+          "name": "Angry IP Scanner",
+          "desc": "Проверяет диапазон адресов и портов, выгружает в файл",
+          "search": "айпи сканер сеть ipscan",
+          "source": "winget"
+        },
+        {
+          "id": "BornToBeRoot.NETworkManager",
+          "name": "NETworkManager",
+          "desc": "Ping, порты, DNS, Wi-Fi, RDP и SSH в одной программе",
+          "search": "сеть диагностика пинг сканер",
+          "source": "winget"
+        },
+        {
+          "id": "leeter.WinMTR",
+          "name": "WinMTR",
+          "desc": "Показывает потери и задержку на каждом узле маршрута",
+          "search": "винмтр трассировка пинг traceroute",
+          "source": "winget"
+        },
+        {
+          "id": "ar51an.iPerf3",
+          "name": "iPerf3",
+          "desc": "Измеряет скорость сети между двумя компьютерами",
+          "search": "айперф тест пропускная способность",
+          "source": "winget"
+        },
+        {
+          "id": "Iterate.Cyberduck",
+          "name": "Cyberduck",
+          "desc": "FTP, SFTP, WebDAV, S3 и облачные диски",
+          "search": "сайбердак фтп клиент filezilla",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.WindowsAdminCenter",
+          "name": "Windows Admin Center",
+          "desc": "Управление серверами и ПК с Windows через браузер",
+          "search": "админ центр wac hyper-v",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "editors",
+      "name": "Редакторы и IDE",
+      "group": "dev",
+      "apps": [
+        {
+          "id": "Microsoft.VisualStudioCode",
+          "name": "VS Code",
+          "desc": "Редактор кода от Microsoft с расширениями под любой язык",
+          "search": "вскод визуал студио visual studio vscode",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.VisualStudio.Community",
+          "name": "Visual Studio 2026",
+          "desc": "IDE для C#, C++ и .NET, редакция Community",
+          "search": "визуал студия вижуал шарп vs",
+          "source": "winget",
+          "web": true
+        },
+        {
+          "id": "Anysphere.Cursor",
+          "name": "Cursor",
+          "desc": "Редактор на базе VS Code с ИИ-агентом",
+          "search": "курсор нейросеть ai вайбкодинг",
+          "source": "winget"
+        },
+        {
+          "id": "Notepad++.Notepad++",
+          "name": "Notepad++",
+          "desc": "Текстовый редактор с подсветкой синтаксиса и вкладками",
+          "search": "нотпад блокнот плюс notepad",
+          "source": "winget"
+        },
+        {
+          "id": "JetBrains.PyCharm",
+          "name": "PyCharm",
+          "desc": "IDE для Python от JetBrains, базовые функции бесплатны",
+          "search": "пайчарм питон джетбрейнс",
+          "source": "winget"
+        },
+        {
+          "id": "JetBrains.IntelliJIDEA",
+          "name": "IntelliJ IDEA",
+          "desc": "IDE для Java и Kotlin, базовые функции бесплатны",
+          "search": "идея интеллидж джава котлин jetbrains",
+          "source": "winget"
+        },
+        {
+          "id": "Google.AndroidStudio",
+          "name": "Android Studio",
+          "desc": "IDE для приложений Android, с эмулятором телефона",
+          "search": "андроид студио гугл мобильная разработка",
+          "source": "winget"
+        },
+        {
+          "id": "JetBrains.WebStorm",
+          "name": "WebStorm",
+          "desc": "IDE для JavaScript и TypeScript от JetBrains",
+          "search": "вебшторм фронтенд js react",
+          "source": "winget"
+        },
+        {
+          "id": "JetBrains.PhpStorm",
+          "name": "PhpStorm",
+          "desc": "IDE для PHP от JetBrains, с поддержкой Laravel и Symfony",
+          "search": "пхпшторм пшп битрикс",
+          "source": "winget"
+        },
+        {
+          "id": "JetBrains.Rider",
+          "name": "Rider",
+          "desc": "IDE для C#, .NET и Unity от JetBrains",
+          "search": "райдер шарп юнити дотнет",
+          "source": "winget"
+        },
+        {
+          "id": "JetBrains.CLion",
+          "name": "CLion",
+          "desc": "IDE для C и C++ от JetBrains, проекты на CMake",
+          "search": "силион си плюс cpp",
+          "source": "winget"
+        },
+        {
+          "id": "JetBrains.Toolbox",
+          "name": "JetBrains Toolbox",
+          "desc": "Ставит и обновляет все IDE JetBrains из одного окна",
+          "search": "тулбокс джетбрейнс менеджер",
+          "source": "winget"
+        },
+        {
+          "id": "SublimeHQ.SublimeText.4",
+          "name": "Sublime Text",
+          "desc": "Редактор кода и текста, пробный период без срока",
+          "search": "саблайм сублайм блокнот",
+          "source": "winget"
+        },
+        {
+          "id": "ZedIndustries.Zed",
+          "name": "Zed",
+          "desc": "Редактор кода на Rust с совместной правкой и ИИ",
+          "search": "зед atom агент",
+          "source": "winget"
+        },
+        {
+          "id": "Google.AntigravityIDE",
+          "name": "Antigravity IDE",
+          "desc": "Редактор кода от Google с ИИ-агентами",
+          "search": "антигравити гугл gemini нейросеть",
+          "source": "winget"
+        },
+        {
+          "id": "ArduinoSA.IDE.stable",
+          "name": "Arduino IDE",
+          "desc": "Прошивка плат Arduino и ESP, скетчи и библиотеки",
+          "search": "ардуино микроконтроллер esp32",
+          "source": "winget"
+        },
+        {
+          "id": "Neovim.Neovim",
+          "name": "Neovim",
+          "desc": "Консольный редактор, форк Vim с настройкой на Lua",
+          "search": "неовим вим nvim терминал",
+          "source": "winget"
+        },
+        {
+          "id": "Unity.UnityHub",
+          "name": "Unity Hub",
+          "desc": "Установка редактора Unity и управление проектами игр",
+          "search": "юнити движок геймдев разработка",
+          "source": "winget"
+        },
+        {
+          "id": "GodotEngine.GodotEngine",
+          "name": "Godot",
+          "desc": "Движок для 2D- и 3D-игр с открытым кодом",
+          "search": "годот геймдев разработка gdscript",
+          "source": "winget"
+        },
+        {
+          "id": "Posit.RStudio",
+          "name": "RStudio",
+          "desc": "Среда для языка R: код, графики, таблицы и отчёты",
+          "search": "рстудио статистика анализ данных posit",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "git",
+      "name": "Git",
+      "group": "dev",
+      "apps": [
+        {
+          "id": "Git.Git",
+          "name": "Git",
+          "desc": "Система контроля версий, основа для остальных клиентов",
+          "search": "гит bash vcs репозиторий",
+          "source": "winget"
+        },
+        {
+          "id": "GitHub.GitHubDesktop",
+          "name": "GitHub Desktop",
+          "desc": "Клиент GitHub с окнами вместо команд, для начинающих",
+          "search": "гитхаб десктоп гит репозиторий",
+          "source": "winget"
+        },
+        {
+          "id": "GitHub.cli",
+          "name": "GitHub CLI",
+          "desc": "Команда gh: pull request, issues и релизы из консоли",
+          "search": "гитхаб кли терминал",
+          "source": "winget"
+        },
+        {
+          "id": "TortoiseGit.TortoiseGit",
+          "name": "TortoiseGit",
+          "desc": "Git в контекстном меню Проводника",
+          "search": "тортойз черепаха гит",
+          "source": "winget"
+        },
+        {
+          "id": "Fork.Fork",
+          "name": "Fork",
+          "desc": "Git-клиент с деревом веток и разбором конфликтов",
+          "search": "форк гит gui",
+          "source": "winget"
+        },
+        {
+          "id": "Atlassian.Sourcetree",
+          "name": "Sourcetree",
+          "desc": "Git-клиент от Atlassian, связан с Bitbucket и Jira",
+          "search": "сорстри соурстри гит битбакет",
+          "source": "winget"
+        },
+        {
+          "id": "Axosoft.GitKraken",
+          "name": "GitKraken",
+          "desc": "Git-клиент с графом коммитов, приватные репо платно",
+          "search": "гиткракен кракен гит",
+          "source": "winget"
+        },
+        {
+          "id": "WinMerge.WinMerge",
+          "name": "WinMerge",
+          "desc": "Сравнение и слияние файлов и папок",
+          "search": "винмердж diff различия merge",
+          "source": "winget"
+        },
+        {
+          "id": "JesseDuffield.lazygit",
+          "name": "lazygit",
+          "desc": "Git прямо в терминале: окна, ветки, коммиты с клавиатуры",
+          "search": "лейзигит гит tui консоль",
+          "source": "winget"
+        },
+        {
+          "id": "GitExtensionsTeam.GitExtensions",
+          "name": "Git Extensions",
+          "desc": "Открытый Git-клиент, встраивается в Visual Studio",
+          "search": "гит экстеншенс gui расширения",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "languages",
+      "name": "Языки и SDK",
+      "group": "dev",
+      "apps": [
+        {
+          "id": "Python.Python.3.15",
+          "name": "Python 3.15",
+          "desc": "Язык Python, текущая ветка, вместе с pip",
+          "search": "питон пайтон пип",
+          "source": "winget"
+        },
+        {
+          "id": "OpenJS.NodeJS.LTS",
+          "name": "Node.js LTS",
+          "desc": "JavaScript вне браузера, вместе с npm",
+          "search": "нода ноджс nodejs",
+          "source": "winget"
+        },
+        {
+          "id": "EclipseAdoptium.Temurin.25.JDK",
+          "name": "Java JDK 25 (Temurin)",
+          "desc": "Сборка OpenJDK с долгой поддержкой, для новых проектов",
+          "search": "джава ява adoptium",
+          "source": "winget"
+        },
+        {
+          "id": "Python.Python.3.14",
+          "name": "Python 3.14",
+          "desc": "Прошлая ветка Python, если библиотеки не готовы к 3.15",
+          "search": "питон пайтон pip",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.DotNet.SDK.10",
+          "name": ".NET SDK 10",
+          "desc": "Сборка программ на C# и F#, версия с долгой поддержкой",
+          "search": "дотнет нет шарп dotnet lts",
+          "source": "winget"
+        },
+        {
+          "id": "GoLang.Go",
+          "name": "Go",
+          "desc": "Язык Go от Google: компилятор и инструменты",
+          "search": "го голанг golang гугл",
+          "source": "winget"
+        },
+        {
+          "id": "Rustlang.Rustup",
+          "name": "Rust",
+          "desc": "Компилятор и Cargo через rustup, нужны Build Tools",
+          "search": "раст карго язык",
+          "source": "winget",
+          "web": true
+        },
+        {
+          "id": "Microsoft.VisualStudio.BuildTools",
+          "name": "VS Build Tools 2026",
+          "desc": "Компилятор MSVC и MSBuild без самой Visual Studio",
+          "search": "билд тулс c++ cpp си",
+          "source": "winget",
+          "web": true
+        },
+        {
+          "id": "EclipseAdoptium.Temurin.21.JDK",
+          "name": "Java JDK 21 (Temurin)",
+          "desc": "Прошлая LTS-версия OpenJDK, её требуют многие проекты",
+          "search": "джава ява adoptium minecraft",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.DotNet.SDK.11",
+          "name": ".NET SDK 11",
+          "desc": "Сборка программ на C# и F#, последняя версия",
+          "search": "дотнет нет шарп dotnet",
+          "source": "winget"
+        },
+        {
+          "id": "PHP.PHP.8.6",
+          "name": "PHP 8.6",
+          "desc": "Язык PHP для сайтов, сборка Thread Safe",
+          "search": "пхп пшп веб",
+          "source": "winget"
+        },
+        {
+          "id": "MSYS2.MSYS2",
+          "name": "MSYS2",
+          "desc": "GCC и MinGW для C и C++, пакеты через pacman",
+          "search": "мингв компилятор cpp си",
+          "source": "winget"
+        },
+        {
+          "id": "Kitware.CMake",
+          "name": "CMake",
+          "desc": "Генератор сборки для проектов на C и C++",
+          "search": "смейк симейк make cpp",
+          "source": "winget"
+        },
+        {
+          "id": "AuthorSoftware.NVMWindows",
+          "name": "NVM for Windows",
+          "desc": "Переключает версии Node.js, ставить вместо Node.js",
+          "search": "нвм нода менеджер nodejs",
+          "source": "winget"
+        },
+        {
+          "id": "astral-sh.uv",
+          "name": "uv",
+          "desc": "Менеджер пакетов и версий Python, замена pip и venv",
+          "search": "юв питон astral poetry",
+          "source": "winget"
+        },
+        {
+          "id": "Anaconda.Miniconda3",
+          "name": "Miniconda",
+          "desc": "Python и менеджер conda без лишних пакетов",
+          "search": "миниконда анаконда anaconda data science",
+          "source": "winget"
+        },
+        {
+          "id": "LLVM.LLVM",
+          "name": "LLVM",
+          "desc": "Компилятор Clang и линкер LLD для C и C++",
+          "search": "кланг ллвм cpp",
+          "source": "winget"
+        },
+        {
+          "id": "Oven-sh.Bun",
+          "name": "Bun",
+          "desc": "Среда JavaScript со сборщиком, замена Node.js и npm",
+          "search": "бан бун typescript",
+          "source": "winget"
+        },
+        {
+          "id": "RProject.R",
+          "name": "R",
+          "desc": "Язык для статистики и графиков",
+          "search": "эр рстудио rstudio анализ данных",
+          "source": "winget"
+        },
+        {
+          "id": "RubyInstallerTeam.RubyWithDevKit.4.0",
+          "name": "Ruby 4.0",
+          "desc": "Язык Ruby с DevKit для сборки gem-пакетов",
+          "search": "руби рельсы rails",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "devtools",
+      "name": "API, базы, отладка",
+      "group": "dev",
+      "apps": [
+        {
+          "id": "postman",
+          "name": "Postman",
+          "desc": "Отправка запросов к API, коллекции и тесты",
+          "search": "постман rest http",
+          "source": "winget",
+          "variants": {
+            "x64": "Postman.Postman",
+            "arm64": "Postman.Postman.arm64"
+          }
+        },
+        {
+          "id": "DBeaver.DBeaver.Community",
+          "name": "DBeaver",
+          "desc": "Клиент для любых баз: PostgreSQL, MySQL, Oracle, SQLite",
+          "search": "дибивер бобёр sql бд субд",
+          "source": "winget"
+        },
+        {
+          "id": "PostgreSQL.PostgreSQL.18",
+          "name": "PostgreSQL 18",
+          "desc": "Сервер баз данных, в комплекте pgAdmin",
+          "search": "постгрес postgres sql бд субд",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.SQLServerManagementStudio.22",
+          "name": "SSMS 22",
+          "desc": "Управление Microsoft SQL Server и Azure SQL",
+          "search": "management studio mssql бд",
+          "source": "winget",
+          "web": true
+        },
+        {
+          "id": "HeidiSQL.HeidiSQL",
+          "name": "HeidiSQL",
+          "desc": "Клиент MariaDB, MySQL, PostgreSQL и SQL Server",
+          "search": "хейди бд база данных",
+          "source": "winget"
+        },
+        {
+          "id": "PostgreSQL.pgAdmin",
+          "name": "pgAdmin 4",
+          "desc": "Клиент PostgreSQL отдельно, без установки сервера",
+          "search": "пгадмин постгрес postgres бд",
+          "source": "winget"
+        },
+        {
+          "id": "Oracle.MySQLWorkbench",
+          "name": "MySQL Workbench",
+          "desc": "Клиент MySQL от Oracle: запросы, схемы, миграция",
+          "search": "воркбенч мускул бд база данных",
+          "source": "winget"
+        },
+        {
+          "id": "MongoDB.Compass.Full",
+          "name": "MongoDB Compass",
+          "desc": "Клиент MongoDB: документы, запросы, индексы",
+          "search": "монго компас nosql бд",
+          "source": "winget"
+        },
+        {
+          "id": "DBBrowserForSQLite.DBBrowserForSQLite",
+          "name": "DB Browser for SQLite",
+          "desc": "Просмотр и правка файлов баз SQLite",
+          "search": "эскулайт sqlitebrowser база бд",
+          "source": "winget"
+        },
+        {
+          "id": "Insomnia.Insomnia",
+          "name": "Insomnia",
+          "desc": "Запросы к REST, GraphQL и gRPC",
+          "search": "инсомния api http",
+          "source": "winget"
+        },
+        {
+          "id": "Bruno.Bruno",
+          "name": "Bruno",
+          "desc": "Запросы к API, коллекции хранятся файлами в Git",
+          "search": "бруно rest http постман",
+          "source": "winget"
+        },
+        {
+          "id": "Telerik.Fiddler.Classic",
+          "name": "Fiddler Classic",
+          "desc": "Прокси для просмотра HTTP и HTTPS трафика программ",
+          "search": "фиддлер сниффер отладка",
+          "source": "winget"
+        },
+        {
+          "id": "LeNgocKhoa.Laragon",
+          "name": "Laragon",
+          "desc": "Локальный веб-сервер: Apache, PHP, MySQL, нужна лицензия",
+          "search": "ларагон xampp openserver денвер",
+          "source": "winget"
+        },
+        {
+          "id": "RedisInsight.RedisInsight",
+          "name": "Redis Insight",
+          "desc": "Клиент Redis: просмотр ключей и команд",
+          "search": "редис инсайт кэш бд",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "containers",
+      "name": "Контейнеры и ВМ",
+      "group": "dev",
+      "apps": [
+        {
+          "id": "Docker.DockerDesktop",
+          "name": "Docker Desktop",
+          "desc": "Контейнеры Linux и Windows, с Compose и Kubernetes",
+          "search": "докер контейнер",
+          "source": "winget"
+        },
+        {
+          "id": "Oracle.VirtualBox",
+          "name": "VirtualBox",
+          "desc": "Виртуальные машины с Linux, Windows и другими ОС",
+          "search": "виртуалбокс виртуалка вм vm",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.WSL",
+          "name": "WSL",
+          "desc": "Подсистема Linux внутри Windows, на ней работает Docker",
+          "search": "линукс всл subsystem",
+          "source": "winget"
+        },
+        {
+          "id": "Canonical.Ubuntu.2404",
+          "name": "Ubuntu 24.04 (WSL)",
+          "desc": "Дистрибутив Linux для WSL, терминал с apt",
+          "search": "убунту линукс",
+          "source": "winget"
+        },
+        {
+          "id": "RedHat.Podman-Desktop",
+          "name": "Podman Desktop",
+          "desc": "Контейнеры без фоновой службы, открытая замена Docker",
+          "search": "подман докер контейнер redhat",
+          "source": "winget"
+        },
+        {
+          "id": "Kubernetes.kubectl",
+          "name": "kubectl",
+          "desc": "Команды для управления кластером Kubernetes",
+          "search": "кубернетес кубктл k8s",
+          "source": "winget"
+        },
+        {
+          "id": "SUSE.RancherDesktop",
+          "name": "Rancher Desktop",
+          "desc": "Контейнеры и локальный Kubernetes, бесплатно для компаний",
+          "search": "ранчер докер docker k8s",
+          "source": "winget"
+        },
+        {
+          "id": "Kubernetes.minikube",
+          "name": "minikube",
+          "desc": "Учебный кластер Kubernetes на своём компьютере",
+          "search": "миникуб кубернетес k8s",
+          "source": "winget"
+        },
+        {
+          "id": "Helm.Helm",
+          "name": "Helm",
+          "desc": "Пакетный менеджер для Kubernetes",
+          "search": "хелм кубернетес чарты k8s",
+          "source": "winget"
+        },
+        {
+          "id": "Freelensapp.Freelens",
+          "name": "Freelens",
+          "desc": "Кластеры Kubernetes в окне, открытый форк Lens",
+          "search": "фриленс кубернетес openlens k8s",
+          "source": "winget"
+        },
+        {
+          "id": "SoftwareFreedomConservancy.QEMU",
+          "name": "QEMU",
+          "desc": "Эмулятор машин, в том числе ARM и RISC-V",
+          "search": "кему виртуалка виртуальная vm",
+          "source": "winget"
+        }
+      ]
+    },
+    {
+      "slug": "terminals",
+      "name": "Терминал",
+      "group": "dev",
+      "apps": [
+        {
+          "id": "Microsoft.WindowsTerminal",
+          "name": "Windows Terminal",
+          "desc": "Вкладки и профили для PowerShell, cmd и WSL",
+          "search": "терминал виндовс консоль командная строка",
+          "source": "winget"
+        },
+        {
+          "id": "Microsoft.PowerShell",
+          "name": "PowerShell 7",
+          "desc": "Новая оболочка, ставится рядом со встроенной 5.1",
+          "search": "повершелл павершелл pwsh консоль",
+          "source": "winget"
+        },
+        {
+          "id": "JanDeDobbeleer.OhMyPosh",
+          "name": "Oh My Posh",
+          "desc": "Темы для строки приглашения PowerShell и других оболочек",
+          "search": "ох май пош ohmyposh prompt",
+          "source": "winget"
+        },
+        {
+          "id": "junegunn.fzf",
+          "name": "fzf",
+          "desc": "Нечёткий поиск по файлам, истории и любым спискам",
+          "search": "фзф fuzzy finder",
+          "source": "winget"
+        },
+        {
+          "id": "BurntSushi.ripgrep.MSVC",
+          "name": "ripgrep",
+          "desc": "Поиск текста по папкам, учитывает .gitignore",
+          "search": "рипгреп rg grep греп",
+          "source": "winget"
+        },
+        {
+          "id": "jqlang.jq",
+          "name": "jq",
+          "desc": "Фильтры и выборка из JSON в командной строке",
+          "search": "джейкью жсон парсер",
+          "source": "winget"
+        },
+        {
+          "id": "Starship.Starship",
+          "name": "Starship",
+          "desc": "Строка приглашения для любой оболочки, один файл настроек",
+          "search": "старшип prompt тема промпт",
+          "source": "winget"
+        },
+        {
+          "id": "gerardog.gsudo",
+          "name": "gsudo",
+          "desc": "Команда sudo: права администратора в том же окне",
+          "search": "судо админ uac",
+          "source": "winget"
+        },
+        {
+          "id": "ajeetdsouza.zoxide",
+          "name": "zoxide",
+          "desc": "Переход в папки по части имени, замена cd",
+          "search": "зоксайд навигация каталог",
+          "source": "winget"
+        },
+        {
+          "id": "sharkdp.bat",
+          "name": "bat",
+          "desc": "Вывод файлов с подсветкой синтаксиса, замена cat",
+          "search": "бат просмотр текста",
+          "source": "winget"
+        },
+        {
+          "id": "sharkdp.fd",
+          "name": "fd",
+          "desc": "Поиск файлов по имени, замена find",
+          "search": "фд каталог найти",
+          "source": "winget"
+        },
+        {
+          "id": "Fastfetch-cli.Fastfetch",
+          "name": "Fastfetch",
+          "desc": "Сводка о системе и железе с логотипом ОС",
+          "search": "фастфетч neofetch неофетч",
+          "source": "winget"
+        },
+        {
+          "id": "Eugeny.Tabby",
+          "name": "Tabby",
+          "desc": "Терминал с вкладками, SSH и менеджером подключений",
+          "search": "табби terminus консоль",
+          "source": "winget"
+        },
+        {
+          "id": "Warp.Warp",
+          "name": "Warp",
+          "desc": "Терминал с блоками команд и ИИ-агентом",
+          "search": "варп консоль ai нейросеть",
+          "source": "winget"
+        }
+      ]
+    }
+  ],
+  "packs": [
+    {
+      "slug": "fresh",
+      "name": "После установки Windows",
+      "desc": "Компоненты, без которых часть программ и игр не запускается",
+      "apps": [
+        "vcredist-v14",
+        "vcredist-2013",
+        "vcredist-2012",
+        "vcredist-2010",
+        "vcredist-2008",
+        "vcredist-2005",
+        "Microsoft.DotNet.DesktopRuntime.10",
+        "Microsoft.DotNet.DesktopRuntime.11",
+        "Microsoft.DotNet.DesktopRuntime.8",
+        "Microsoft.DotNet.DesktopRuntime.9",
+        "Microsoft.DotNet.DesktopRuntime.6",
+        "Microsoft.DirectX",
+        "CreativeTechnology.OpenAL",
+        "Microsoft.XNARedist",
+        "EclipseAdoptium.Temurin.8.JRE",
+        "Microsoft.EdgeWebView2Runtime"
+      ]
+    },
+    {
+      "slug": "basics",
+      "name": "Повседневный минимум",
+      "desc": "Браузер, мессенджер, архиватор, плеер, офис, просмотр PDF и торренты",
+      "apps": [
+        "vcredist-v14",
+        "Google.Chrome",
+        "Telegram.TelegramDesktop",
+        "7zip.7zip",
+        "VideoLAN.VLC",
+        "ONLYOFFICE.DesktopEditors",
+        "SumatraPDF.SumatraPDF",
+        "qBittorrent.qBittorrent",
+        "voidtools.Everything"
+      ]
+    },
+    {
+      "slug": "dev",
+      "name": "Для IT и разработки",
+      "desc": "Для программиста: редактор, Git, Python, Node.js, Docker и все Visual C++",
+      "apps": [
+        "vcredist-v14",
+        "vcredist-2013",
+        "vcredist-2012",
+        "vcredist-2010",
+        "vcredist-2008",
+        "vcredist-2005",
+        "Microsoft.WSL",
+        "Microsoft.VisualStudioCode",
+        "Git.Git",
+        "GitHub.GitHubDesktop",
+        "GitHub.cli",
+        "Microsoft.WindowsTerminal",
+        "Microsoft.PowerShell",
+        "Python.Python.3.15",
+        "OpenJS.NodeJS.LTS",
+        "Docker.DockerDesktop",
+        "postman",
+        "DBeaver.DBeaver.Community",
+        "Microsoft.PowerToys"
+      ]
+    },
+    {
+      "slug": "games",
+      "name": "Игры",
+      "desc": "Библиотеки для старых и новых игр, магазины, голосовая связь и счётчик FPS",
+      "apps": [
+        "vcredist-v14",
+        "vcredist-2013",
+        "vcredist-2012",
+        "vcredist-2010",
+        "vcredist-2008",
+        "vcredist-2005",
+        "Microsoft.DirectX",
+        "CreativeTechnology.OpenAL",
+        "Microsoft.XNARedist",
+        "Nvidia.PhysX",
+        "Nvidia.PhysXLegacy",
+        "Valve.Steam",
+        "EpicGames.EpicGamesLauncher",
+        "GOG.Galaxy",
+        "discord",
+        "Guru3D.Afterburner"
+      ]
+    },
+    {
+      "slug": "office",
+      "name": "Учёба и офис",
+      "desc": "Для учёбы и работы: документы, PDF, сканы, почта, созвоны и конспекты",
+      "apps": [
+        "vcredist-v14",
+        "ONLYOFFICE.DesktopEditors",
+        "SumatraPDF.SumatraPDF",
+        "geeksoftwareGmbH.PDF24Creator",
+        "Cyanfish.NAPS2",
+        "7zip.7zip",
+        "Mozilla.Thunderbird.ru",
+        "Zoom.Zoom",
+        "Obsidian.Obsidian",
+        "DigitalScholar.Zotero",
+        "Anki.Anki",
+        "GeoGebra.Classic",
+        "KDE.CrowTranslate",
+        "JGraph.Draw"
+      ]
+    },
+    {
+      "slug": "creator",
+      "name": "Видео, звук, графика",
+      "desc": "Запись экрана, монтаж, звук, фото, рисование, вектор и 3D без подписок",
+      "apps": [
+        "vcredist-v14",
+        "Microsoft.DotNet.DesktopRuntime.10",
+        "OBSProject.OBSStudio",
+        "Meltytech.Shotcut",
+        "HandBrake.HandBrake",
+        "Audacity.Audacity",
+        "GIMP.GIMP.3",
+        "KDE.Krita",
+        "Inkscape.Inkscape",
+        "darktable.darktable",
+        "BlenderFoundation.Blender",
+        "Nikse.SubtitleEdit",
+        "VideoLAN.VLC"
+      ]
+    },
+    {
+      "slug": "admin",
+      "name": "Сисадмину",
+      "desc": "Для сисадмина: сеть, SSH, диагностика, драйверы и загрузочные флешки",
+      "apps": [
+        "vcredist-v14",
+        "Microsoft.PowerShell",
+        "Microsoft.WindowsTerminal",
+        "Microsoft.Sysinternals.Suite",
+        "PuTTY.PuTTY",
+        "WinSCP.WinSCP",
+        "WiresharkFoundation.Wireshark",
+        "Famatech.AdvancedIPScanner",
+        "leeter.WinMTR",
+        "ar51an.iPerf3",
+        "Notepad++.Notepad++",
+        "7zip.7zip",
+        "CrystalDewWorld.CrystalDiskInfo",
+        "CPUID.CPU-Z",
+        "WinDirStat.WinDirStat",
+        "Klocman.BulkCrapUninstaller",
+        "GlennDelahoy.SnappyDriverInstallerOrigin",
+        "Rufus.Rufus"
+      ]
+    },
+    {
+      "slug": "privacy",
+      "name": "Пароли, VPN, приватность",
+      "desc": "Пароли, коды входа, шифрование, VPN и контроль доступа программ в сеть",
+      "apps": [
+        "vcredist-v14",
+        "WinFsp.WinFsp",
+        "KeePassXCTeam.KeePassXC",
+        "Proton.ProtonAuthenticator",
+        "Brave.Brave",
+        "Proton.ProtonVPN",
+        "OpenWhisperSystems.Signal",
+        "IDRIX.VeraCrypt",
+        "Cryptomator.Cryptomator",
+        "GnuPG.Gpg4win",
+        "Henry++.simplewall",
+        "OO-Software.ShutUp10"
+      ]
+    }
+  ]
+}

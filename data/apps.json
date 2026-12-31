@@ -1,0 +1,4044 @@
+{
+ "updated": "2026-12-31",
+ "total": 19242,
+ "apps": {
+  "vcredist-v14": {
+   "arch": {
+    "x64": 18863624,
+    "x86": 6919464,
+    "arm64": 11967280
+   },
+   "version": "14.52.37029.0",
+   "publisher": "Microsoft Corporation",
+   "icon": "icons/vcredist-v14.webp"
+  },
+  "vcredist-2013": {
+   "arch": {
+    "x64": 7200744,
+    "x86": 6510136
+   },
+   "version": "12.0.40664.0",
+   "publisher": "Microsoft Corporation",
+   "icon": "icons/vcredist-2013.webp"
+  },
+  "vcredist-2012": {
+   "arch": {
+    "x64": 7186992,
+    "x86": 6554576
+   },
+   "version": "11.0.61030.0",
+   "publisher": "Microsoft Corporation",
+   "icon": "icons/vcredist-2012.webp"
+  },
+  "vcredist-2010": {
+   "arch": {
+    "x64": 10277328,
+    "x86": 8993744
+   },
+   "version": "10.0.40219",
+   "publisher": "Microsoft Corporation",
+   "icon": "icons/vcredist-2010.webp"
+  },
+  "vcredist-2008": {
+   "arch": {
+    "x64": 5211080,
+    "x86": 4483040
+   },
+   "version": "9.0.30729.6161",
+   "publisher": "Microsoft Corporation",
+   "icon": "icons/vcredist-2008.webp"
+  },
+  "vcredist-2005": {
+   "arch": {
+    "x64": 3179000,
+    "x86": 2710520
+   },
+   "version": "8.0.61000",
+   "publisher": "Microsoft Corporation",
+   "icon": "icons/vcredist-2005.webp"
+  },
+  "Microsoft.DirectX": {
+   "version": "9.29.1974.0",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "any": 295320
+   },
+   "icon": "icons/microsoft-directx.webp"
+  },
+  "Microsoft.DotNet.DesktopRuntime.10": {
+   "version": "10.0.16",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 60025416,
+    "x86": 55595352,
+    "arm64": 54055224
+   },
+   "icon": "icons/microsoft-dotnet-desktopruntime-10.webp"
+  },
+  "Microsoft.DotNet.DesktopRuntime.8": {
+   "version": "8.0.34",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 58431296,
+    "x86": 53693344,
+    "arm64": 54193208
+   },
+   "icon": "icons/microsoft-dotnet-desktopruntime-8.webp"
+  },
+  "Microsoft.DotNet.DesktopRuntime.6": {
+   "version": "6.0.36",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 57380656,
+    "x86": 52173224,
+    "arm64": 51501856
+   },
+   "icon": "icons/microsoft-dotnet-desktopruntime-6.webp"
+  },
+  "Microsoft.DotNet.DesktopRuntime.9": {
+   "version": "9.0.23",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 60732976,
+    "x86": 55523896,
+    "arm64": 56070072
+   },
+   "icon": "icons/microsoft-dotnet-desktopruntime-9.webp"
+  },
+  "Microsoft.DotNet.DesktopRuntime.7": {
+   "version": "7.0.20",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 58011208,
+    "x86": 53193856,
+    "arm64": 53485664
+   },
+   "icon": "icons/microsoft-dotnet-desktopruntime-7.webp"
+  },
+  "Microsoft.DotNet.DesktopRuntime.11": {
+   "version": "11.0.1",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 62426352,
+    "x86": 57730344,
+    "arm64": 56241704
+   },
+   "icon": "icons/microsoft-dotnet-desktopruntime-11.webp"
+  },
+  "Microsoft.DotNet.DesktopRuntime.5": {
+   "version": "5.0.17",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 55338488,
+    "x86": 49729032,
+    "arm64": 49734392
+   },
+   "icon": "icons/microsoft-dotnet-desktopruntime-5.webp"
+  },
+  "Microsoft.DotNet.DesktopRuntime.3_1": {
+   "version": "3.1.32",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 54712856,
+    "x86": 49125288
+   },
+   "icon": "icons/microsoft-dotnet-desktopruntime-3-1.webp"
+  },
+  "Microsoft.DotNet.Framework.Runtime": {
+   "version": "4.8.1",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "any": 77688504
+   },
+   "icon": "icons/microsoft-dotnet-framework-runtime.webp"
+  },
+  "CreativeTechnology.OpenAL": {
+   "version": "1.1",
+   "publisher": "Creative Technology Ltd.",
+   "arch": {
+    "x86": 590434
+   },
+   "icon": "icons/creativetechnology-openal.webp"
+  },
+  "Microsoft.XNARedist": {
+   "version": "4.0.30901.0",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x86": 7059456
+   },
+   "icon": "icons/microsoft-xnaredist.webp"
+  },
+  "Nvidia.PhysX": {
+   "version": "9.26.0703",
+   "publisher": "NVIDIA Corporation",
+   "arch": {
+    "x86": 34979112
+   },
+   "icon": "icons/nvidia-physx.webp"
+  },
+  "Nvidia.PhysXLegacy": {
+   "version": "9.13.0604",
+   "publisher": "NVIDIA Corporation",
+   "arch": {
+    "x86": 20154368
+   },
+   "icon": "icons/nvidia-physxlegacy.webp"
+  },
+  "KhronosGroup.VulkanRT": {
+   "version": "1.4.370.0",
+   "publisher": "LunarG Inc.",
+   "arch": {
+    "x64": 25706936,
+    "arm64": 23569848
+   },
+   "icon": "icons/khronosgroup-vulkanrt.webp"
+  },
+  "Oracle.JavaRuntimeEnvironment": {
+   "version": "8.0.5130.4",
+   "publisher": "Oracle Corporation",
+   "arch": {
+    "x64": 78971552,
+    "x86": 48817824
+   },
+   "icon": "icons/oracle-javaruntimeenvironment.webp"
+  },
+  "EclipseAdoptium.Temurin.8.JRE": {
+   "version": "8.0.514.1",
+   "publisher": "Eclipse Adoptium",
+   "arch": {
+    "x64": 32038912
+   },
+   "icon": "icons/eclipseadoptium-temurin-8-jre.webp"
+  },
+  "EclipseAdoptium.Temurin.21.JRE": {
+   "version": "21.0.13.102",
+   "publisher": "Eclipse Adoptium",
+   "arch": {
+    "x64": 35024896
+   },
+   "icon": "icons/eclipseadoptium-temurin-21-jre.webp"
+  },
+  "EclipseAdoptium.Temurin.17.JRE": {
+   "version": "17.0.21.102",
+   "publisher": "Eclipse Adoptium",
+   "arch": {
+    "x64": 31694848
+   },
+   "icon": "icons/eclipseadoptium-temurin-17-jre.webp"
+  },
+  "EclipseAdoptium.Temurin.25.JRE": {
+   "version": "25.0.5.102",
+   "publisher": "Eclipse Adoptium",
+   "arch": {
+    "x64": 42803200
+   },
+   "icon": "icons/eclipseadoptium-temurin-25-jre.webp"
+  },
+  "Microsoft.EdgeWebView2Runtime": {
+   "version": "159.0.4402.72",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 295136992,
+    "x86": 251202272,
+    "arm64": 284496096
+   },
+   "icon": "icons/microsoft-edgewebview2runtime.webp"
+  },
+  "Microsoft.VSTOR": {
+   "version": "10.0.60917",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x86": 41828424
+   },
+   "icon": "icons/microsoft-vstor.webp"
+  },
+  "Microsoft.WindowsAppRuntime.1.8": {
+   "version": "1.8.12",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 106879800,
+    "x86": 106831160,
+    "arm64": 106880824
+   },
+   "icon": "icons/microsoft-windowsappruntime-1-8.webp"
+  },
+  "Microsoft.DotNet.AspNetCore.10": {
+   "version": "10.0.16",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 11315560,
+    "x86": 10795592,
+    "arm64": 10771256
+   },
+   "icon": "icons/microsoft-dotnet-aspnetcore-10.webp"
+  },
+  "Microsoft.DotNet.AspNetCore.8": {
+   "version": "8.0.34",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 10506336,
+    "x86": 9724064,
+    "arm64": 10023040
+   },
+   "icon": "icons/microsoft-dotnet-aspnetcore-8.webp"
+  },
+  "9MVZQVXJBQ9V": {
+   "version": "2.0.35.0",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "any": 5667022
+   },
+   "icon": "icons/9mvzqvxjbq9v.webp"
+  },
+  "9PMMSR1CGPWG": {
+   "version": "1.2.70.0",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "any": 22203846
+   },
+   "icon": "icons/9pmmsr1cgpwg.webp"
+  },
+  "ViGEm.ViGEmBus": {
+   "version": "1.22.0",
+   "publisher": "Nefarius Software Solutions e.U.",
+   "arch": {
+    "any": 6278576
+   },
+   "icon": "icons/vigem-vigembus.webp"
+  },
+  "WinFsp.WinFsp": {
+   "version": "2.2.26323",
+   "publisher": "Navimatics LLC",
+   "arch": {
+    "x86": 2220032
+   },
+   "icon": "icons/winfsp-winfsp.webp"
+  },
+  "Microsoft.AccessDatabaseEngine.2016": {
+   "version": "16.0.5044.1000",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 83400344,
+    "x86": 81621424
+   },
+   "icon": "icons/microsoft-accessdatabaseengine-2016.webp"
+  },
+  "Google.Chrome": {
+   "version": "159.0.8154.113",
+   "publisher": "Google LLC",
+   "arch": {
+    "x64": 169691770,
+    "x86": 152805140,
+    "arm64": 171675935
+   },
+   "icon": "icons/google-chrome.webp"
+  },
+  "Yandex.Browser": {
+   "version": "26.12.1.2556",
+   "publisher": "Yandex",
+   "arch": {
+    "x64": 231117008
+   },
+   "icon": "icons/yandex-browser.webp"
+  },
+  "Mozilla.Firefox.ru": {
+   "version": "162.0.2",
+   "publisher": "Mozilla",
+   "arch": {
+    "x64": 97947992,
+    "x86": 86445096,
+    "arm64": 93886224
+   },
+   "icon": "icons/mozilla-firefox-ru.webp"
+  },
+  "Opera.Opera": {
+   "version": "142.0.6098.63",
+   "publisher": "Opera Software",
+   "arch": {
+    "x64": 147453248,
+    "x86": 131832312,
+    "arm64": 150729208
+   },
+   "icon": "icons/opera-opera.webp"
+  },
+  "Opera.OperaGX": {
+   "version": "142.0.6098.68",
+   "publisher": "Opera Software",
+   "arch": {
+    "x64": 191044224,
+    "x86": 175246496
+   },
+   "icon": "icons/opera-operagx.webp"
+  },
+  "Brave.Brave": {
+   "version": "159.1.101.68",
+   "publisher": "Brave Software Inc",
+   "arch": {
+    "x64": 175736160,
+    "x86": 157964640,
+    "arm64": 177544544
+   },
+   "icon": "icons/brave-brave.webp"
+  },
+  "Vivaldi.Vivaldi": {
+   "version": "8.3.4191.69",
+   "publisher": "Vivaldi Technologies AS.",
+   "arch": {
+    "x64": 160173992,
+    "x86": 148178856,
+    "arm64": 164670888
+   },
+   "icon": "icons/vivaldi-vivaldi.webp"
+  },
+  "Microsoft.Edge": {
+   "version": "159.0.4402.70",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 295731200,
+    "x86": 251817984,
+    "arm64": 285130752
+   },
+   "icon": "icons/microsoft-edge.webp"
+  },
+  "TorProject.TorBrowser": {
+   "version": "16.0.4",
+   "publisher": "Tor Project",
+   "arch": {
+    "x64": 126601632,
+    "x86": 125456080
+   },
+   "icon": "icons/torproject-torbrowser.webp"
+  },
+  "Zen-Team.Zen-Browser": {
+   "version": "1.28b",
+   "publisher": "Zen OSS Team",
+   "arch": {
+    "x64": 121100872,
+    "arm64": 115537264
+   },
+   "icon": "icons/zen-team-zen-browser.webp"
+  },
+  "LibreWolf.LibreWolf": {
+   "version": "162.0.1-1",
+   "publisher": "LibreWolf",
+   "arch": {
+    "x64": 175364704,
+    "arm64": 167874856
+   },
+   "icon": "icons/librewolf-librewolf.webp"
+  },
+  "CryptoPro.Chromium-Gost": {
+   "version": "156.0.8078.159",
+   "publisher": "The Chromium-Gost Authors",
+   "arch": {
+    "x64": 130926760,
+    "x86": 120560808
+   },
+   "icon": "icons/cryptopro-chromium-gost.webp"
+  },
+  "Waterfox.Waterfox": {
+   "version": "6.7.11",
+   "publisher": "BrowserWorks",
+   "arch": {
+    "x64": 106319752,
+    "arm64": 103570608
+   },
+   "icon": "icons/waterfox-waterfox.webp"
+  },
+  "eloston.ungoogled-chromium": {
+   "version": "158.0.8127.36",
+   "publisher": "ungoogled-chromium Authors",
+   "arch": {
+    "x64": 132453376,
+    "x86": 123089920,
+    "arm64": 138182144
+   },
+   "icon": "icons/eloston-ungoogled-chromium.webp"
+  },
+  "Telegram.TelegramDesktop": {
+   "version": "7.6.0",
+   "publisher": "Telegram FZ-LLC",
+   "arch": {
+    "x64": 71542088,
+    "x86": 65377824,
+    "arm64": 64467464
+   },
+   "icon": "icons/telegram-telegramdesktop.webp"
+  },
+  "9NKSQGP7F2NH": {
+   "version": "2.2648.101.0",
+   "publisher": "WhatsApp Inc.",
+   "arch": {
+    "any": 279810552
+   },
+   "icon": "icons/9nksqgp7f2nh.webp"
+  },
+  "CommunicationPlatform.MAX": {
+   "version": "26.46.0",
+   "publisher": "Communication Platform LLC",
+   "arch": {
+    "x64": 268263424
+   },
+   "icon": "icons/communicationplatform-max.webp"
+  },
+  "discord": {
+   "arch": {
+    "x64": 164678072,
+    "arm64": 162286008
+   },
+   "version": "1.0.9275",
+   "publisher": "Discord Inc.",
+   "icon": "icons/discord.webp"
+  },
+  "Zoom.Zoom": {
+   "version": "7.3.55624",
+   "publisher": "Zoom",
+   "arch": {
+    "x64": 222436864,
+    "arm64": 138730496
+   },
+   "icon": "icons/zoom-zoom.webp"
+  },
+  "Rakuten.Viber": {
+   "version": "29.11.0.0",
+   "publisher": "Rakuten",
+   "arch": {
+    "x64": 151941120
+   },
+   "icon": "icons/rakuten-viber.webp"
+  },
+  "OpenWhisperSystems.Signal": {
+   "version": "8.39.3",
+   "publisher": "Signal Messenger, LLC",
+   "arch": {
+    "x64": 285457264
+   },
+   "icon": "icons/openwhispersystems-signal.webp"
+  },
+  "Microsoft.Teams": {
+   "version": "26334.1708.5530.6563",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 307625040,
+    "x86": 286215603,
+    "arm64": 310746416
+   },
+   "icon": "icons/microsoft-teams.webp"
+  },
+  "SlackTechnologies.Slack": {
+   "version": "4.53.304",
+   "publisher": "Slack Technologies Inc.",
+   "arch": {
+    "x64": 166856256,
+    "arm64": 170332256
+   },
+   "icon": "icons/slacktechnologies-slack.webp"
+  },
+  "TeamSpeakSystems.TeamSpeakClient": {
+   "version": "3.6.2",
+   "publisher": "TeamSpeak Systems GmbH",
+   "arch": {
+    "x64": 113041880,
+    "x86": 90800584
+   },
+   "icon": "icons/teamspeaksystems-teamspeakclient.webp"
+  },
+  "TrueConf.TrueConf": {
+   "version": "8.5.6.81",
+   "publisher": "TrueConf",
+   "arch": {
+    "x64": 302972928
+   },
+   "icon": "icons/trueconf-trueconf.webp"
+  },
+  "Element.Element": {
+   "version": "1.12.38",
+   "publisher": "Element",
+   "arch": {
+    "x64": 211650736,
+    "arm64": 208596144
+   },
+   "icon": "icons/element-element.webp"
+  },
+  "Mattermost.MattermostDesktop": {
+   "version": "6.4.3",
+   "publisher": "Mattermost, Inc.",
+   "arch": {
+    "x64": 132718592,
+    "arm64": 127254528
+   },
+   "icon": "icons/mattermost-mattermostdesktop.webp"
+  },
+  "Jitsi.Meet": {
+   "version": "2026.12.1",
+   "publisher": "Jitsi Team",
+   "arch": {
+    "x64": 238926082
+   },
+   "icon": "icons/jitsi-meet.webp"
+  },
+  "Mumble.Mumble.Client": {
+   "version": "1.5.939",
+   "publisher": "Mumble VoIP",
+   "arch": {
+    "x64": 49424160
+   },
+   "icon": "icons/mumble-mumble-client.webp"
+  },
+  "Mozilla.Thunderbird.ru": {
+   "version": "162.0",
+   "publisher": "Mozilla",
+   "arch": {
+    "x64": 90484472,
+    "x86": 85950632
+   },
+   "icon": "icons/mozilla-thunderbird-ru.webp"
+  },
+  "Microsoft.Outlook": {
+   "version": "1.2026.1201.200",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 34549892,
+    "x86": 23976406,
+    "arm64": 34101648
+   },
+   "icon": "icons/microsoft-outlook.webp"
+  },
+  "eMClient.eMClient": {
+   "version": "11.0.1953.0",
+   "publisher": "eM Client s.r.o.",
+   "arch": {
+    "any": 893608265
+   },
+   "icon": "icons/emclient-emclient.webp"
+  },
+  "Foundry376.Mailspring": {
+   "version": "2.0.3",
+   "publisher": "Foundry 376, LLC",
+   "arch": {
+    "x64": 304910152
+   },
+   "icon": "icons/foundry376-mailspring.webp"
+  },
+  "Proton.ProtonMail": {
+   "version": "1.17.0",
+   "publisher": "Proton",
+   "arch": {
+    "x64": 148335600
+   },
+   "icon": "icons/proton-protonmail.webp"
+  },
+  "Notion.NotionCalendar": {
+   "version": "1.144.0",
+   "publisher": "Notion Labs, Inc.",
+   "arch": {
+    "x64": 118265544
+   },
+   "icon": "icons/notion-notioncalendar.webp"
+  },
+  "Microsoft.Office": {
+   "version": "16.0.20527.20150",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x86": 7034136
+   },
+   "icon": "icons/microsoft-office.webp"
+  },
+  "TheDocumentFoundation.LibreOffice": {
+   "version": "26.8.4.1",
+   "publisher": "The Document Foundation",
+   "arch": {
+    "x64": 376360960,
+    "x86": 354234368,
+    "arm64": 362225664
+   },
+   "icon": "icons/thedocumentfoundation-libreoffice.webp"
+  },
+  "ONLYOFFICE.DesktopEditors": {
+   "version": "10.0.0",
+   "publisher": "Ascensio System SIA",
+   "arch": {
+    "x64": 299860896,
+    "x86": 278178472,
+    "arm64": 266184712
+   },
+   "icon": "icons/onlyoffice-desktopeditors.webp"
+  },
+  "acrobat-reader": {
+   "arch": {
+    "x64": 803248576,
+    "x86": 748095152
+   },
+   "version": "26.003.22210",
+   "publisher": "Adobe",
+   "icon": "icons/acrobat-reader.webp"
+  },
+  "SumatraPDF.SumatraPDF": {
+   "version": "3.6.1",
+   "publisher": "Krzysztof Kowalczyk",
+   "arch": {
+    "x64": 11075960,
+    "x86": 10218872,
+    "arm64": 10349944
+   },
+   "icon": "icons/sumatrapdf-sumatrapdf.webp"
+  },
+  "Kingsoft.WPSOffice": {
+   "version": "12.2.0.23196",
+   "publisher": "Kingsoft Corp.",
+   "arch": {
+    "x86": 267308336
+   },
+   "icon": "icons/kingsoft-wpsoffice.webp"
+  },
+  "geeksoftwareGmbH.PDF24Creator": {
+   "version": "11.36.1",
+   "publisher": "geek software GmbH",
+   "arch": {
+    "x64": 518242304,
+    "x86": 460013568,
+    "arm64": 498057216
+   },
+   "icon": "icons/geeksoftwaregmbh-pdf24creator.webp"
+  },
+  "Foxit.FoxitReader": {
+   "version": "2026.2.2.39862",
+   "publisher": "Foxit Software Inc.",
+   "arch": {
+    "x64": 371184296
+   },
+   "icon": "icons/foxit-foxitreader.webp"
+  },
+  "TrackerSoftware.PDF-XChangeEditor": {
+   "version": "11.1.2.0",
+   "publisher": "PDF-XChange Co Ltd.",
+   "arch": {
+    "x64": 401981440,
+    "x86": 303480832,
+    "arm64": 324595712
+   },
+   "icon": "icons/trackersoftware-pdf-xchangeeditor.webp"
+  },
+  "PDFgear.PDFgear": {
+   "version": "3.0.2",
+   "publisher": "PDFgear",
+   "arch": {
+    "x64": 146572424
+   },
+   "icon": "icons/pdfgear-pdfgear.webp"
+  },
+  "Cyanfish.NAPS2": {
+   "version": "8.6.1",
+   "publisher": "NAPS2 Software",
+   "arch": {
+    "x64": 66450033,
+    "arm64": 44292176
+   },
+   "icon": "icons/cyanfish-naps2.webp"
+  },
+  "PDFsam.PDFsam": {
+   "version": "6.0.11.0",
+   "publisher": "Sober Lemur S.r.l.",
+   "arch": {
+    "x64": 96948224
+   },
+   "icon": "icons/pdfsam-pdfsam.webp"
+  },
+  "PDFArranger.PDFArranger": {
+   "version": "1.14.0",
+   "publisher": "The PDF Arranger team",
+   "arch": {
+    "x64": 63311360
+   },
+   "icon": "icons/pdfarranger-pdfarranger.webp"
+  },
+  "SoftMaker.FreeOffice.2024": {
+   "version": "1.0.6190",
+   "publisher": "SoftMaker Software GmbH",
+   "arch": {
+    "x64": 119070720
+   },
+   "icon": "icons/softmaker-freeoffice-2024.webp"
+  },
+  "KDE.Okular": {
+   "version": "26.12.0",
+   "publisher": "KDE e.V.",
+   "arch": {
+    "x64": 164610832
+   },
+   "icon": "icons/kde-okular.webp"
+  },
+  "StirlingTools.StirlingPDF": {
+   "version": "3.6.3",
+   "publisher": "Stirling-Software",
+   "arch": {
+    "x64": 255336448
+   },
+   "icon": "icons/stirlingtools-stirlingpdf.webp"
+  },
+  "Microsoft.PowerBI": {
+   "version": "2.161.851.0",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 653422296
+   },
+   "icon": "icons/microsoft-powerbi.webp"
+  },
+  "Obsidian.Obsidian": {
+   "version": "1.16.2",
+   "publisher": "Obsidian",
+   "arch": {
+    "any": 250394528
+   },
+   "icon": "icons/obsidian-obsidian.webp"
+  },
+  "Notion.Notion": {
+   "version": "7.48.0",
+   "publisher": "Notion Labs, Inc",
+   "arch": {
+    "x64": 118449184,
+    "arm64": 112368240
+   },
+   "icon": "icons/notion-notion.webp"
+  },
+  "XPFFZHVGQWWLHB": {
+   "version": "16.0.19328.20158",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "any": 7504432
+   },
+   "icon": "icons/xpffzhvgqwwlhb.webp"
+  },
+  "Doist.Todoist": {
+   "version": "9.37.0",
+   "publisher": "Doist",
+   "arch": {
+    "x64": 125052200,
+    "arm64": 119001512
+   },
+   "icon": "icons/doist-todoist.webp"
+  },
+  "9NBLGGH5R558": {
+   "version": "2.182.9283.0",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "any": 90972289
+   },
+   "icon": "icons/9nblggh5r558.webp"
+  },
+  "Appest.TickTick": {
+   "version": "8.2.8.0",
+   "publisher": "Appest.com",
+   "arch": {
+    "x64": 24404440,
+    "x86": 23563544
+   },
+   "icon": "icons/appest-ticktick.webp"
+  },
+  "Evernote.Evernote": {
+   "version": "11.48.3",
+   "publisher": "Evernote Corporation",
+   "arch": {
+    "any": 457213632
+   },
+   "icon": "icons/evernote-evernote.webp"
+  },
+  "Joplin.Joplin": {
+   "version": "3.7.27",
+   "publisher": "Laurent Cozic",
+   "arch": {
+    "x86": 368936880
+   },
+   "icon": "icons/joplin-joplin.webp"
+  },
+  "Xmind.Xmind": {
+   "version": "27.2.4042",
+   "publisher": "XMIND LTD.",
+   "arch": {
+    "x64": 211459680
+   },
+   "icon": "icons/xmind-xmind.webp"
+  },
+  "Logseq.Logseq": {
+   "version": "2.0.4",
+   "publisher": "Logseq",
+   "arch": {
+    "x64": 156858056,
+    "arm64": 151987768
+   },
+   "icon": "icons/logseq-logseq.webp"
+  },
+  "AnyAssociation.Anytype": {
+   "version": "0.58.0",
+   "publisher": "Any Association",
+   "arch": {
+    "x64": 269910216
+   },
+   "icon": "icons/anyassociation-anytype.webp"
+  },
+  "Automattic.Simplenote": {
+   "version": "2.27.3",
+   "publisher": "Automattic, Inc.",
+   "arch": {
+    "x64": 114254960,
+    "x86": 108936144
+   },
+   "icon": "icons/automattic-simplenote.webp"
+  },
+  "JohannesMillan.superProductivity": {
+   "version": "20.4.0",
+   "publisher": "Johannes Millan",
+   "arch": {
+    "x64": 261322672,
+    "arm64": 261322672
+   },
+   "icon": "icons/johannesmillan-superproductivity.webp"
+  },
+  "calibre.calibre": {
+   "version": "9.21.0",
+   "publisher": "Kovid Goyal",
+   "arch": {
+    "x64": 296878080
+   },
+   "icon": "icons/calibre-calibre.webp"
+  },
+  "Anki.Anki": {
+   "version": "26.11",
+   "publisher": "Anki",
+   "arch": {
+    "x64": 202170368,
+    "arm64": 168800256
+   },
+   "icon": "icons/anki-anki.webp"
+  },
+  "DeepL.DeepL": {
+   "version": "26.12.2",
+   "publisher": "DeepL SE",
+   "arch": {
+    "x64": 4795096
+   },
+   "icon": "icons/deepl-deepl.webp"
+  },
+  "DigitalScholar.Zotero": {
+   "version": "11.0.1",
+   "publisher": "Corporation for Digital Scholarship",
+   "arch": {
+    "x64": 125220728,
+    "x86": 115197608,
+    "arm64": 119098760
+   },
+   "icon": "icons/digitalscholar-zotero.webp"
+  },
+  "GeoGebra.Classic": {
+   "version": "6.0.940",
+   "publisher": "International GeoGebra Institute",
+   "arch": {
+    "x86": 139943936
+   },
+   "icon": "icons/geogebra-classic.webp"
+  },
+  "9PMZ94127M4G": {
+   "version": "2.5.2.0",
+   "publisher": "FBReader.ORG Limited",
+   "arch": {
+    "any": 69959219
+   },
+   "icon": "icons/9pmz94127m4g.webp"
+  },
+  "MITMediaLab.Scratch.3": {
+   "version": "3.32.1",
+   "publisher": "Scratch Foundation",
+   "arch": {
+    "x86": 204843840
+   },
+   "icon": "icons/mitmedialab-scratch-3.webp"
+  },
+  "Stellarium.Stellarium": {
+   "version": "26.4",
+   "publisher": "Stellarium team",
+   "arch": {
+    "x64": 570068576,
+    "arm64": 543325064
+   },
+   "icon": "icons/stellarium-stellarium.webp"
+  },
+  "KDE.CrowTranslate": {
+   "version": "4.1.0",
+   "publisher": "KDE e.V.",
+   "arch": {
+    "x64": 92754536
+   },
+   "icon": "icons/kde-crowtranslate.webp"
+  },
+  "xiaoyifang.GoldenDict-ng": {
+   "version": "26.11.3",
+   "publisher": "Humanity",
+   "arch": {
+    "x64": 156585058
+   },
+   "icon": "icons/xiaoyifang-goldendict-ng.webp"
+  },
+  "chrox.Readest": {
+   "version": "0.12.36",
+   "publisher": "bilingify",
+   "arch": {
+    "x64": 72183853,
+    "arm64": 70392315
+   },
+   "icon": "icons/chrox-readest.webp"
+  },
+  "SMath.SMathStudio": {
+   "version": "1.5.0-9678",
+   "publisher": "SMath LLC",
+   "arch": {
+    "any": 3551744
+   },
+   "icon": "icons/smath-smathstudio.webp"
+  },
+  "OpenAI.ChatGPT": {
+   "version": "26.1218.14179.0",
+   "publisher": "OpenAI",
+   "arch": {
+    "x64": 855219759,
+    "arm64": 877831330
+   },
+   "icon": "icons/openai-chatgpt.webp"
+  },
+  "Anthropic.Claude": {
+   "version": "19.56994.1",
+   "publisher": "Anthropic, PBC",
+   "arch": {
+    "x64": 277743264,
+    "arm64": 265587872
+   },
+   "icon": "icons/anthropic-claude.webp"
+  },
+  "Google.GeminiDesktop": {
+   "version": "1.29.3",
+   "publisher": "Google LLC",
+   "arch": {
+    "x64": 181350410,
+    "arm64": 177924853
+   },
+   "icon": "icons/google-geminidesktop.webp"
+  },
+  "Microsoft.Copilot": {
+   "version": "159.0.4402.78",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 432386048,
+    "x86": 251670528,
+    "arm64": 419418112
+   },
+   "icon": "icons/microsoft-copilot.webp"
+  },
+  "9P9XG917PWCJ": {
+   "version": "2026.12.32984.0",
+   "publisher": "Perplexity AI",
+   "arch": {
+    "any": 391211751
+   },
+   "icon": "icons/9p9xg917pwcj.webp"
+  },
+  "ElementLabs.LMStudio": {
+   "version": "0.4.32+3",
+   "publisher": "LM Studio",
+   "arch": {
+    "x64": 674773008,
+    "arm64": 507150656
+   },
+   "icon": "icons/elementlabs-lmstudio.webp"
+  },
+  "Ollama.Ollama": {
+   "version": "0.40.26",
+   "publisher": "Ollama",
+   "arch": {
+    "any": 2109369192
+   },
+   "icon": "icons/ollama-ollama.webp"
+  },
+  "Jan.Jan": {
+   "version": "0.8.8",
+   "publisher": "Jan",
+   "arch": {
+    "x64": 571697752
+   },
+   "icon": "icons/jan-jan.webp"
+  },
+  "kangfenmao.CherryStudio": {
+   "version": "2.2.12",
+   "publisher": "support@cherry-ai.com",
+   "arch": {
+    "x64": 324728208,
+    "arm64": 299697576
+   },
+   "icon": "icons/kangfenmao-cherrystudio.webp"
+  },
+  "Comfy.ComfyUI-Desktop": {
+   "version": "1.4.0",
+   "publisher": "Comfy Org",
+   "arch": {
+    "x64": 201318856
+   },
+   "icon": "icons/comfy-comfyui-desktop.webp"
+  },
+  "Anthropic.ClaudeCode": {
+   "version": "2.1.356",
+   "publisher": "Anthropic PBC",
+   "arch": {
+    "x64": 328457888,
+    "arm64": 348821664
+   },
+   "icon": "icons/anthropic-claudecode.webp"
+  },
+  "OpenAI.Codex": {
+   "version": "0.180.0",
+   "publisher": "OpenAI, Inc.",
+   "arch": {
+    "x64": 207801519,
+    "arm64": 192626741
+   },
+   "icon": "icons/openai-codex.webp"
+  },
+  "SergeyMoskalev.CarambaSwitcher": {
+   "version": "2026.12.24.2",
+   "publisher": "Sergey Moskalev",
+   "arch": {
+    "x64": 17199568
+   },
+   "icon": "icons/sergeymoskalev-carambaswitcher.webp"
+  },
+  "Ditto.Ditto": {
+   "version": "3.25.113.0",
+   "publisher": "Scott Brogden",
+   "arch": {
+    "x64": 5773896
+   },
+   "icon": "icons/ditto-ditto.webp"
+  },
+  "AutoHotkey.AutoHotkey": {
+   "version": "2.0.36",
+   "publisher": "AutoHotkey Foundation LLC",
+   "arch": {
+    "any": 3752960
+   },
+   "icon": "icons/autohotkey-autohotkey.webp"
+  },
+  "cjpais.Handy": {
+   "version": "0.10.3",
+   "publisher": "CJ Pais",
+   "arch": {
+    "x64": 17215632,
+    "arm64": 11146440
+   },
+   "icon": "icons/cjpais-handy.webp"
+  },
+  "NVAccess.NVDA": {
+   "version": "2026.3",
+   "publisher": "NV Access",
+   "arch": {
+    "x86": 69352040
+   },
+   "icon": "icons/nvaccess-nvda.webp"
+  },
+  "Espanso.Espanso": {
+   "version": "2.4.1",
+   "publisher": "Federico Terzi",
+   "arch": {
+    "x64": 7296664
+   },
+   "icon": "icons/espanso-espanso.webp"
+  },
+  "Highresolution.X-MouseButtonControl": {
+   "version": "2.20.5",
+   "publisher": "Highresolution Enterprises",
+   "arch": {
+    "any": 3052792
+   },
+   "icon": "icons/highresolution-x-mousebuttoncontrol.webp"
+  },
+  "VideoLAN.VLC": {
+   "version": "3.0.24",
+   "publisher": "VideoLAN",
+   "arch": {
+    "x64": 63389696,
+    "x86": 61956096,
+    "arm64": 57282560
+   },
+   "icon": "icons/videolan-vlc.webp"
+  },
+  "Yandex.Music": {
+   "version": "5.133.2",
+   "publisher": "Яндекс Музыка",
+   "arch": {
+    "x64": null
+   },
+   "icon": "icons/yandex-music.webp"
+  },
+  "Spotify.Spotify": {
+   "version": "1.3.14.3042.gfdd7fef95d9f",
+   "publisher": "Spotify AB",
+   "arch": {
+    "x64": 170912416,
+    "arm64": 150890928
+   },
+   "noAdmin": true,
+   "icon": "icons/spotify-spotify.webp"
+  },
+  "9PCLLLH15SMT": {
+   "version": "4.60.2175.0",
+   "publisher": "Artem Izmaylov",
+   "arch": {
+    "any": 16815404
+   },
+   "icon": "icons/9pclllh15smt.webp"
+  },
+  "Daum.PotPlayer": {
+   "version": "26.10.21.0",
+   "publisher": "Kakao Corp.",
+   "arch": {
+    "x64": 51257600,
+    "x86": 59157464,
+    "arm64": 39311080
+   },
+   "icon": "icons/daum-potplayer.webp"
+  },
+  "CodecGuide.K-LiteCodecPack.Standard": {
+   "version": "20.3.0",
+   "publisher": "KLCP",
+   "arch": {
+    "any": 40904442
+   },
+   "icon": "icons/codecguide-k-litecodecpack-standard.webp"
+  },
+  "clsid2.mpc-hc": {
+   "version": "2.8.7",
+   "publisher": "MPC-HC Team",
+   "arch": {
+    "x64": 24004341,
+    "x86": 22387113
+   },
+   "icon": "icons/clsid2-mpc-hc.webp"
+  },
+  "PeterPawlowski.foobar2000": {
+   "version": "2.26.5",
+   "publisher": "Peter Pawlowski",
+   "arch": {
+    "x64": 8366360,
+    "x86": 7320392,
+    "arm64": 7354424
+   },
+   "icon": "icons/peterpawlowski-foobar2000.webp"
+  },
+  "9P4CLT2RJ1RS": {
+   "version": "3.7.1.0",
+   "publisher": "Steven Mayall",
+   "arch": {
+    "any": 18130751
+   },
+   "icon": "icons/9p4clt2rj1rs.webp"
+  },
+  "Apple.iTunes": {
+   "version": "12.13.12.3",
+   "publisher": "Apple Inc.",
+   "arch": {
+    "x64": 202558432,
+    "x86": 172522976
+   },
+   "icon": "icons/apple-itunes.webp"
+  },
+  "9PFHDD62MXS1": {
+   "version": "1.1795.15106.0",
+   "publisher": "Apple Inc.",
+   "arch": {
+    "any": 439155916
+   },
+   "icon": "icons/9pfhdd62mxs1.webp"
+  },
+  "XBMCFoundation.Kodi": {
+   "version": "21.3.0.0",
+   "publisher": "XBMC Foundation",
+   "arch": {
+    "x64": 77567958,
+    "x86": 62724339
+   },
+   "icon": "icons/xbmcfoundation-kodi.webp"
+  },
+  "mpv-player.mpv": {
+   "version": "0.42.0",
+   "publisher": "mpv",
+   "arch": {
+    "x64": 65699428,
+    "arm64": 47413664
+   },
+   "icon": "icons/mpv-player-mpv.webp"
+  },
+  "MPC-BE.MPC-BE": {
+   "version": "1.9.4",
+   "publisher": "MPC-BE Team",
+   "arch": {
+    "x64": 20762957,
+    "x86": 18815385
+   },
+   "icon": "icons/mpc-be-mpc-be.webp"
+  },
+  "Plex.Plex": {
+   "version": "1.115.0",
+   "publisher": "Plex, Inc.",
+   "arch": {
+    "x64": 187490496
+   },
+   "icon": "icons/plex-plex.webp"
+  },
+  "Stremio.Stremio": {
+   "version": "4.4.181",
+   "publisher": "Smart Code Ltd",
+   "arch": {
+    "x86": 123114464
+   },
+   "icon": "icons/stremio-stremio.webp"
+  },
+  "ShareX.ShareX": {
+   "version": "22.5.0",
+   "publisher": "ShareX Team",
+   "arch": {
+    "x64": 168213936
+   },
+   "icon": "icons/sharex-sharex.webp"
+  },
+  "Skillbrains.Lightshot": {
+   "version": "5.5.0.7",
+   "publisher": "Skillbrains",
+   "arch": {
+    "x86": 2786328
+   },
+   "icon": "icons/skillbrains-lightshot.webp"
+  },
+  "9PJZ3BTL5PV6": {
+   "version": "4.7.2.0",
+   "publisher": "Irfan Skiljan (IrfanView)",
+   "arch": {
+    "any": 12883817
+   },
+   "icon": "icons/9pjz3btl5pv6.webp"
+  },
+  "FastStone.Viewer": {
+   "version": "8.5",
+   "publisher": "FastStone Corporation",
+   "arch": {
+    "x86": 12524744
+   },
+   "icon": "icons/faststone-viewer.webp"
+  },
+  "DuongDieuPhap.ImageGlass": {
+   "version": "10.1.0.1221",
+   "publisher": "Duong Dieu Phap",
+   "arch": {
+    "x64": 49108182,
+    "arm64": 46377968
+   },
+   "icon": "icons/duongdieuphap-imageglass.webp"
+  },
+  "XnSoft.XnViewMP": {
+   "version": "1.12.4.0",
+   "publisher": "Pierre-e Gougelet",
+   "arch": {
+    "x64": 76059480
+   },
+   "icon": "icons/xnsoft-xnviewmp.webp"
+  },
+  "Greenshot.Greenshot": {
+   "version": "1.3.328",
+   "publisher": "Greenshot",
+   "arch": {
+    "x86": 4021336
+   },
+   "icon": "icons/greenshot-greenshot.webp"
+  },
+  "liule.Snipaste": {
+   "version": "2.11.3",
+   "publisher": "Le Liu",
+   "arch": {
+    "x64": 19484393,
+    "x86": 16821822,
+    "arm64": 19604902
+   },
+   "icon": "icons/liule-snipaste.webp"
+  },
+  "Flameshot.Flameshot": {
+   "version": "15.0.0",
+   "publisher": "flameshot-org",
+   "arch": {
+    "x64": 19062784
+   },
+   "icon": "icons/flameshot-flameshot.webp"
+  },
+  "NGWIN.PicPick": {
+   "version": "7.8.0",
+   "publisher": "NGWIN",
+   "arch": {
+    "x86": 113058232
+   },
+   "icon": "icons/ngwin-picpick.webp"
+  },
+  "KDE.digiKam": {
+   "version": "9.2.0",
+   "publisher": "The digiKam team",
+   "arch": {
+    "x64": 279626322
+   },
+   "icon": "icons/kde-digikam.webp"
+  },
+  "dotPDN.PaintDotNet": {
+   "version": "5.2.1",
+   "publisher": "dotPDN LLC",
+   "arch": {
+    "x64": 141747929,
+    "arm64": 130171550
+   },
+   "icon": "icons/dotpdn-paintdotnet.webp"
+  },
+  "GIMP.GIMP.3": {
+   "version": "3.2.8.0",
+   "publisher": "The GIMP Team",
+   "arch": {
+    "x64": 185816224
+   },
+   "icon": "icons/gimp-gimp-3.webp"
+  },
+  "KDE.Krita": {
+   "version": "5.3.5.0",
+   "publisher": "Krita Foundation",
+   "arch": {
+    "x64": 165679320
+   },
+   "icon": "icons/kde-krita.webp"
+  },
+  "Figma.Figma": {
+   "version": "126.13.7",
+   "publisher": "Figma, Inc.",
+   "arch": {
+    "x64": 163962656,
+    "arm64": 161432856
+   },
+   "icon": "icons/figma-figma.webp"
+  },
+  "Canva.Canva": {
+   "version": "1.130.0",
+   "publisher": "Canva Pty Ltd",
+   "arch": {
+    "x64": 233990272
+   },
+   "icon": "icons/canva-canva.webp"
+  },
+  "Adobe.CreativeCloud": {
+   "version": "6.11.1.1.9",
+   "publisher": "Adobe Inc.",
+   "arch": {
+    "x86": 3389608
+   },
+   "icon": "icons/adobe-creativecloud.webp"
+  },
+  "Inkscape.Inkscape": {
+   "version": "1.4.4",
+   "publisher": "Inkscape",
+   "arch": {
+    "x64": 170323968,
+    "arm64": 138498048
+   },
+   "icon": "icons/inkscape-inkscape.webp"
+  },
+  "Canva.Affinity": {
+   "version": "3.3.4.5118",
+   "publisher": "Canva",
+   "arch": {
+    "x64": 984712492,
+    "arm64": 978225369
+   },
+   "icon": "icons/canva-affinity.webp"
+  },
+  "JGraph.Draw": {
+   "version": "33.0.9",
+   "publisher": "JGraph",
+   "arch": {
+    "x64": 152702976,
+    "arm64": 140541736
+   },
+   "icon": "icons/jgraph-draw.webp"
+  },
+  "Celsys.ClipStudioPaint": {
+   "version": "5.2.1",
+   "publisher": "CELSYS",
+   "arch": {
+    "x64": 520885160
+   },
+   "icon": "icons/celsys-clipstudiopaint.webp"
+  },
+  "darktable.darktable": {
+   "version": "5.8.0",
+   "publisher": "darktable team",
+   "arch": {
+    "x64": 150672808
+   },
+   "icon": "icons/darktable-darktable.webp"
+  },
+  "Icons8.Lunacy": {
+   "version": "16.0.0.0",
+   "publisher": "Icons8",
+   "arch": {
+    "x64": 98333080,
+    "arm64": 95548568
+   },
+   "icon": "icons/icons8-lunacy.webp"
+  },
+  "Medibang.MediBangPaintPro": {
+   "version": "29.1.0.0",
+   "publisher": "Medibang",
+   "arch": {
+    "x64": 43910192
+   },
+   "icon": "icons/medibang-medibangpaintpro.webp"
+  },
+  "Upscayl.Upscayl": {
+   "version": "2.15.0",
+   "publisher": "Nayam Amarshe",
+   "arch": {
+    "x64": 260912662
+   },
+   "icon": "icons/upscayl-upscayl.webp"
+  },
+  "OramaInteractive.Pixelorama": {
+   "version": "1.2.5",
+   "publisher": "Orama Interactive",
+   "arch": {
+    "x64": 41470077,
+    "x86": 81111545
+   },
+   "auto": {
+    "x64": "x86",
+    "arm64": "x86"
+   },
+   "icon": "icons/oramainteractive-pixelorama.webp"
+  },
+  "Scribus.Scribus": {
+   "version": "1.6.6",
+   "publisher": "The Scribus Team",
+   "arch": {
+    "x64": 124335541,
+    "x86": 108033842
+   },
+   "icon": "icons/scribus-scribus.webp"
+  },
+  "OBSProject.OBSStudio": {
+   "version": "33.1.0",
+   "publisher": "OBS Project",
+   "arch": {
+    "x64": 194166512
+   },
+   "icon": "icons/obsproject-obsstudio.webp"
+  },
+  "ByteDance.CapCut": {
+   "version": "10.1.0.4336",
+   "publisher": "Bytedance Pte. Ltd.",
+   "arch": {
+    "x64": 625315776
+   },
+   "icon": "icons/bytedance-capcut.webp"
+  },
+  "HandBrake.HandBrake": {
+   "version": "1.12.0",
+   "publisher": "The HandBrake Team",
+   "arch": {
+    "x64": 26790128,
+    "arm64": 19820264
+   },
+   "icon": "icons/handbrake-handbrake.webp"
+  },
+  "Meltytech.Shotcut": {
+   "version": "26.11.15",
+   "publisher": "Meltytech",
+   "arch": {
+    "x64": 142844056,
+    "arm64": 118927440
+   },
+   "icon": "icons/meltytech-shotcut.webp"
+  },
+  "KDE.Kdenlive": {
+   "version": "26.12.0",
+   "publisher": "KDE e.V.",
+   "arch": {
+    "x64": 137094240
+   },
+   "icon": "icons/kde-kdenlive.webp"
+  },
+  "Movavi.MovaviVideoEditor": {
+   "version": "27.6.1",
+   "publisher": "Movavi",
+   "arch": {
+    "x64": 122539328
+   },
+   "icon": "icons/movavi-movavivideoeditor.webp"
+  },
+  "Wondershare.Filmora": {
+   "version": "16.2.11.23778",
+   "publisher": "Wondershare Software",
+   "arch": {
+    "x64": 673780640
+   },
+   "icon": "icons/wondershare-filmora.webp"
+  },
+  "9P1J8S7CCWWT": {
+   "version": "4.8.10320.0",
+   "publisher": "Microsoft Corp.",
+   "arch": {
+    "any": 59181660
+   },
+   "icon": "icons/9p1j8s7ccwwt.webp"
+  },
+  "BandicamCompany.Bandicam": {
+   "version": "27.0.7.2687",
+   "publisher": "Bandicam",
+   "arch": {
+    "x64": 63419688
+   },
+   "icon": "icons/bandicamcompany-bandicam.webp"
+  },
+  "NickeManarin.ScreenToGif": {
+   "version": "2.43.4",
+   "publisher": "Nicke Manarin",
+   "arch": {
+    "x64": 79304745,
+    "x86": 73968173,
+    "arm64": 74416522
+   },
+   "icon": "icons/nickemanarin-screentogif.webp"
+  },
+  "Streamlabs.Streamlabs": {
+   "version": "1.22.6",
+   "publisher": "General Workings, Inc.",
+   "arch": {
+    "x64": 336665112
+   },
+   "icon": "icons/streamlabs-streamlabs.webp"
+  },
+  "Gyan.FFmpeg": {
+   "version": "9.1",
+   "publisher": "Gyan",
+   "arch": {
+    "x64": 264268459
+   },
+   "icon": "icons/gyan-ffmpeg.webp"
+  },
+  "MoritzBunkus.MKVToolNix": {
+   "version": "103.0.0",
+   "publisher": "Moritz Bunkus",
+   "arch": {
+    "x64": 36874768,
+    "x86": 36949624
+   },
+   "icon": "icons/moritzbunkus-mkvtoolnix.webp"
+  },
+  "Nikse.SubtitleEdit": {
+   "version": "5.5.0.0",
+   "publisher": "Nikse",
+   "arch": {
+    "x64": 62678607
+   },
+   "icon": "icons/nikse-subtitleedit.webp"
+  },
+  "MediaArea.MediaInfo.GUI": {
+   "version": "26.12",
+   "publisher": "MediaArea.net",
+   "arch": {
+    "x64": 19973592,
+    "x86": 19973592,
+    "arm64": 10347608
+   },
+   "icon": "icons/mediaarea-mediainfo-gui.webp"
+  },
+  "Audacity.Audacity": {
+   "version": "4.0.2.263060742",
+   "publisher": "Audacity",
+   "arch": {
+    "x64": 49823744,
+    "arm64": 38240256
+   },
+   "icon": "icons/audacity-audacity.webp"
+  },
+  "VB-Audio.Voicemeeter.Banana": {
+   "version": "2.1.2.2",
+   "publisher": "VB-Audio Software",
+   "arch": {
+    "any": 43280257
+   },
+   "icon": "icons/vb-audio-voicemeeter-banana.webp"
+  },
+  "File-New-Project.EarTrumpet": {
+   "version": "2.3.0.0",
+   "publisher": "File-New-Project",
+   "arch": {
+    "x86": 2229824
+   },
+   "icon": "icons/file-new-project-eartrumpet.webp"
+  },
+  "FxSound.FxSound": {
+   "version": "1.2.18.0",
+   "publisher": "FxSound LLC",
+   "arch": {
+    "x64": 78348496,
+    "x86": 78348496,
+    "arm64": 70796616
+   },
+   "icon": "icons/fxsound-fxsound.webp"
+  },
+  "Cockos.REAPER": {
+   "version": "7.86",
+   "publisher": "Cockos Incorporated",
+   "arch": {
+    "x64": 17254928,
+    "x86": 16500840,
+    "arm64": 13734312
+   },
+   "icon": "icons/cockos-reaper.webp"
+  },
+  "FlorianHeidenreich.Mp3tag": {
+   "version": "3.37.2",
+   "publisher": "Florian Heidenreich",
+   "arch": {
+    "x64": 6082032,
+    "x86": 5551232
+   },
+   "icon": "icons/florianheidenreich-mp3tag.webp"
+  },
+  "LMMS.LMMS": {
+   "version": "1.2.2",
+   "publisher": "LMMS Developers",
+   "arch": {
+    "x64": 36829951,
+    "x86": 33349896
+   },
+   "icon": "icons/lmms-lmms.webp"
+  },
+  "Musescore.Musescore": {
+   "version": "4.7.8.261202124",
+   "publisher": "MuseScore BVBA and Others",
+   "arch": {
+    "x64": 134897664
+   },
+   "icon": "icons/musescore-musescore.webp"
+  },
+  "AtomixProductions.VirtualDJ": {
+   "version": "8.5.9813.0",
+   "publisher": "Atomix Productions",
+   "arch": {
+    "x64": 591962112
+   },
+   "icon": "icons/atomixproductions-virtualdj.webp"
+  },
+  "BlenderFoundation.Blender": {
+   "version": "5.3.1",
+   "publisher": "Blender Foundation",
+   "arch": {
+    "x64": 383569920,
+    "arm64": 263421952
+   },
+   "icon": "icons/blenderfoundation-blender.webp"
+  },
+  "Autodesk.Fusion": {
+   "version": "2707.1.38",
+   "publisher": "Autodesk, Inc",
+   "arch": {
+    "x64": 13652896
+   },
+   "icon": "icons/autodesk-fusion.webp"
+  },
+  "FreeCAD.FreeCAD": {
+   "version": "26.3",
+   "publisher": "FreeCAD Team",
+   "arch": {
+    "x64": 451798984
+   },
+   "icon": "icons/freecad-freecad.webp"
+  },
+  "Trimble.SketchUp.2027": {
+   "version": "27.0.300",
+   "publisher": "Trimble, Inc.",
+   "arch": {
+    "x64": 1374974400
+   },
+   "icon": "icons/trimble-sketchup-2027.webp"
+  },
+  "Ultimaker.Cura": {
+   "version": "5.14.1",
+   "publisher": "UltiMaker",
+   "arch": {
+    "x64": 193929216
+   },
+   "icon": "icons/ultimaker-cura.webp"
+  },
+  "SoftFever.OrcaSlicer": {
+   "version": "2.5.5",
+   "publisher": "SoftFever",
+   "arch": {
+    "x64": 160428704,
+    "arm64": 145186408
+   },
+   "icon": "icons/softfever-orcaslicer.webp"
+  },
+  "Bambulab.Bambustudio": {
+   "version": "02.09.02.65",
+   "publisher": "Bambulab",
+   "arch": {
+    "x64": 402267744
+   },
+   "icon": "icons/bambulab-bambustudio.webp"
+  },
+  "Prusa3D.PrusaSlicer": {
+   "version": "2.9.8",
+   "publisher": "Prusa Research",
+   "arch": {
+    "x64": 96720288
+   },
+   "icon": "icons/prusa3d-prusaslicer.webp"
+  },
+  "eTeks.SweetHome3D": {
+   "version": "7.5",
+   "publisher": "Space Mushrooms",
+   "arch": {
+    "x86": 84920048
+   },
+   "icon": "icons/eteks-sweethome3d.webp"
+  },
+  "LibreCAD.LibreCAD": {
+   "version": "2.2.1.6",
+   "publisher": "LibreCAD Team",
+   "arch": {
+    "x64": 84583257,
+    "x86": 70199973
+   },
+   "icon": "icons/librecad-librecad.webp"
+  },
+  "Valve.Steam": {
+   "version": "2.10.91.91",
+   "publisher": "Valve Corporation",
+   "arch": {
+    "x86": 2380800
+   },
+   "icon": "icons/valve-steam.webp"
+  },
+  "EpicGames.EpicGamesLauncher": {
+   "version": "1.3.210.0",
+   "publisher": "Epic Games, Inc.",
+   "arch": {
+    "x64": 264237056
+   },
+   "icon": "icons/epicgames-epicgameslauncher.webp"
+  },
+  "Blizzard.BattleNet": {
+   "version": "2.0.0.4232",
+   "publisher": "Blizzard Entertainment",
+   "arch": {
+    "x86": 4700880
+   },
+   "icon": "icons/blizzard-battlenet.webp"
+  },
+  "9MV0B5HZVK9Z": {
+   "version": "2701.1001.45.0",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "any": 532148526
+   },
+   "icon": "icons/9mv0b5hzvk9z.webp"
+  },
+  "ElectronicArts.EADesktop": {
+   "version": "13.847.2.6362",
+   "publisher": "Electronic Arts",
+   "arch": {
+    "x64": 2141216
+   },
+   "icon": "icons/electronicarts-eadesktop.webp"
+  },
+  "Ubisoft.Connect": {
+   "version": "175.4.0.13459",
+   "publisher": "Ubisoft",
+   "arch": {
+    "x86": 263106208
+   },
+   "icon": "icons/ubisoft-connect.webp"
+  },
+  "GOG.Galaxy": {
+   "version": "2.1.10.56",
+   "publisher": "GOG.com",
+   "arch": {
+    "x86": 342291968
+   },
+   "icon": "icons/gog-galaxy.webp"
+  },
+  "RockstarGames.Launcher": {
+   "version": "1.0.111.3202",
+   "publisher": "Rockstar Games Inc.",
+   "arch": {
+    "x64": 110667384
+   },
+   "icon": "icons/rockstargames-launcher.webp"
+  },
+  "Mojang.MinecraftLauncher": {
+   "version": "2.0.0.0",
+   "publisher": "Mojang",
+   "arch": {
+    "x86": 2248704
+   },
+   "icon": "icons/mojang-minecraftlauncher.webp"
+  },
+  "PrismLauncher.PrismLauncher": {
+   "version": "12.0.0",
+   "publisher": "Prism Launcher Contributors",
+   "arch": {
+    "x86": 24189520,
+    "arm64": 22491616
+   },
+   "icon": "icons/prismlauncher-prismlauncher.webp"
+  },
+  "Playnite.Playnite": {
+   "version": "10.68",
+   "publisher": "Josef Nemec",
+   "arch": {
+    "x86": 163316199
+   },
+   "icon": "icons/playnite-playnite.webp"
+  },
+  "Libretro.RetroArch": {
+   "version": "1.22.2",
+   "publisher": "Libretro",
+   "arch": {
+    "x64": 209037907,
+    "x86": 206800128
+   },
+   "icon": "icons/libretro-retroarch.webp"
+  },
+  "PCSX2Team.PCSX2": {
+   "version": "2.8.2",
+   "publisher": "PCSX2 Team",
+   "arch": {
+    "x64": 46714216
+   },
+   "icon": "icons/pcsx2team-pcsx2.webp"
+  },
+  "PPSSPPTeam.PPSSPP": {
+   "version": "2.0.2",
+   "publisher": "PPSSPP Project",
+   "arch": {
+    "x64": 20742586,
+    "x86": 22760248,
+    "arm64": 21035823
+   },
+   "icon": "icons/ppssppteam-ppsspp.webp"
+  },
+  "MoonlightGameStreamingProject.Moonlight": {
+   "version": "6.2.0.0",
+   "publisher": "Moonlight Game Streaming Project",
+   "arch": {
+    "any": 55920336
+   },
+   "icon": "icons/moonlightgamestreamingproject-moonlight.webp"
+  },
+  "LizardByte.Sunshine": {
+   "version": "2026.914.233613",
+   "publisher": "LizardByte",
+   "arch": {
+    "x64": 33710080,
+    "arm64": 24541615
+   },
+   "icon": "icons/lizardbyte-sunshine.webp"
+  },
+  "NexusMods.Vortex": {
+   "version": "2.12.0",
+   "publisher": "Black Tree Gaming Ltd.",
+   "arch": {
+    "x64": 383602560
+   },
+   "icon": "icons/nexusmods-vortex.webp"
+  },
+  "BlueStack.BlueStacks": {
+   "version": "5.22.166.1003",
+   "publisher": "now.gg, Inc.",
+   "arch": {
+    "x64": 3736512576
+   },
+   "icon": "icons/bluestack-bluestacks.webp"
+  },
+  "HeroicGamesLauncher.HeroicGamesLauncher": {
+   "version": "2.22.4",
+   "publisher": "Heroic Games Launcher",
+   "arch": {
+    "x64": 154830152,
+    "arm64": 153766816
+   },
+   "icon": "icons/heroicgameslauncher-heroicgameslauncher.webp"
+  },
+  "7zip.7zip": {
+   "version": "26.07",
+   "publisher": "Igor Pavlov",
+   "arch": {
+    "x64": 2006528,
+    "x86": 1574912,
+    "arm64": 1595487
+   },
+   "icon": "icons/7zip-7zip.webp"
+  },
+  "RARLab.WinRAR": {
+   "version": "7.30.0",
+   "publisher": "win.rar GmbH",
+   "arch": {
+    "x64": 3926088
+   },
+   "icon": "icons/rarlab-winrar.webp"
+  },
+  "M2Team.NanaZip": {
+   "version": "7.0.1935.0",
+   "publisher": "Kenji Mouri",
+   "arch": {
+    "any": 12610492
+   },
+   "icon": "icons/m2team-nanazip.webp"
+  },
+  "Bandisoft.Bandizip": {
+   "version": "8.03",
+   "publisher": "Bandisoft.com",
+   "arch": {
+    "x64": 12788784,
+    "arm64": 10408288
+   },
+   "icon": "icons/bandisoft-bandizip.webp"
+  },
+  "Giorgiotani.Peazip": {
+   "version": "11.5.0",
+   "publisher": "Giorgio Tani",
+   "arch": {
+    "x64": 11612343,
+    "x86": 8717317
+   },
+   "icon": "icons/giorgiotani-peazip.webp"
+  },
+  "mcmilk.7zip-zstd": {
+   "version": "26.02-v1.5.7-R2",
+   "publisher": "Igor Pavlov, Tino Reichardt, Sergey Brester",
+   "arch": {
+    "x64": 3344024,
+    "x86": 2851521,
+    "arm64": 3001051
+   },
+   "icon": "icons/mcmilk-7zip-zstd.webp"
+  },
+  "voidtools.Everything": {
+   "version": "1.4.1.1032",
+   "publisher": "voidtools",
+   "arch": {
+    "x64": 2351104,
+    "x86": 2215936,
+    "arm64": 1933207
+   },
+   "icon": "icons/voidtools-everything.webp"
+  },
+  "Ghisler.TotalCommander": {
+   "version": "11.58.1",
+   "publisher": "Ghisler Software GmbH",
+   "arch": {
+    "x64": 7474440,
+    "x86": 6276472
+   },
+   "icon": "icons/ghisler-totalcommander.webp"
+  },
+  "AntibodySoftware.WizTree": {
+   "version": "4.35",
+   "publisher": "Antibody Software",
+   "arch": {
+    "any": 5349640
+   },
+   "icon": "icons/antibodysoftware-wiztree.webp"
+  },
+  "QL-Win.QuickLook": {
+   "version": "4.6.0",
+   "publisher": "Paddy Xu",
+   "arch": {
+    "x86": 104877788
+   },
+   "icon": "icons/ql-win-quicklook.webp"
+  },
+  "alexx2000.DoubleCommander": {
+   "version": "1.2.13",
+   "publisher": "Alexander Koblov",
+   "arch": {
+    "x64": 17277680,
+    "x86": 16261868
+   },
+   "icon": "icons/alexx2000-doublecommander.webp"
+  },
+  "FilesCommunity.Files": {
+   "version": "4.4.0",
+   "publisher": "Files Community",
+   "arch": {
+    "any": 64364517
+   },
+   "icon": "icons/filescommunity-files.webp"
+  },
+  "CodeSector.TeraCopy": {
+   "version": "4.0.5",
+   "publisher": "Code Sector",
+   "arch": {
+    "x64": 15405824
+   },
+   "icon": "icons/codesector-teracopy.webp"
+  },
+  "WinDirStat.WinDirStat": {
+   "version": "2.9.3",
+   "publisher": "The WinDirStat Team",
+   "arch": {
+    "x64": 2486272,
+    "x86": 2334720,
+    "arm64": 2396160
+   },
+   "icon": "icons/windirstat-windirstat.webp"
+  },
+  "Flow-Launcher.Flow-Launcher": {
+   "version": "2.1.4",
+   "publisher": "Flow-Launcher Team",
+   "arch": {
+    "x86": 101789184
+   },
+   "icon": "icons/flow-launcher-flow-launcher.webp"
+  },
+  "FarManager.FarManager": {
+   "version": "3.0.6699",
+   "publisher": "Eugene Roshal & Far Group",
+   "arch": {
+    "x64": 14794752,
+    "x86": 13811712,
+    "arm64": 14159872
+   },
+   "icon": "icons/farmanager-farmanager.webp"
+  },
+  "TGRMNSoftware.BulkRenameUtility": {
+   "version": "4.1.0.1",
+   "publisher": "TGRMN Software",
+   "arch": {
+    "any": 12814424
+   },
+   "icon": "icons/tgrmnsoftware-bulkrenameutility.webp"
+  },
+  "JAMSoftware.TreeSize.Free": {
+   "version": "4.8.1.610",
+   "publisher": "JAM Software",
+   "arch": {
+    "x64": 16267504
+   },
+   "icon": "icons/jamsoftware-treesize-free.webp"
+  },
+  "qarmin.czkawka.gui": {
+   "version": "12.0.2",
+   "publisher": "Rafał Mikrut",
+   "arch": {
+    "any": 88805585
+   },
+   "icon": "icons/qarmin-czkawka-gui.webp"
+  },
+  "MilosParipovic.OneCommander": {
+   "version": "3.108.0",
+   "publisher": "Milos Paripovic",
+   "arch": {
+    "x64": 69129728
+   },
+   "icon": "icons/milosparipovic-onecommander.webp"
+  },
+  "Yandex.Disk": {
+   "version": "3.2.53.5236",
+   "publisher": "Yandex",
+   "arch": {
+    "x64": 66397208,
+    "x86": 63830552
+   },
+   "icon": "icons/yandex-disk.webp"
+  },
+  "Google.GoogleDrive": {
+   "version": "135.0.1.0",
+   "publisher": "Google LLC",
+   "arch": {
+    "any": 266881398
+   },
+   "icon": "icons/google-googledrive.webp"
+  },
+  "Microsoft.OneDrive": {
+   "version": "26.218.1108.0006",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 149966184,
+    "x86": 142349712,
+    "arm64": 145364840
+   },
+   "icon": "icons/microsoft-onedrive.webp"
+  },
+  "Dropbox.Dropbox": {
+   "version": "281.4.5455",
+   "publisher": "Dropbox, Inc.",
+   "arch": {
+    "x64": 320446464,
+    "x86": 305475584,
+    "arm64": 310849536
+   },
+   "icon": "icons/dropbox-dropbox.webp"
+  },
+  "9PKTQ5699M62": {
+   "version": "15.11.50.0",
+   "publisher": "Apple Inc.",
+   "arch": {
+    "any": 359315973
+   },
+   "icon": "icons/9pktq5699m62.webp"
+  },
+  "Mega.MEGASync": {
+   "version": "7.0.1.0",
+   "publisher": "Mega Limited",
+   "arch": {
+    "x64": 73696056,
+    "x86": 67280680
+   },
+   "icon": "icons/mega-megasync.webp"
+  },
+  "Nextcloud.NextcloudDesktop": {
+   "version": "35.0.7",
+   "publisher": "Nextcloud GmbH",
+   "arch": {
+    "x64": 63414272
+   },
+   "icon": "icons/nextcloud-nextclouddesktop.webp"
+  },
+  "Syncthing.Syncthing": {
+   "version": "2.2.0",
+   "publisher": "The Syncthing Authors",
+   "arch": {
+    "x64": 14614412,
+    "x86": 14231835,
+    "arm64": 13219005
+   },
+   "icon": "icons/syncthing-syncthing.webp"
+  },
+  "pCloudAG.pCloudDrive": {
+   "version": "5.2.4.0",
+   "publisher": "pCloud AG",
+   "arch": {
+    "x64": 115416720,
+    "x86": 104166384
+   },
+   "icon": "icons/pcloudag-pclouddrive.webp"
+  },
+  "Proton.ProtonDrive": {
+   "version": "3.2.0",
+   "publisher": "Proton AG",
+   "arch": {
+    "x64": 86810768,
+    "arm64": 79953856
+   },
+   "icon": "icons/proton-protondrive.webp"
+  },
+  "Rclone.Rclone": {
+   "version": "1.76.1",
+   "publisher": "Rclone",
+   "arch": {
+    "x64": 31728496,
+    "x86": 29765219,
+    "arm64": 28584004
+   },
+   "icon": "icons/rclone-rclone.webp"
+  },
+  "Google.QuickShare": {
+   "version": "1.0.2757.0",
+   "publisher": "Google LLC",
+   "arch": {
+    "x64": 57850540
+   },
+   "icon": "icons/google-quickshare.webp"
+  },
+  "qBittorrent.qBittorrent": {
+   "version": "5.3.2",
+   "publisher": "The qBittorrent project",
+   "arch": {
+    "x64": 50744180
+   },
+   "icon": "icons/qbittorrent-qbittorrent.webp"
+  },
+  "SoftDeluxe.FreeDownloadManager": {
+   "version": "6.38.0.7290",
+   "publisher": "Softdeluxe",
+   "arch": {
+    "x64": null
+   },
+   "icon": "icons/softdeluxe-freedownloadmanager.webp"
+  },
+  "AppWork.JDownloader": {
+   "version": "2.0",
+   "publisher": "AppWork GmbH",
+   "arch": {
+    "x64": null,
+    "x86": null,
+    "arm64": null
+   },
+   "icon": "icons/appwork-jdownloader.webp"
+  },
+  "Transmission.Transmission": {
+   "version": "4.1.4",
+   "publisher": "Transmission Project",
+   "arch": {
+    "x64": 23457792,
+    "x86": 20717568
+   },
+   "icon": "icons/transmission-transmission.webp"
+  },
+  "yt-dlp.yt-dlp": {
+   "version": "2026.12.12",
+   "publisher": "yt-dlp",
+   "arch": {
+    "x64": 23676803,
+    "x86": 18644668,
+    "arm64": 22899179
+   },
+   "skip": {
+    "x64": [
+     "x86"
+    ],
+    "arm64": [
+     "x86"
+    ]
+   },
+   "icon": "icons/yt-dlp-yt-dlp.webp"
+  },
+  "Nickvision.Parabolic": {
+   "version": "2026.5.0",
+   "publisher": "Nickvision",
+   "arch": {
+    "x64": 234814697,
+    "arm64": 191518786
+   },
+   "icon": "icons/nickvision-parabolic.webp"
+  },
+  "amir1376.ABDownloadManager": {
+   "version": "1.12.0",
+   "publisher": "abdownloadmanager.com",
+   "arch": {
+    "x64": 78746114,
+    "arm64": 76340874
+   },
+   "icon": "icons/amir1376-abdownloadmanager.webp"
+  },
+  "agalwood.Motrix": {
+   "version": "2.7.2",
+   "publisher": "AGALWOOD",
+   "arch": {
+    "x64": 133599388,
+    "arm64": 127557415
+   },
+   "icon": "icons/agalwood-motrix.webp"
+  },
+  "subhra74.XtremeDownloadManager": {
+   "version": "9.0.13",
+   "publisher": "Subhra Das Gupta",
+   "arch": {
+    "x64": 67371008,
+    "arm64": 64856064
+   },
+   "icon": "icons/subhra74-xtremedownloadmanager.webp"
+  },
+  "aria2.aria2": {
+   "version": "1.37.0",
+   "publisher": "aria2",
+   "arch": {
+    "x64": 2475379,
+    "x86": 2558495
+   },
+   "icon": "icons/aria2-aria2.webp"
+  },
+  "Microsoft.PowerToys": {
+   "version": "0.103.3622",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 315682184,
+    "arm64": 309351624
+   },
+   "icon": "icons/microsoft-powertoys.webp"
+  },
+  "StartIsBack.StartAllBack": {
+   "version": "3.9.30",
+   "publisher": "startisback.com",
+   "arch": {
+    "x64": 2142784
+   },
+   "icon": "icons/startisback-startallback.webp"
+  },
+  "Rainmeter.Rainmeter": {
+   "version": "5.0.3.5430",
+   "publisher": "Rainmeter",
+   "arch": {
+    "x64": 1595664
+   },
+   "icon": "icons/rainmeter-rainmeter.webp"
+  },
+  "CharlesMilette.TranslucentTB": {
+   "version": "2026.4.0.0",
+   "publisher": "Charles Milette",
+   "arch": {
+    "any": 4271517
+   },
+   "icon": "icons/charlesmilette-translucenttb.webp"
+  },
+  "RamenSoftware.Windhawk": {
+   "version": "1.7.3",
+   "publisher": "Ramen Software",
+   "arch": {
+    "x86": 11570480
+   },
+   "icon": "icons/ramensoftware-windhawk.webp"
+  },
+  "valinet.ExplorerPatcher": {
+   "version": "26100.9711.71.3",
+   "publisher": "VALINET Solutions SRL",
+   "arch": {
+    "x64": 12328448,
+    "arm64": 12007424
+   }
+  },
+  "Open-Shell.Open-Shell-Menu": {
+   "version": "4.4.198",
+   "publisher": "The Open-Shell Team",
+   "arch": {
+    "any": 9924608
+   },
+   "icon": "icons/open-shell-open-shell-menu.webp"
+  },
+  "rocksdanister.LivelyWallpaper": {
+   "version": "2.2.1.0",
+   "publisher": "rocksdanister",
+   "arch": {
+    "x64": 218063717
+   },
+   "icon": "icons/rocksdanister-livelywallpaper.webp"
+  },
+  "Devolutions.UniGetUI": {
+   "version": "2027.1.0",
+   "publisher": "Devolutions Inc.",
+   "arch": {
+    "x64": 42314384,
+    "arm64": 39987272
+   },
+   "icon": "icons/devolutions-unigetui.webp"
+  },
+  "ArminOsaj.AutoDarkMode": {
+   "version": "11.1.1.1",
+   "publisher": "Armin Osaj & Samuel Schiegg",
+   "arch": {
+    "x86": 110719920,
+    "arm64": 104840216
+   },
+   "icon": "icons/arminosaj-autodarkmode.webp"
+  },
+  "OO-Software.ShutUp10": {
+   "version": "3.8.1146",
+   "publisher": "O&O Software GmbH",
+   "arch": {
+    "x64": 75839024,
+    "x86": 71304744,
+    "arm64": 71992784
+   },
+   "icon": "icons/oo-software-shutup10.webp"
+  },
+  "flux.flux": {
+   "version": "4.150",
+   "publisher": "f.lux Software LLC",
+   "arch": {
+    "x86": 682320
+   },
+   "icon": "icons/flux-flux.webp"
+  },
+  "xanderfrangos.twinkletray": {
+   "version": "1.17.2",
+   "publisher": "Xander Frangos",
+   "arch": {
+    "x64": 92407640
+   },
+   "icon": "icons/xanderfrangos-twinkletray.webp"
+  },
+  "Microsoft.Sysinternals.Autoruns": {
+   "version": "14.31",
+   "publisher": "Sysinternals",
+   "arch": {
+    "any": 3343962
+   },
+   "icon": "icons/microsoft-sysinternals-autoruns.webp"
+  },
+  "RevoUninstaller.RevoUninstaller": {
+   "version": "2.7.5",
+   "publisher": "VS Revo Group, Ltd.",
+   "arch": {
+    "x86": 11848784
+   },
+   "icon": "icons/revouninstaller-revouninstaller.webp"
+  },
+  "Klocman.BulkCrapUninstaller": {
+   "version": "6.3.0.0",
+   "publisher": "Marcin Szeniak",
+   "arch": {
+    "x86": 9430340
+   },
+   "icon": "icons/klocman-bulkcrapuninstaller.webp"
+  },
+  "GeekUninstaller.GeekUninstaller": {
+   "version": "1.6.1.201",
+   "publisher": "Geek Uninstaller",
+   "arch": {
+    "x86": 4866336
+   },
+   "icon": "icons/geekuninstaller-geekuninstaller.webp"
+  },
+  "CrystalIDEASoftware.UninstallTool": {
+   "version": "3.8.2",
+   "publisher": "CrystalIDEA Software",
+   "arch": {
+    "x64": 7213944
+   },
+   "icon": "icons/crystalideasoftware-uninstalltool.webp"
+  },
+  "lostindark.DriverStoreExplorer": {
+   "version": "1.0.75",
+   "publisher": "Teddy Z",
+   "arch": {
+    "any": 878670
+   },
+   "icon": "icons/lostindark-driverstoreexplorer.webp"
+  },
+  "CrystalRich.LockHunter": {
+   "version": "3.4.3.146",
+   "publisher": "Crystal Rich Ltd",
+   "arch": {
+    "any": 3376672
+   },
+   "icon": "icons/crystalrich-lockhunter.webp"
+  },
+  "BleachBit.BleachBit": {
+   "version": "6.0.6.633",
+   "publisher": "BleachBit",
+   "arch": {
+    "x86": null
+   },
+   "icon": "icons/bleachbit-bleachbit.webp"
+  },
+  "CPUID.CPU-Z": {
+   "version": "3.02.1",
+   "publisher": "CPUID, Inc.",
+   "arch": {
+    "any": 4869352
+   },
+   "icon": "icons/cpuid-cpu-z.webp"
+  },
+  "TechPowerUp.GPU-Z": {
+   "version": "2.72.0",
+   "publisher": "TechPowerUp",
+   "arch": {
+    "x86": 13037344
+   },
+   "icon": "icons/techpowerup-gpu-z.webp"
+  },
+  "REALiX.HWiNFO": {
+   "version": "8.70",
+   "publisher": "Martin Malik, REALiX s.r.o.",
+   "arch": {
+    "any": 23144704
+   },
+   "icon": "icons/realix-hwinfo.webp"
+  },
+  "CrystalDewWorld.CrystalDiskInfo": {
+   "version": "9.9.6",
+   "publisher": "Crystal Dew World",
+   "arch": {
+    "any": 6251608
+   },
+   "icon": "icons/crystaldewworld-crystaldiskinfo.webp"
+  },
+  "Guru3D.Afterburner": {
+   "version": "4.6.6",
+   "publisher": "MSI Co., LTD",
+   "arch": {
+    "x86": 42443037
+   },
+   "icon": "icons/guru3d-afterburner.webp"
+  },
+  "CrystalDewWorld.CrystalDiskMark": {
+   "version": "9.0.4",
+   "publisher": "Crystal Dew World",
+   "arch": {
+    "any": 4526832
+   },
+   "icon": "icons/crystaldewworld-crystaldiskmark.webp"
+  },
+  "XP8CLZL93F5Z4P": {
+   "version": "Unknown",
+   "publisher": "NVIDIA Corp.",
+   "arch": {
+    "x64": 184787896,
+    "arm64": 188662352
+   },
+   "icon": "icons/xp8clzl93f5z4p.webp"
+  },
+  "Wagnardsoft.DisplayDriverUninstaller": {
+   "version": "18.1.5.3",
+   "publisher": "Wagnardsoft",
+   "arch": {
+    "x64": 1747240
+   },
+   "icon": "icons/wagnardsoft-displaydriveruninstaller.webp"
+  },
+  "Rem0o.FanControl": {
+   "version": "291",
+   "publisher": "Remi Mercier Software Inc",
+   "arch": {
+    "x64": 23827568
+   },
+   "icon": "icons/rem0o-fancontrol.webp"
+  },
+  "OCBase.OCCT.Personal": {
+   "version": "18.0.4.0",
+   "publisher": "OCCT",
+   "arch": {
+    "x64": 181771120
+   },
+   "icon": "icons/ocbase-occt-personal.webp"
+  },
+  "Geeks3D.FurMark.2": {
+   "version": "2.10.2.0",
+   "publisher": "Geeks3D",
+   "arch": {
+    "x64": 34021396,
+    "x86": 33855771
+   },
+   "icon": "icons/geeks3d-furmark-2.webp"
+  },
+  "Maxon.CinebenchR23": {
+   "version": "23.200",
+   "publisher": "Maxon",
+   "arch": {
+    "x64": 261956799
+   },
+   "icon": "icons/maxon-cinebenchr23.webp"
+  },
+  "Victoria.Victoria": {
+   "version": "5.37",
+   "publisher": "Sergey Kazanski",
+   "arch": {
+    "x86": 1577599
+   },
+   "icon": "icons/victoria-victoria.webp"
+  },
+  "GlennDelahoy.SnappyDriverInstallerOrigin": {
+   "version": "2.0.10.898",
+   "publisher": "Glenn Delahoy",
+   "arch": {
+    "any": 11757018
+   },
+   "icon": "icons/glenndelahoy-snappydriverinstallerorigin.webp"
+  },
+  "Intel.IntelDriverAndSupportAssistant": {
+   "version": "26.2.0.7",
+   "publisher": "Intel",
+   "arch": {
+    "x86": 8724776
+   },
+   "icon": "icons/intel-inteldriverandsupportassistant.webp"
+  },
+  "Logitech.GHUB": {
+   "version": "2026.8.1032159",
+   "publisher": "Logitech, Inc.",
+   "arch": {
+    "x64": 71348656
+   },
+   "icon": "icons/logitech-ghub.webp"
+  },
+  "CPUID.HWMonitor": {
+   "version": "1.69",
+   "publisher": "CPUID, Inc.",
+   "arch": {
+    "x86": 3686632
+   },
+   "icon": "icons/cpuid-hwmonitor.webp"
+  },
+  "RazerInc.RazerInstaller.Synapse4": {
+   "version": "2.6.0.890",
+   "publisher": "Razer Inc.",
+   "arch": {
+    "x86": 14923464
+   },
+   "icon": "icons/razerinc-razerinstaller-synapse4.webp"
+  },
+  "XPDDT99J9GKB5C": {
+   "version": "9.0.1.950",
+   "publisher": "Samsung Electronics Co. Ltd.",
+   "arch": {
+    "x86": 204621384
+   },
+   "icon": "icons/xpddt99j9gkb5c.webp"
+  },
+  "Rufus.Rufus": {
+   "version": "4.16",
+   "publisher": "pbatard",
+   "arch": {
+    "x64": 1985016,
+    "x86": 1929720,
+    "arm64": 5490168
+   },
+   "icon": "icons/rufus-rufus.webp"
+  },
+  "Ventoy.Ventoy": {
+   "version": "1.1.18",
+   "publisher": "Ventoy",
+   "arch": {
+    "any": 16680699
+   },
+   "icon": "icons/ventoy-ventoy.webp"
+  },
+  "Microsoft.MediaCreationTool": {
+   "version": "10.0.26100.7019",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x86": 21591048
+   },
+   "icon": "icons/microsoft-mediacreationtool.webp"
+  },
+  "Piriform.Recuva": {
+   "version": "1.55.0.133",
+   "publisher": "Piriform",
+   "arch": {
+    "any": 25699472
+   },
+   "icon": "icons/piriform-recuva.webp"
+  },
+  "MiniTool.PartitionWizard.Free": {
+   "version": "14",
+   "publisher": "MiniTool Software Limited",
+   "arch": {
+    "x86": 89830912
+   },
+   "icon": "icons/minitool-partitionwizard-free.webp"
+  },
+  "EZBSystems.UltraISO": {
+   "version": "9.76",
+   "publisher": "EZB Systems, Inc.",
+   "arch": {
+    "x86": 5129936
+   },
+   "icon": "icons/ezbsystems-ultraiso.webp"
+  },
+  "Balena.Etcher": {
+   "version": "2.1.12",
+   "publisher": "Balena Ltd. <hello@balena.io>",
+   "arch": {
+    "x64": 273744536
+   },
+   "icon": "icons/balena-etcher.webp"
+  },
+  "DMDE.DataRecovery.GUI": {
+   "version": "4.4.4",
+   "publisher": "DMDE Software",
+   "arch": {
+    "x64": 2624462,
+    "x86": 2070395
+   },
+   "icon": "icons/dmde-datarecovery-gui.webp"
+  },
+  "R-Tools.R-Studio": {
+   "version": "9.5.191877",
+   "publisher": "R-Tools Technology Inc.",
+   "arch": {
+    "any": 76467920
+   },
+   "icon": "icons/r-tools-r-studio.webp"
+  },
+  "CGSecurity.TestDisk": {
+   "version": "7.3",
+   "publisher": "CGSecurity",
+   "arch": {
+    "x64": 30304361
+   },
+   "icon": "icons/cgsecurity-testdisk.webp"
+  },
+  "Hasleo.BackupSuiteFree": {
+   "version": "6.0.2.0",
+   "publisher": "Hasleo Software",
+   "arch": {
+    "x86": 44003560
+   },
+   "icon": "icons/hasleo-backupsuitefree.webp"
+  },
+  "Veeam.VeeamAgent": {
+   "version": "13.2.0.151",
+   "publisher": "Veeam",
+   "arch": {
+    "x64": 180980040
+   },
+   "icon": "icons/veeam-veeamagent.webp"
+  },
+  "Bitwarden.Bitwarden": {
+   "version": "2026.11.2",
+   "publisher": "Bitwarden Inc.",
+   "arch": {
+    "x64": 210551998,
+    "arm64": 208481968
+   },
+   "icon": "icons/bitwarden-bitwarden.webp"
+  },
+  "KeePassXCTeam.KeePassXC": {
+   "version": "2.8.0",
+   "publisher": "KeePassXC Team",
+   "arch": {
+    "x64": 69419008,
+    "arm64": 58859520
+   },
+   "icon": "icons/keepassxcteam-keepassxc.webp"
+  },
+  "Malwarebytes.Malwarebytes": {
+   "version": "5.8.3.438",
+   "publisher": "Malwarebytes",
+   "arch": {
+    "any": 440745328
+   },
+   "icon": "icons/malwarebytes-malwarebytes.webp"
+  },
+  "Malwarebytes.AdwCleaner": {
+   "version": "8.8.2.649",
+   "publisher": "Malwarebytes",
+   "arch": {
+    "x86": 9701752
+   },
+   "icon": "icons/malwarebytes-adwcleaner.webp"
+  },
+  "IDRIX.VeraCrypt": {
+   "version": "1.26.31",
+   "publisher": "IDRIX",
+   "arch": {
+    "x64": 56094720
+   },
+   "icon": "icons/idrix-veracrypt.webp"
+  },
+  "DominikReichl.KeePass": {
+   "version": "2.62.0",
+   "publisher": "Dominik Reichl",
+   "arch": {
+    "any": 3389440
+   },
+   "icon": "icons/dominikreichl-keepass.webp"
+  },
+  "AgileBits.1Password": {
+   "version": "8.12.50.20",
+   "publisher": "AgileBits Inc.",
+   "arch": {
+    "any": 538400078
+   },
+   "icon": "icons/agilebits-1password.webp"
+  },
+  "Proton.ProtonPass": {
+   "version": "1.46.0",
+   "publisher": "Proton AG",
+   "arch": {
+    "x64": 192780551
+   },
+   "icon": "icons/proton-protonpass.webp"
+  },
+  "XPDNZJFNCR1B07": {
+   "version": "26.11.11250.3915",
+   "publisher": "AVAST  Software",
+   "arch": {
+    "x86": 971332472
+   },
+   "icon": "icons/xpdnzjfncr1b07.webp"
+  },
+  "ESET.Nod32": {
+   "version": "19.2.10.0",
+   "publisher": "ESET, spol. s r.o.",
+   "arch": {
+    "x64": 89745128,
+    "arm64": 88823016
+   },
+   "icon": "icons/eset-nod32.webp"
+  },
+  "Proton.ProtonAuthenticator": {
+   "version": "1.1.7",
+   "publisher": "Proton AG",
+   "arch": {
+    "x64": 17797120
+   },
+   "icon": "icons/proton-protonauthenticator.webp"
+  },
+  "Henry++.simplewall": {
+   "version": "3.9.2.1",
+   "publisher": "Henry++",
+   "arch": {
+    "x64": 1039885
+   },
+   "icon": "icons/henry-simplewall.webp"
+  },
+  "Safing.Portmaster": {
+   "version": "2.2.9",
+   "publisher": "Safing ICS Technologies GmbH",
+   "arch": {
+    "x64": 73297928
+   },
+   "icon": "icons/safing-portmaster.webp"
+  },
+  "Cryptomator.Cryptomator": {
+   "version": "1.20.0",
+   "publisher": "Skymatic GmbH",
+   "arch": {
+    "x64": 53571584
+   },
+   "icon": "icons/cryptomator-cryptomator.webp"
+  },
+  "Sandboxie.Plus": {
+   "version": "1.19.2",
+   "publisher": "http://xanasoft.com/",
+   "arch": {
+    "x64": 25620552,
+    "arm64": 22979288
+   },
+   "icon": "icons/sandboxie-plus.webp"
+  },
+  "GnuPG.Gpg4win": {
+   "version": "5.1.2",
+   "publisher": "The Gpg4win Project",
+   "arch": {
+    "x64": 44836536
+   },
+   "icon": "icons/gnupg-gpg4win.webp"
+  },
+  "AmneziaVPN.AmneziaVPN": {
+   "version": "5.1.1.10",
+   "publisher": "AmneziaVPN",
+   "arch": {
+    "x64": 116049160
+   },
+   "icon": "icons/amneziavpn-amneziavpn.webp"
+  },
+  "WireGuard.WireGuard": {
+   "version": "1.1.1",
+   "publisher": "WireGuard LLC",
+   "arch": {
+    "x64": 3293184,
+    "x86": 3264512,
+    "arm64": 2949120
+   },
+   "icon": "icons/wireguard-wireguard.webp"
+  },
+  "OpenVPNTechnologies.OpenVPN": {
+   "version": "2.7.1001",
+   "publisher": "OpenVPN, Inc.",
+   "arch": {
+    "x64": 5906432,
+    "x86": 5201920,
+    "arm64": 6254592
+   },
+   "icon": "icons/openvpntechnologies-openvpn.webp"
+  },
+  "Proton.ProtonVPN": {
+   "version": "5.1.10",
+   "publisher": "Proton AG",
+   "arch": {
+    "x64": 135335720,
+    "arm64": 120704688
+   },
+   "icon": "icons/proton-protonvpn.webp"
+  },
+  "Cloudflare.Warp": {
+   "version": "26.9.4083.0",
+   "publisher": "Cloudflare, Inc.",
+   "arch": {
+    "x64": 68591616
+   },
+   "icon": "icons/cloudflare-warp.webp"
+  },
+  "Tailscale.Tailscale": {
+   "version": "1.106.6",
+   "publisher": "Tailscale Inc.",
+   "arch": {
+    "x64": 171610112,
+    "x86": 32886784,
+    "arm64": 178188288
+   },
+   "icon": "icons/tailscale-tailscale.webp"
+  },
+  "Famatech.RadminVPN": {
+   "version": "2.1.4952.2",
+   "publisher": "Famatech",
+   "arch": {
+    "x86": 55371080
+   },
+   "icon": "icons/famatech-radminvpn.webp"
+  },
+  "Hiddify.Next": {
+   "version": "5.9.15",
+   "publisher": "Hiddify",
+   "arch": {
+    "x64": 51208848
+   },
+   "icon": "icons/hiddify-next.webp"
+  },
+  "2dust.v2rayN": {
+   "version": "7.25.6",
+   "publisher": "2dust",
+   "arch": {
+    "x64": 168730000,
+    "arm64": 155862162
+   },
+   "icon": "icons/2dust-v2rayn.webp"
+  },
+  "ZeroTier.ZeroTierOne": {
+   "version": "1.16.2",
+   "publisher": "ZeroTier, Inc.",
+   "arch": {
+    "x86": 12003840
+   },
+   "icon": "icons/zerotier-zerotierone.webp"
+  },
+  "Windscribe.Windscribe": {
+   "version": "2.26.9",
+   "publisher": "Windscribe Limited",
+   "arch": {
+    "x64": 39927256,
+    "arm64": 32648664
+   },
+   "icon": "icons/windscribe-windscribe.webp"
+  },
+  "AnyDesk.AnyDesk": {
+   "version": "9.8.6",
+   "publisher": "AnyDesk Software GmbH",
+   "arch": {
+    "x86": 8701880
+   },
+   "icon": "icons/anydesk-anydesk.webp"
+  },
+  "TeamViewer.TeamViewer": {
+   "version": "15.85.6",
+   "publisher": "TeamViewer",
+   "arch": {
+    "x64": 94391530,
+    "x86": 89755839,
+    "arm64": 91248137
+   },
+   "icon": "icons/teamviewer-teamviewer.webp"
+  },
+  "TeamViewer.TeamViewer.QuickSupport": {
+   "version": "15.85.6.0",
+   "publisher": "TeamViewer Germany GmbH",
+   "arch": {
+    "x64": 37769248,
+    "x86": 34679392
+   },
+   "icon": "icons/teamviewer-teamviewer-quicksupport.webp"
+  },
+  "Google.ChromeRemoteDesktopHost": {
+   "version": "159.0.8154.7",
+   "publisher": "Google LLC",
+   "arch": {
+    "x86": 23720863
+   },
+   "icon": "icons/google-chromeremotedesktophost.webp"
+  },
+  "Parsec.Parsec": {
+   "version": "150.104.1.0",
+   "publisher": "Parsec Cloud Inc.",
+   "arch": {
+    "x64": 4403720
+   },
+   "icon": "icons/parsec-parsec.webp"
+  },
+  "GlavSoft.TightVNC": {
+   "version": "2.8.91",
+   "publisher": "GlavSoft LLC.",
+   "arch": {
+    "x64": 2465792,
+    "x86": 2179072
+   },
+   "icon": "icons/glavsoft-tightvnc.webp"
+  },
+  "uvncbvba.UltraVNC": {
+   "version": "1.8.3.2",
+   "publisher": "uvnc bvba",
+   "arch": {
+    "x64": 6256464,
+    "x86": 5457808
+   },
+   "icon": "icons/uvncbvba-ultravnc.webp"
+  },
+  "RealVNC.VNCConnect.Viewer": {
+   "version": "8.7.0.16",
+   "publisher": "RealVNC",
+   "arch": {
+    "x64": 21910153
+   },
+   "icon": "icons/realvnc-vncconnect-viewer.webp"
+  },
+  "Famatech.Radmin.Client": {
+   "version": "3.5.2.1",
+   "publisher": "Famatech",
+   "arch": {
+    "x86": 5409792
+   },
+   "icon": "icons/famatech-radmin-client.webp"
+  },
+  "Famatech.Radmin.Server": {
+   "version": "3.52.1.0000",
+   "publisher": "Famatech",
+   "arch": {
+    "x86": 6313984
+   },
+   "icon": "icons/famatech-radmin-server.webp"
+  },
+  "NoMachine.NoMachine": {
+   "version": "10.3.10",
+   "publisher": "NoMachine S.a.r.l.",
+   "arch": {
+    "x64": 103966344,
+    "x86": 82062952
+   },
+   "icon": "icons/nomachine-nomachine.webp"
+  },
+  "PuTTY.PuTTY": {
+   "version": "0.85.0.0",
+   "publisher": "Simon Tatham",
+   "arch": {
+    "x64": 3846144,
+    "x86": 3512832,
+    "arm64": 3303936
+   },
+   "icon": "icons/putty-putty.webp"
+  },
+  "WinSCP.WinSCP": {
+   "version": "6.7.2",
+   "publisher": "Martin Prikryl",
+   "arch": {
+    "x86": 13186936
+   },
+   "icon": "icons/winscp-winscp.webp"
+  },
+  "WiresharkFoundation.Wireshark": {
+   "version": "5.0.1",
+   "publisher": "The Wireshark developer community, https://www.wireshark.org",
+   "arch": {
+    "x64": 88838144
+   },
+   "icon": "icons/wiresharkfoundation-wireshark.webp"
+  },
+  "Microsoft.Sysinternals.Suite": {
+   "version": "2026-12-15",
+   "publisher": "Sysinternals",
+   "arch": {
+    "x64": 377893883,
+    "x86": 377893883,
+    "arm64": 80656494
+   },
+   "icon": "icons/microsoft-sysinternals-suite.webp"
+  },
+  "Mikrotik.Winbox": {
+   "version": "4.5",
+   "publisher": "MikroTik",
+   "arch": {
+    "x64": 21556649,
+    "arm64": 16708401
+   },
+   "icon": "icons/mikrotik-winbox.webp"
+  },
+  "Famatech.AdvancedIPScanner": {
+   "version": "2.5.4594.1",
+   "publisher": "Famatech",
+   "arch": {
+    "x86": 21050672
+   },
+   "icon": "icons/famatech-advancedipscanner.webp"
+  },
+  "Mobatek.MobaXterm": {
+   "version": "26.7.0.5580",
+   "publisher": "Mobatek",
+   "arch": {
+    "x86": 26706882
+   },
+   "icon": "icons/mobatek-mobaxterm.webp"
+  },
+  "Insecure.Nmap": {
+   "version": "7.80",
+   "publisher": "Nmap Project",
+   "arch": {
+    "x86": 26922800
+   },
+   "icon": "icons/insecure-nmap.webp"
+  },
+  "Termius.Termius": {
+   "version": "10.4.1",
+   "publisher": "Termius Corporation",
+   "arch": {
+    "any": 343825648
+   },
+   "icon": "icons/termius-termius.webp"
+  },
+  "Microsoft.Sysinternals.RDCMan": {
+   "version": "3.23.0.0",
+   "publisher": "Sysinternals",
+   "arch": {
+    "any": 131079048
+   },
+   "icon": "icons/microsoft-sysinternals-rdcman.webp"
+  },
+  "angryziber.AngryIPScanner": {
+   "version": "3.12.2",
+   "publisher": "Angry IP Scanner",
+   "arch": {
+    "x86": 25130119
+   },
+   "icon": "icons/angryziber-angryipscanner.webp"
+  },
+  "BornToBeRoot.NETworkManager": {
+   "version": "2026.12.18.0",
+   "publisher": "BornToBeRoot",
+   "arch": {
+    "x64": 28393472,
+    "arm64": 27734016
+   },
+   "icon": "icons/borntoberoot-networkmanager.webp"
+  },
+  "leeter.WinMTR": {
+   "version": "0.99",
+   "publisher": "leeter",
+   "arch": {
+    "x64": 1513720,
+    "arm64": 1430649
+   },
+   "icon": "icons/leeter-winmtr.webp"
+  },
+  "ar51an.iPerf3": {
+   "version": "3.22.2",
+   "publisher": "ar51an",
+   "arch": {
+    "x64": 1214289
+   },
+   "icon": "icons/ar51an-iperf3.webp"
+  },
+  "Iterate.Cyberduck": {
+   "version": "9.7.0.46636",
+   "publisher": "iterate GmbH",
+   "arch": {
+    "x64": 176320512
+   },
+   "icon": "icons/iterate-cyberduck.webp"
+  },
+  "Microsoft.WindowsAdminCenter": {
+   "version": "3.0.0.6",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 404128248
+   },
+   "icon": "icons/microsoft-windowsadmincenter.webp"
+  },
+  "Microsoft.VisualStudioCode": {
+   "version": "1.151.1",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 261851472,
+    "arm64": 243750272
+   },
+   "icon": "icons/microsoft-visualstudiocode.webp"
+  },
+  "Microsoft.VisualStudio.Community": {
+   "version": "18.13.2",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 6027560
+   },
+   "icon": "icons/microsoft-visualstudio-community.webp"
+  },
+  "Anysphere.Cursor": {
+   "version": "3.37.9",
+   "publisher": "Anysphere",
+   "arch": {
+    "x64": 188242776,
+    "arm64": 178854320
+   },
+   "icon": "icons/anysphere-cursor.webp"
+  },
+  "Notepad++.Notepad++": {
+   "version": "8.9.9.1",
+   "publisher": "Notepad++ Team",
+   "arch": {
+    "x64": 7933952,
+    "x86": 6897152,
+    "arm64": 6717024
+   },
+   "icon": "icons/notepad-notepad.webp"
+  },
+  "JetBrains.PyCharm": {
+   "version": "2026.3.2",
+   "publisher": "JetBrains s.r.o.",
+   "arch": {
+    "x64": 1109023648,
+    "arm64": 1103131464
+   },
+   "icon": "icons/jetbrains-pycharm.webp"
+  },
+  "JetBrains.IntelliJIDEA": {
+   "version": "2026.3.2",
+   "publisher": "JetBrains s.r.o.",
+   "arch": {
+    "x64": 1313128080,
+    "arm64": 1308376416
+   },
+   "icon": "icons/jetbrains-intellijidea.webp"
+  },
+  "Google.AndroidStudio": {
+   "version": "2026.2.3.7",
+   "publisher": "Google LLC",
+   "arch": {
+    "x64": 1517395294
+   },
+   "icon": "icons/google-androidstudio.webp"
+  },
+  "JetBrains.WebStorm": {
+   "version": "2026.3.2",
+   "publisher": "JetBrains s.r.o.",
+   "arch": {
+    "x64": 1025384408,
+    "arm64": 1020632520
+   },
+   "icon": "icons/jetbrains-webstorm.webp"
+  },
+  "JetBrains.PhpStorm": {
+   "version": "2026.3.2",
+   "publisher": "JetBrains s.r.o.",
+   "arch": {
+    "x64": 992176888,
+    "arm64": 987424040
+   },
+   "icon": "icons/jetbrains-phpstorm.webp"
+  },
+  "JetBrains.Rider": {
+   "version": "2026.3.2.1",
+   "publisher": "JetBrains s.r.o.",
+   "arch": {
+    "x64": 2080037400,
+    "arm64": 2038447512
+   },
+   "icon": "icons/jetbrains-rider.webp"
+  },
+  "JetBrains.CLion": {
+   "version": "2026.3.2",
+   "publisher": "JetBrains s.r.o.",
+   "arch": {
+    "x64": 1896127392,
+    "arm64": 1846215144
+   },
+   "icon": "icons/jetbrains-clion.webp"
+  },
+  "JetBrains.Toolbox": {
+   "version": "3.10.2.0",
+   "publisher": "JetBrains",
+   "arch": {
+    "x64": 218640272,
+    "arm64": 257957792
+   },
+   "icon": "icons/jetbrains-toolbox.webp"
+  },
+  "SublimeHQ.SublimeText.4": {
+   "version": "4.0.0.421500",
+   "publisher": "Sublime HQ Pty Ltd",
+   "arch": {
+    "x64": 21975760
+   },
+   "icon": "icons/sublimehq-sublimetext-4.webp"
+  },
+  "ZedIndustries.Zed": {
+   "version": "1.33.0",
+   "publisher": "Zed Industries",
+   "arch": {
+    "x64": 71222488,
+    "arm64": 62748832
+   },
+   "icon": "icons/zedindustries-zed.webp"
+  },
+  "Google.AntigravityIDE": {
+   "version": "2.10.0",
+   "publisher": "Google",
+   "arch": {
+    "x64": 199339802,
+    "arm64": 193325818
+   },
+   "icon": "icons/google-antigravityide.webp"
+  },
+  "ArduinoSA.IDE.stable": {
+   "version": "2.3.11",
+   "publisher": "Arduino SA",
+   "arch": {
+    "x64": 169410560
+   },
+   "icon": "icons/arduinosa-ide-stable.webp"
+  },
+  "Neovim.Neovim": {
+   "version": "0.13.0",
+   "publisher": "neovim.io",
+   "arch": {
+    "x64": 12942297,
+    "arm64": 13491160
+   },
+   "icon": "icons/neovim-neovim.webp"
+  },
+  "Unity.UnityHub": {
+   "version": "4.0.4.65535",
+   "publisher": "Unity Technologies Inc.",
+   "arch": {
+    "x64": 62111495,
+    "arm64": 59010375
+   },
+   "icon": "icons/unity-unityhub.webp"
+  },
+  "GodotEngine.GodotEngine": {
+   "version": "4.8",
+   "publisher": "Godot Engine",
+   "arch": {
+    "x64": 70001334,
+    "x86": 72551845,
+    "arm64": 70380193
+   },
+   "icon": "icons/godotengine-godotengine.webp"
+  },
+  "Posit.RStudio": {
+   "version": "2026.12.1+304",
+   "publisher": "Posit Software",
+   "arch": {
+    "x64": 381245080
+   },
+   "icon": "icons/posit-rstudio.webp"
+  },
+  "Git.Git": {
+   "version": "2.56.1.2",
+   "publisher": "The Git Development Community",
+   "arch": {
+    "x64": 75244576,
+    "arm64": 72881112
+   },
+   "icon": "icons/git-git.webp"
+  },
+  "GitHub.GitHubDesktop": {
+   "version": "4.0.1",
+   "publisher": "GitHub, Inc.",
+   "arch": {
+    "x64": 289211168,
+    "arm64": 288894752
+   },
+   "icon": "icons/github-githubdesktop.webp"
+  },
+  "GitHub.cli": {
+   "version": "2.108.0",
+   "publisher": "GitHub, Inc.",
+   "arch": {
+    "x64": 15667200,
+    "x86": 15044608,
+    "arm64": 14032896
+   },
+   "icon": "icons/github-cli.webp"
+  },
+  "TortoiseGit.TortoiseGit": {
+   "version": "2.19.1.0",
+   "publisher": "TortoiseGit",
+   "arch": {
+    "x64": 19222528,
+    "x86": 15753216,
+    "arm64": 15515648
+   },
+   "icon": "icons/tortoisegit-tortoisegit.webp"
+  },
+  "Fork.Fork": {
+   "version": "2.25.0",
+   "publisher": "Fork",
+   "arch": {
+    "x64": 70800544
+   },
+   "icon": "icons/fork-fork.webp"
+  },
+  "Atlassian.Sourcetree": {
+   "version": "3.4.34",
+   "publisher": "Atlassian",
+   "arch": {
+    "any": 25407144
+   },
+   "icon": "icons/atlassian-sourcetree.webp"
+  },
+  "Axosoft.GitKraken": {
+   "version": "12.8.0",
+   "publisher": "GitKraken",
+   "arch": {
+    "x64": 394077616
+   },
+   "icon": "icons/axosoft-gitkraken.webp"
+  },
+  "WinMerge.WinMerge": {
+   "version": "2.16.60.2",
+   "publisher": "Thingamahoochie Software",
+   "arch": {
+    "x64": 18728640,
+    "x86": 17653536,
+    "arm64": 19498720
+   },
+   "auto": {
+    "arm64": "x64"
+   },
+   "icon": "icons/winmerge-winmerge.webp"
+  },
+  "JesseDuffield.lazygit": {
+   "version": "0.68.0",
+   "publisher": "Jesse Duffield",
+   "arch": {
+    "x64": 8167824,
+    "x86": 7899829,
+    "arm64": 7270710
+   },
+   "icon": "icons/jesseduffield-lazygit.webp"
+  },
+  "GitExtensionsTeam.GitExtensions": {
+   "version": "7.2.1.7",
+   "publisher": "Git Extensions Team",
+   "arch": {
+    "x64": 26427392,
+    "arm64": 25985024
+   },
+   "icon": "icons/gitextensionsteam-gitextensions.webp"
+  },
+  "Python.Python.3.15": {
+   "version": "3.15.3",
+   "publisher": "Python Software Foundation",
+   "arch": {
+    "x64": 35859152,
+    "x86": 34082664,
+    "arm64": 35218368
+   },
+   "icon": "icons/python-python-3-15.webp"
+  },
+  "OpenJS.NodeJS.LTS": {
+   "version": "26.15.1",
+   "publisher": "Node.js Foundation",
+   "arch": {
+    "x64": 36802560,
+    "arm64": 32636928
+   },
+   "icon": "icons/openjs-nodejs-lts.webp"
+  },
+  "EclipseAdoptium.Temurin.25.JDK": {
+   "version": "25.0.5.102",
+   "publisher": "Eclipse Adoptium",
+   "arch": {
+    "x64": 116097024
+   },
+   "icon": "icons/eclipseadoptium-temurin-25-jdk.webp"
+  },
+  "Python.Python.3.14": {
+   "version": "3.14.11",
+   "publisher": "Python Software Foundation",
+   "arch": {
+    "x64": 33396784,
+    "x86": 31828984,
+    "arm64": 32759592
+   },
+   "icon": "icons/python-python-3-14.webp"
+  },
+  "Microsoft.DotNet.SDK.10": {
+   "version": "10.0.405",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 218404272,
+    "x86": 205820624,
+    "arm64": 206686728
+   },
+   "icon": "icons/microsoft-dotnet-sdk-10.webp"
+  },
+  "GoLang.Go": {
+   "version": "1.27.5",
+   "publisher": "https://go.dev",
+   "arch": {
+    "x64": 64158832,
+    "x86": 62627458,
+    "arm64": 61573834
+   },
+   "icon": "icons/golang-go.webp"
+  },
+  "Rustlang.Rustup": {
+   "version": "1.29.3",
+   "publisher": "The Rust Programming Language",
+   "arch": {
+    "x64": 12839424,
+    "x86": 9997824,
+    "arm64": 11361792
+   },
+   "icon": "icons/rustlang-rustup.webp"
+  },
+  "Microsoft.VisualStudio.BuildTools": {
+   "version": "18.13.2",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 6027480
+   },
+   "icon": "icons/microsoft-visualstudio-buildtools.webp"
+  },
+  "EclipseAdoptium.Temurin.21.JDK": {
+   "version": "21.0.13.102",
+   "publisher": "Eclipse Adoptium",
+   "arch": {
+    "x64": 179687424
+   },
+   "icon": "icons/eclipseadoptium-temurin-21-jdk.webp"
+  },
+  "Microsoft.DotNet.SDK.11": {
+   "version": "11.0.101",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 236860104,
+    "x86": 217614408,
+    "arm64": 219735528
+   },
+   "icon": "icons/microsoft-dotnet-sdk-11.webp"
+  },
+  "PHP.PHP.8.6": {
+   "version": "8.6.1",
+   "publisher": "PHP Group",
+   "arch": {
+    "x64": 39628417,
+    "x86": 34747363
+   },
+   "icon": "icons/php-php-8-6.webp"
+  },
+  "MSYS2.MSYS2": {
+   "version": "20261216",
+   "publisher": "The MSYS2 Developers",
+   "arch": {
+    "x64": 85310832,
+    "arm64": 80863584
+   },
+   "icon": "icons/msys2-msys2.webp"
+  },
+  "Kitware.CMake": {
+   "version": "4.5.2",
+   "publisher": "Kitware",
+   "arch": {
+    "x64": 40574976,
+    "x86": 38023168,
+    "arm64": 38297600
+   },
+   "icon": "icons/kitware-cmake.webp"
+  },
+  "AuthorSoftware.NVMWindows": {
+   "version": "2.1.0",
+   "publisher": "Author Software Inc.",
+   "arch": {
+    "x64": 11276952,
+    "arm64": 10305184
+   },
+   "icon": "icons/authorsoftware-nvmwindows.webp"
+  },
+  "astral-sh.uv": {
+   "version": "0.14.0",
+   "publisher": "Astral Software Inc.",
+   "arch": {
+    "x64": 15809813,
+    "x86": 16597018,
+    "arm64": 16033577
+   },
+   "icon": "icons/astral-sh-uv.webp"
+  },
+  "Anaconda.Miniconda3": {
+   "version": "py314_26.10.0-0",
+   "publisher": "Anaconda, Inc.",
+   "arch": {
+    "x64": 165537176,
+    "arm64": 172618280
+   },
+   "icon": "icons/anaconda-miniconda3.webp"
+  },
+  "LLVM.LLVM": {
+   "version": "23.1.7",
+   "publisher": "LLVM",
+   "arch": {
+    "x64": 639592177,
+    "arm64": 577933467
+   },
+   "icon": "icons/llvm-llvm.webp"
+  },
+  "Oven-sh.Bun": {
+   "version": "1.5.0",
+   "publisher": "Oven-sh",
+   "arch": {
+    "x64": 81664439,
+    "arm64": 77585480
+   },
+   "icon": "icons/oven-sh-bun.webp"
+  },
+  "RProject.R": {
+   "version": "4.6.2",
+   "publisher": "R Core Team",
+   "arch": {
+    "x64": 91363600
+   },
+   "icon": "icons/rproject-r.webp"
+  },
+  "RubyInstallerTeam.RubyWithDevKit.4.0": {
+   "version": "4.0.10-1",
+   "publisher": "RubyInstaller Team",
+   "arch": {
+    "x64": 139536632,
+    "arm64": 196060568
+   },
+   "icon": "icons/rubyinstallerteam-rubywithdevkit-4-0.webp"
+  },
+  "postman": {
+   "arch": {
+    "x64": null,
+    "arm64": null
+   },
+   "version": "12.42.3",
+   "publisher": "Postman",
+   "icon": "icons/postman.webp"
+  },
+  "DBeaver.DBeaver.Community": {
+   "version": "26.3.1",
+   "publisher": "DBeaver Corp",
+   "arch": {
+    "x64": 119845168,
+    "arm64": 115123112
+   },
+   "skip": {
+    "arm64": [
+     "x64"
+    ]
+   },
+   "icon": "icons/dbeaver-dbeaver-community.webp"
+  },
+  "PostgreSQL.PostgreSQL.18": {
+   "version": "18.7-4",
+   "publisher": "PostgreSQL Global Development Group",
+   "arch": {
+    "x64": 419027296
+   },
+   "icon": "icons/postgresql-postgresql-18.webp"
+  },
+  "Microsoft.SQLServerManagementStudio.22": {
+   "version": "22.13.2",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "x64": 6027504
+   },
+   "icon": "icons/microsoft-sqlservermanagementstudio-22.webp"
+  },
+  "HeidiSQL.HeidiSQL": {
+   "version": "12.23.0.7453",
+   "publisher": "Ansgar Becker",
+   "arch": {
+    "x64": 18270872
+   },
+   "icon": "icons/heidisql-heidisql.webp"
+  },
+  "PostgreSQL.pgAdmin": {
+   "version": "9.20",
+   "publisher": "The pgAdmin Development Team",
+   "arch": {
+    "x64": 236769176
+   },
+   "icon": "icons/postgresql-pgadmin.webp"
+  },
+  "Oracle.MySQLWorkbench": {
+   "version": "26.10.0.1",
+   "publisher": "Oracle Corporation",
+   "arch": {
+    "x64": 287358976
+   },
+   "icon": "icons/oracle-mysqlworkbench.webp"
+  },
+  "MongoDB.Compass.Full": {
+   "version": "1.55.0",
+   "publisher": "MongoDB Inc",
+   "arch": {
+    "x64": 207519744
+   },
+   "icon": "icons/mongodb-compass-full.webp"
+  },
+  "DBBrowserForSQLite.DBBrowserForSQLite": {
+   "version": "3.13.1",
+   "publisher": "DB Browser for SQLite Team",
+   "arch": {
+    "x64": 19857408,
+    "x86": 17891328,
+    "arm64": 19156992
+   },
+   "icon": "icons/dbbrowserforsqlite-dbbrowserforsqlite.webp"
+  },
+  "Insomnia.Insomnia": {
+   "version": "13.5.0",
+   "publisher": "Kong",
+   "arch": {
+    "x64": 675316416
+   },
+   "icon": "icons/insomnia-insomnia.webp"
+  },
+  "Bruno.Bruno": {
+   "version": "4.4.0",
+   "publisher": "Anoop M D",
+   "arch": {
+    "x64": 149932640,
+    "arm64": 145312152
+   },
+   "icon": "icons/bruno-bruno.webp"
+  },
+  "Telerik.Fiddler.Classic": {
+   "version": "6.0.20262.10021",
+   "publisher": "Progress Software Corporation",
+   "arch": {
+    "any": 4824784
+   },
+   "icon": "icons/telerik-fiddler-classic.webp"
+  },
+  "LeNgocKhoa.Laragon": {
+   "version": "8.11.0",
+   "publisher": "leokhoa",
+   "arch": {
+    "x86": 242989552
+   },
+   "icon": "icons/lengockhoa-laragon.webp"
+  },
+  "RedisInsight.RedisInsight": {
+   "version": "3.12.0",
+   "publisher": "Redis Ltd.",
+   "arch": {
+    "x64": 134719544
+   },
+   "icon": "icons/redisinsight-redisinsight.webp"
+  },
+  "Docker.DockerDesktop": {
+   "version": "4.103.0",
+   "publisher": "Docker Inc.",
+   "arch": {
+    "x64": 619714480,
+    "arm64": 563188144
+   },
+   "icon": "icons/docker-dockerdesktop.webp"
+  },
+  "Oracle.VirtualBox": {
+   "version": "7.2.24",
+   "publisher": "Oracle and/or its affiliates",
+   "arch": {
+    "x64": 178092640
+   },
+   "icon": "icons/oracle-virtualbox.webp"
+  },
+  "Microsoft.WSL": {
+   "version": "3.0.5",
+   "publisher": "Microsoft Corp.",
+   "arch": {
+    "any": 712442507
+   },
+   "icon": "icons/microsoft-wsl.webp"
+  },
+  "Canonical.Ubuntu.2404": {
+   "version": "2404.0.5.0",
+   "publisher": "Canonical Group Limited",
+   "arch": {
+    "any": 699830531
+   },
+   "icon": "icons/canonical-ubuntu-2404.webp"
+  },
+  "RedHat.Podman-Desktop": {
+   "version": "1.31.0",
+   "publisher": "RedHat",
+   "arch": {
+    "x64": 166615536,
+    "arm64": 159180496
+   },
+   "icon": "icons/redhat-podman-desktop.webp"
+  },
+  "Kubernetes.kubectl": {
+   "version": "1.38.0",
+   "publisher": "The Kubernetes Authors",
+   "arch": {
+    "x64": 62341120,
+    "x86": 59501568,
+    "arm64": 57180672
+   },
+   "icon": "icons/kubernetes-kubectl.webp"
+  },
+  "SUSE.RancherDesktop": {
+   "version": "1.25.0",
+   "publisher": "SUSE",
+   "arch": {
+    "x64": 710930432
+   },
+   "icon": "icons/suse-rancherdesktop.webp"
+  },
+  "Kubernetes.minikube": {
+   "version": "1.39.0",
+   "publisher": "Kubernetes",
+   "arch": {
+    "x64": 54308621
+   },
+   "icon": "icons/kubernetes-minikube.webp"
+  },
+  "Helm.Helm": {
+   "version": "4.3.3",
+   "publisher": "Helm",
+   "arch": {
+    "x64": 20873210,
+    "arm64": 18091906
+   },
+   "icon": "icons/helm-helm.webp"
+  },
+  "Freelensapp.Freelens": {
+   "version": "2.2.0",
+   "publisher": "Freelens Authors",
+   "arch": {
+    "x64": 176434048,
+    "arm64": 166275632
+   },
+   "icon": "icons/freelensapp-freelens.webp"
+  },
+  "SoftwareFreedomConservancy.QEMU": {
+   "version": "11.2.0",
+   "publisher": "QEMU Community",
+   "arch": {
+    "x64": 199224856,
+    "arm64": 153125961
+   },
+   "icon": "icons/softwarefreedomconservancy-qemu.webp"
+  },
+  "Microsoft.WindowsTerminal": {
+   "version": "1.25.3551.0",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "any": 23815669
+   },
+   "icon": "icons/microsoft-windowsterminal.webp"
+  },
+  "Microsoft.PowerShell": {
+   "version": "7.7.1.0",
+   "publisher": "Microsoft Corporation",
+   "arch": {
+    "any": 369499509
+   },
+   "icon": "icons/microsoft-powershell.webp"
+  },
+  "JanDeDobbeleer.OhMyPosh": {
+   "version": "33.6.1",
+   "publisher": "Jan De Dobbeleer",
+   "arch": {
+    "x64": 6158384,
+    "arm64": 5499043
+   },
+   "icon": "icons/jandedobbeleer-ohmyposh.webp"
+  },
+  "junegunn.fzf": {
+   "version": "0.77.0",
+   "publisher": "Junegunn Choi",
+   "arch": {
+    "x64": 2215936,
+    "arm64": 2011136
+   },
+   "icon": "icons/junegunn-fzf.webp"
+  },
+  "BurntSushi.ripgrep.MSVC": {
+   "version": "16.0.0",
+   "publisher": "BurntSushi",
+   "arch": {
+    "x64": 1782487,
+    "x86": 1631464,
+    "arm64": 1672586
+   }
+  },
+  "jqlang.jq": {
+   "version": "1.8.2",
+   "publisher": "jqlang",
+   "arch": {
+    "x64": 1035264,
+    "x86": 1082368,
+    "arm64": 973312
+   },
+   "icon": "icons/jqlang-jq.webp"
+  },
+  "Starship.Starship": {
+   "version": "1.28.1",
+   "publisher": "Starship Contributors",
+   "arch": {
+    "x64": 6692864,
+    "x86": 6144000,
+    "arm64": 6234112
+   },
+   "icon": "icons/starship-starship.webp"
+  },
+  "gerardog.gsudo": {
+   "version": "2.6.1",
+   "publisher": "Gerardo Grignoli",
+   "arch": {
+    "x64": 2002944,
+    "x86": 1847296,
+    "arm64": 1966080
+   },
+   "icon": "icons/gerardog-gsudo.webp"
+  },
+  "ajeetdsouza.zoxide": {
+   "version": "0.11.0",
+   "publisher": "Ajeet D'Souza",
+   "arch": {
+    "x64": 578744,
+    "arm64": 537110
+   },
+   "icon": "icons/ajeetdsouza-zoxide.webp"
+  },
+  "sharkdp.bat": {
+   "version": "0.27.0",
+   "publisher": "David Peter",
+   "arch": {
+    "x64": 4014447,
+    "x86": 3773283,
+    "arm64": 3828480
+   }
+  },
+  "sharkdp.fd": {
+   "version": "10.5.2",
+   "publisher": "David Peter",
+   "arch": {
+    "x64": 1564536,
+    "x86": 1408275,
+    "arm64": 1388549
+   },
+   "icon": "icons/sharkdp-fd.webp"
+  },
+  "Fastfetch-cli.Fastfetch": {
+   "version": "2.74.0",
+   "publisher": "fastfetch-cli",
+   "arch": {
+    "x64": 1535797,
+    "arm64": 1440131
+   },
+   "icon": "icons/fastfetch-cli-fastfetch.webp"
+  },
+  "Eugeny.Tabby": {
+   "version": "1.0.238",
+   "publisher": "Tabby Developers",
+   "arch": {
+    "x64": 169744184,
+    "arm64": 150590024
+   },
+   "icon": "icons/eugeny-tabby.webp"
+  },
+  "Warp.Warp": {
+   "version": "v0.2026.12.16.08.18.stable_00",
+   "publisher": "Denver Technologies, Inc.",
+   "arch": {
+    "x64": null,
+    "arm64": null
+   },
+   "icon": "icons/warp-warp.webp"
+  }
+ }
+}
