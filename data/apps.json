@@ -1,5 +1,6 @@
 {
  "updated": "2027-01-01",
+ "popularOn": "2027-01-01",
  "total": 19543,
  "apps": {
   "vcredist-v14": {
@@ -10,7 +11,8 @@
    },
    "version": "14.52.37029.0",
    "publisher": "Microsoft Corporation",
-   "icon": "icons/vcredist-v14.webp"
+   "icon": "icons/vcredist-v14.webp",
+   "popular": 2555
   },
   "vcredist-2013": {
    "arch": {
@@ -19,7 +21,8 @@
    },
    "version": "12.0.40664.0",
    "publisher": "Microsoft Corporation",
-   "icon": "icons/vcredist-2013.webp"
+   "icon": "icons/vcredist-2013.webp",
+   "popular": 3658
   },
   "vcredist-2012": {
    "arch": {
@@ -28,7 +31,8 @@
    },
    "version": "11.0.61030.0",
    "publisher": "Microsoft Corporation",
-   "icon": "icons/vcredist-2012.webp"
+   "icon": "icons/vcredist-2012.webp",
+   "popular": 4741
   },
   "vcredist-2010": {
    "arch": {
@@ -37,7 +41,8 @@
    },
    "version": "10.0.40219",
    "publisher": "Microsoft Corporation",
-   "icon": "icons/vcredist-2010.webp"
+   "icon": "icons/vcredist-2010.webp",
+   "popular": 8279
   },
   "vcredist-2008": {
    "arch": {
@@ -46,7 +51,8 @@
    },
    "version": "9.0.30729.6161",
    "publisher": "Microsoft Corporation",
-   "icon": "icons/vcredist-2008.webp"
+   "icon": "icons/vcredist-2008.webp",
+   "popular": 4576
   },
   "vcredist-2005": {
    "arch": {
@@ -55,7 +61,8 @@
    },
    "version": "8.0.61000",
    "publisher": "Microsoft Corporation",
-   "icon": "icons/vcredist-2005.webp"
+   "icon": "icons/vcredist-2005.webp",
+   "popular": 2787
   },
   "Microsoft.DirectX": {
    "version": "9.29.1974.0",
@@ -63,7 +70,8 @@
    "arch": {
     "any": 295320
    },
-   "icon": "icons/microsoft-directx.webp"
+   "icon": "icons/microsoft-directx.webp",
+   "popular": 3077
   },
   "Microsoft.DotNet.DesktopRuntime.10": {
    "version": "10.0.16",
@@ -73,7 +81,8 @@
     "x86": 55595352,
     "arm64": 54055224
    },
-   "icon": "icons/microsoft-dotnet-desktopruntime-10.webp"
+   "icon": "icons/microsoft-dotnet-desktopruntime-10.webp",
+   "popular": 3205
   },
   "Microsoft.DotNet.DesktopRuntime.8": {
    "version": "8.0.34",
@@ -83,7 +92,8 @@
     "x86": 53693344,
     "arm64": 54193208
    },
-   "icon": "icons/microsoft-dotnet-desktopruntime-8.webp"
+   "icon": "icons/microsoft-dotnet-desktopruntime-8.webp",
+   "popular": 2378
   },
   "Microsoft.DotNet.DesktopRuntime.6": {
    "version": "6.0.36",
@@ -93,7 +103,8 @@
     "x86": 52173224,
     "arm64": 51501856
    },
-   "icon": "icons/microsoft-dotnet-desktopruntime-6.webp"
+   "icon": "icons/microsoft-dotnet-desktopruntime-6.webp",
+   "popular": 878
   },
   "Microsoft.DotNet.DesktopRuntime.9": {
    "version": "9.0.23",
@@ -103,7 +114,8 @@
     "x86": 55523896,
     "arm64": 56070072
    },
-   "icon": "icons/microsoft-dotnet-desktopruntime-9.webp"
+   "icon": "icons/microsoft-dotnet-desktopruntime-9.webp",
+   "popular": 1245
   },
   "Microsoft.DotNet.DesktopRuntime.7": {
    "version": "7.0.20",
@@ -113,7 +125,8 @@
     "x86": 53193856,
     "arm64": 53485664
    },
-   "icon": "icons/microsoft-dotnet-desktopruntime-7.webp"
+   "icon": "icons/microsoft-dotnet-desktopruntime-7.webp",
+   "popular": 295
   },
   "Microsoft.DotNet.DesktopRuntime.11": {
    "version": "11.0.1",
@@ -123,7 +136,8 @@
     "x86": 57730344,
     "arm64": 56241704
    },
-   "icon": "icons/microsoft-dotnet-desktopruntime-11.webp"
+   "icon": "icons/microsoft-dotnet-desktopruntime-11.webp",
+   "popular": 146
   },
   "Microsoft.DotNet.DesktopRuntime.5": {
    "version": "5.0.17",
@@ -133,7 +147,8 @@
     "x86": 49729032,
     "arm64": 49734392
    },
-   "icon": "icons/microsoft-dotnet-desktopruntime-5.webp"
+   "icon": "icons/microsoft-dotnet-desktopruntime-5.webp",
+   "popular": 233
   },
   "Microsoft.DotNet.DesktopRuntime.3_1": {
    "version": "3.1.32",
@@ -142,7 +157,8 @@
     "x64": 54712856,
     "x86": 49125288
    },
-   "icon": "icons/microsoft-dotnet-desktopruntime-3-1.webp"
+   "icon": "icons/microsoft-dotnet-desktopruntime-3-1.webp",
+   "popular": 209
   },
   "Microsoft.DotNet.Framework.Runtime": {
    "version": "4.8.1",
@@ -150,7 +166,8 @@
    "arch": {
     "any": 77688504
    },
-   "icon": "icons/microsoft-dotnet-framework-runtime.webp"
+   "icon": "icons/microsoft-dotnet-framework-runtime.webp",
+   "popular": 1672
   },
   "CreativeTechnology.OpenAL": {
    "version": "1.1",
@@ -158,7 +175,9 @@
    "arch": {
     "x86": 590434
    },
-   "icon": "icons/creativetechnology-openal.webp"
+   "icon": "icons/creativetechnology-openal.webp",
+   "plate": true,
+   "popular": 317
   },
   "Microsoft.XNARedist": {
    "version": "4.0.30901.0",
@@ -166,7 +185,8 @@
    "arch": {
     "x86": 7059456
    },
-   "icon": "icons/microsoft-xnaredist.webp"
+   "icon": "icons/microsoft-xnaredist.webp",
+   "popular": 693
   },
   "Nvidia.PhysX": {
    "version": "9.26.0703",
@@ -174,7 +194,8 @@
    "arch": {
     "x86": 34979112
    },
-   "icon": "icons/nvidia-physx.webp"
+   "icon": "icons/nvidia-physx.webp",
+   "popular": 254
   },
   "Nvidia.PhysXLegacy": {
    "version": "9.13.0604",
@@ -182,7 +203,8 @@
    "arch": {
     "x86": 20154368
    },
-   "icon": "icons/nvidia-physxlegacy.webp"
+   "icon": "icons/nvidia-physxlegacy.webp",
+   "popular": 1241
   },
   "KhronosGroup.VulkanRT": {
    "version": "1.4.370.0",
@@ -191,7 +213,8 @@
     "x64": 25706936,
     "arm64": 23569848
    },
-   "icon": "icons/khronosgroup-vulkanrt.webp"
+   "icon": "icons/khronosgroup-vulkanrt.webp",
+   "popular": 206
   },
   "Oracle.JavaRuntimeEnvironment": {
    "version": "8.0.5130.4",
@@ -200,7 +223,8 @@
     "x64": 78971552,
     "x86": 48817824
    },
-   "icon": "icons/oracle-javaruntimeenvironment.webp"
+   "icon": "icons/oracle-javaruntimeenvironment.webp",
+   "popular": 1609
   },
   "EclipseAdoptium.Temurin.8.JRE": {
    "version": "8.0.514.1",
@@ -208,7 +232,8 @@
    "arch": {
     "x64": 32038912
    },
-   "icon": "icons/eclipseadoptium-temurin-8-jre.webp"
+   "icon": "icons/eclipseadoptium-temurin-8-jre.webp",
+   "popular": 184
   },
   "EclipseAdoptium.Temurin.21.JRE": {
    "version": "21.0.13.102",
@@ -216,7 +241,8 @@
    "arch": {
     "x64": 35024896
    },
-   "icon": "icons/eclipseadoptium-temurin-21-jre.webp"
+   "icon": "icons/eclipseadoptium-temurin-21-jre.webp",
+   "popular": 207
   },
   "EclipseAdoptium.Temurin.17.JRE": {
    "version": "17.0.21.102",
@@ -224,7 +250,8 @@
    "arch": {
     "x64": 31694848
    },
-   "icon": "icons/eclipseadoptium-temurin-17-jre.webp"
+   "icon": "icons/eclipseadoptium-temurin-17-jre.webp",
+   "popular": 149
   },
   "EclipseAdoptium.Temurin.25.JRE": {
    "version": "25.0.5.102",
@@ -232,7 +259,8 @@
    "arch": {
     "x64": 42803200
    },
-   "icon": "icons/eclipseadoptium-temurin-25-jre.webp"
+   "icon": "icons/eclipseadoptium-temurin-25-jre.webp",
+   "popular": 228
   },
   "Microsoft.EdgeWebView2Runtime": {
    "version": "159.0.4402.72",
@@ -242,7 +270,8 @@
     "x86": 251202272,
     "arm64": 284496096
    },
-   "icon": "icons/microsoft-edgewebview2runtime.webp"
+   "icon": "icons/microsoft-edgewebview2runtime.webp",
+   "popular": 3969
   },
   "Microsoft.VSTOR": {
    "version": "10.0.60917",
@@ -250,7 +279,8 @@
    "arch": {
     "x86": 41828424
    },
-   "icon": "icons/microsoft-vstor.webp"
+   "icon": "icons/microsoft-vstor.webp",
+   "popular": 116
   },
   "Microsoft.WindowsAppRuntime.1.8": {
    "version": "1.8.12",
@@ -260,7 +290,8 @@
     "x86": 106831160,
     "arm64": 106880824
    },
-   "icon": "icons/microsoft-windowsappruntime-1-8.webp"
+   "icon": "icons/microsoft-windowsappruntime-1-8.webp",
+   "popular": 2383
   },
   "Microsoft.DotNet.AspNetCore.10": {
    "version": "10.0.16",
@@ -270,7 +301,8 @@
     "x86": 10795592,
     "arm64": 10771256
    },
-   "icon": "icons/microsoft-dotnet-aspnetcore-10.webp"
+   "icon": "icons/microsoft-dotnet-aspnetcore-10.webp",
+   "popular": 292
   },
   "Microsoft.DotNet.AspNetCore.8": {
    "version": "8.0.34",
@@ -280,7 +312,8 @@
     "x86": 9724064,
     "arm64": 10023040
    },
-   "icon": "icons/microsoft-dotnet-aspnetcore-8.webp"
+   "icon": "icons/microsoft-dotnet-aspnetcore-8.webp",
+   "popular": 272
   },
   "9MVZQVXJBQ9V": {
    "version": "2.0.35.0",
@@ -304,7 +337,8 @@
    "arch": {
     "any": 6278576
    },
-   "icon": "icons/vigem-vigembus.webp"
+   "icon": "icons/vigem-vigembus.webp",
+   "popular": 637
   },
   "WinFsp.WinFsp": {
    "version": "2.2.26323",
@@ -312,7 +346,8 @@
    "arch": {
     "x86": 2220032
    },
-   "icon": "icons/winfsp-winfsp.webp"
+   "icon": "icons/winfsp-winfsp.webp",
+   "popular": 129
   },
   "Microsoft.AccessDatabaseEngine.2016": {
    "version": "16.0.5044.1000",
@@ -321,7 +356,8 @@
     "x64": 83400344,
     "x86": 81621424
    },
-   "icon": "icons/microsoft-accessdatabaseengine-2016.webp"
+   "icon": "icons/microsoft-accessdatabaseengine-2016.webp",
+   "popular": 647
   },
   "Google.Chrome": {
    "version": "159.0.8154.113",
@@ -331,7 +367,8 @@
     "x86": 152805140,
     "arm64": 171675935
    },
-   "icon": "icons/google-chrome.webp"
+   "icon": "icons/google-chrome.webp",
+   "popular": 13579
   },
   "Yandex.Browser": {
    "version": "26.12.1.2556",
@@ -339,7 +376,8 @@
    "arch": {
     "x64": 231117008
    },
-   "icon": "icons/yandex-browser.webp"
+   "icon": "icons/yandex-browser.webp",
+   "popular": 13579
   },
   "Mozilla.Firefox.ru": {
    "version": "162.0.2",
@@ -349,7 +387,8 @@
     "x86": 86445096,
     "arm64": 93886224
    },
-   "icon": "icons/mozilla-firefox-ru.webp"
+   "icon": "icons/mozilla-firefox-ru.webp",
+   "popular": 3735
   },
   "Opera.Opera": {
    "version": "142.0.6098.63",
@@ -359,7 +398,8 @@
     "x86": 131832312,
     "arm64": 150729208
    },
-   "icon": "icons/opera-opera.webp"
+   "icon": "icons/opera-opera.webp",
+   "popular": 647
   },
   "Opera.OperaGX": {
    "version": "142.0.6098.68",
@@ -368,7 +408,8 @@
     "x64": 191044224,
     "x86": 175246496
    },
-   "icon": "icons/opera-operagx.webp"
+   "icon": "icons/opera-operagx.webp",
+   "popular": 473
   },
   "Brave.Brave": {
    "version": "159.1.101.68",
@@ -378,7 +419,8 @@
     "x86": 157964640,
     "arm64": 177544544
    },
-   "icon": "icons/brave-brave.webp"
+   "icon": "icons/brave-brave.webp",
+   "popular": 5360
   },
   "Vivaldi.Vivaldi": {
    "version": "8.3.4191.69",
@@ -388,7 +430,8 @@
     "x86": 148178856,
     "arm64": 164670888
    },
-   "icon": "icons/vivaldi-vivaldi.webp"
+   "icon": "icons/vivaldi-vivaldi.webp",
+   "popular": 619
   },
   "Microsoft.Edge": {
    "version": "159.0.4402.70",
@@ -398,7 +441,8 @@
     "x86": 251817984,
     "arm64": 285130752
    },
-   "icon": "icons/microsoft-edge.webp"
+   "icon": "icons/microsoft-edge.webp",
+   "popular": 1018
   },
   "TorProject.TorBrowser": {
    "version": "16.0.4",
@@ -407,7 +451,8 @@
     "x64": 126601632,
     "x86": 125456080
    },
-   "icon": "icons/torproject-torbrowser.webp"
+   "icon": "icons/torproject-torbrowser.webp",
+   "popular": 628
   },
   "Zen-Team.Zen-Browser": {
    "version": "1.28b",
@@ -416,7 +461,8 @@
     "x64": 121100872,
     "arm64": 115537264
    },
-   "icon": "icons/zen-team-zen-browser.webp"
+   "icon": "icons/zen-team-zen-browser.webp",
+   "popular": 1055
   },
   "LibreWolf.LibreWolf": {
    "version": "162.0.1-1",
@@ -425,7 +471,8 @@
     "x64": 175364704,
     "arm64": 167874856
    },
-   "icon": "icons/librewolf-librewolf.webp"
+   "icon": "icons/librewolf-librewolf.webp",
+   "popular": 398
   },
   "CryptoPro.Chromium-Gost": {
    "version": "156.0.8078.159",
@@ -434,7 +481,8 @@
     "x64": 130926760,
     "x86": 120560808
    },
-   "icon": "icons/cryptopro-chromium-gost.webp"
+   "icon": "icons/cryptopro-chromium-gost.webp",
+   "popular": 17
   },
   "Waterfox.Waterfox": {
    "version": "6.7.11",
@@ -443,7 +491,8 @@
     "x64": 106319752,
     "arm64": 103570608
    },
-   "icon": "icons/waterfox-waterfox.webp"
+   "icon": "icons/waterfox-waterfox.webp",
+   "popular": 191
   },
   "eloston.ungoogled-chromium": {
    "version": "158.0.8127.36",
@@ -453,7 +502,8 @@
     "x86": 123089920,
     "arm64": 138182144
    },
-   "icon": "icons/eloston-ungoogled-chromium.webp"
+   "icon": "icons/eloston-ungoogled-chromium.webp",
+   "popular": 113
   },
   "Telegram.TelegramDesktop": {
    "version": "7.6.0",
@@ -463,7 +513,8 @@
     "x86": 65377824,
     "arm64": 64467464
    },
-   "icon": "icons/telegram-telegramdesktop.webp"
+   "icon": "icons/telegram-telegramdesktop.webp",
+   "popular": 3263
   },
   "9NKSQGP7F2NH": {
    "version": "2.2648.101.0",
@@ -471,7 +522,8 @@
    "arch": {
     "any": 279810552
    },
-   "icon": "icons/9nksqgp7f2nh.webp"
+   "icon": "icons/9nksqgp7f2nh.webp",
+   "popular": 3263
   },
   "CommunicationPlatform.MAX": {
    "version": "26.46.0",
@@ -479,7 +531,8 @@
    "arch": {
     "x64": 268263424
    },
-   "icon": "icons/communicationplatform-max.webp"
+   "icon": "icons/communicationplatform-max.webp",
+   "popular": 37
   },
   "discord": {
    "arch": {
@@ -488,7 +541,8 @@
    },
    "version": "1.0.9275",
    "publisher": "Discord Inc.",
-   "icon": "icons/discord.webp"
+   "icon": "icons/discord.webp",
+   "popular": 7665
   },
   "Zoom.Zoom": {
    "version": "7.3.55624",
@@ -497,7 +551,8 @@
     "x64": 222436864,
     "arm64": 138730496
    },
-   "icon": "icons/zoom-zoom.webp"
+   "icon": "icons/zoom-zoom.webp",
+   "popular": 2655
   },
   "Rakuten.Viber": {
    "version": "29.11.0.0",
@@ -505,7 +560,8 @@
    "arch": {
     "x64": 151941120
    },
-   "icon": "icons/rakuten-viber.webp"
+   "icon": "icons/rakuten-viber.webp",
+   "popular": 226
   },
   "OpenWhisperSystems.Signal": {
    "version": "8.39.3",
@@ -513,7 +569,8 @@
    "arch": {
     "x64": 285457264
    },
-   "icon": "icons/openwhispersystems-signal.webp"
+   "icon": "icons/openwhispersystems-signal.webp",
+   "popular": 551
   },
   "Microsoft.Teams": {
    "version": "26334.1708.5530.6563",
@@ -523,7 +580,8 @@
     "x86": 286215603,
     "arm64": 310746416
    },
-   "icon": "icons/microsoft-teams.webp"
+   "icon": "icons/microsoft-teams.webp",
+   "popular": 2743
   },
   "SlackTechnologies.Slack": {
    "version": "4.53.304",
@@ -532,7 +590,8 @@
     "x64": 166856256,
     "arm64": 170332256
    },
-   "icon": "icons/slacktechnologies-slack.webp"
+   "icon": "icons/slacktechnologies-slack.webp",
+   "popular": 593
   },
   "TeamSpeakSystems.TeamSpeakClient": {
    "version": "3.6.2",
@@ -541,7 +600,8 @@
     "x64": 113041880,
     "x86": 90800584
    },
-   "icon": "icons/teamspeaksystems-teamspeakclient.webp"
+   "icon": "icons/teamspeaksystems-teamspeakclient.webp",
+   "popular": 118
   },
   "TrueConf.TrueConf": {
    "version": "8.5.6.81",
@@ -549,7 +609,8 @@
    "arch": {
     "x64": 302972928
    },
-   "icon": "icons/trueconf-trueconf.webp"
+   "icon": "icons/trueconf-trueconf.webp",
+   "popular": 4
   },
   "Element.Element": {
    "version": "1.12.38",
@@ -558,7 +619,8 @@
     "x64": 211650736,
     "arm64": 208596144
    },
-   "icon": "icons/element-element.webp"
+   "icon": "icons/element-element.webp",
+   "popular": 37
   },
   "Mattermost.MattermostDesktop": {
    "version": "6.4.3",
@@ -567,7 +629,8 @@
     "x64": 132718592,
     "arm64": 127254528
    },
-   "icon": "icons/mattermost-mattermostdesktop.webp"
+   "icon": "icons/mattermost-mattermostdesktop.webp",
+   "popular": 49
   },
   "Jitsi.Meet": {
    "version": "2026.12.1",
@@ -575,7 +638,8 @@
    "arch": {
     "x64": 238926082
    },
-   "icon": "icons/jitsi-meet.webp"
+   "icon": "icons/jitsi-meet.webp",
+   "popular": 11
   },
   "Mumble.Mumble.Client": {
    "version": "1.5.939",
@@ -583,7 +647,8 @@
    "arch": {
     "x64": 49424160
    },
-   "icon": "icons/mumble-mumble-client.webp"
+   "icon": "icons/mumble-mumble-client.webp",
+   "popular": 20
   },
   "Mozilla.Thunderbird.ru": {
    "version": "162.0",
@@ -592,7 +657,8 @@
     "x64": 90484472,
     "x86": 85950632
    },
-   "icon": "icons/mozilla-thunderbird-ru.webp"
+   "icon": "icons/mozilla-thunderbird-ru.webp",
+   "popular": 437
   },
   "Microsoft.Outlook": {
    "version": "1.2026.1201.200",
@@ -602,7 +668,8 @@
     "x86": 23976406,
     "arm64": 34101648
    },
-   "icon": "icons/microsoft-outlook.webp"
+   "icon": "icons/microsoft-outlook.webp",
+   "popular": 233
   },
   "eMClient.eMClient": {
    "version": "11.0.1953.0",
@@ -610,7 +677,8 @@
    "arch": {
     "any": 893608265
    },
-   "icon": "icons/emclient-emclient.webp"
+   "icon": "icons/emclient-emclient.webp",
+   "popular": 80
   },
   "Foundry376.Mailspring": {
    "version": "2.0.3",
@@ -618,7 +686,8 @@
    "arch": {
     "x64": 304910152
    },
-   "icon": "icons/foundry376-mailspring.webp"
+   "icon": "icons/foundry376-mailspring.webp",
+   "popular": 15
   },
   "Proton.ProtonMail": {
    "version": "1.17.0",
@@ -626,7 +695,8 @@
    "arch": {
     "x64": 148335600
    },
-   "icon": "icons/proton-protonmail.webp"
+   "icon": "icons/proton-protonmail.webp",
+   "popular": 235
   },
   "Notion.NotionCalendar": {
    "version": "1.144.0",
@@ -634,7 +704,8 @@
    "arch": {
     "x64": 118265544
    },
-   "icon": "icons/notion-notioncalendar.webp"
+   "icon": "icons/notion-notioncalendar.webp",
+   "popular": 55
   },
   "Microsoft.Office": {
    "version": "16.0.20527.20150",
@@ -642,7 +713,8 @@
    "arch": {
     "x86": 7034136
    },
-   "icon": "icons/microsoft-office.webp"
+   "icon": "icons/microsoft-office.webp",
+   "popular": 2658
   },
   "TheDocumentFoundation.LibreOffice": {
    "version": "26.8.4.1",
@@ -652,7 +724,8 @@
     "x86": 354234368,
     "arm64": 362225664
    },
-   "icon": "icons/thedocumentfoundation-libreoffice.webp"
+   "icon": "icons/thedocumentfoundation-libreoffice.webp",
+   "popular": 3781
   },
   "ONLYOFFICE.DesktopEditors": {
    "version": "10.0.0",
@@ -662,7 +735,8 @@
     "x86": 278178472,
     "arm64": 266184712
    },
-   "icon": "icons/onlyoffice-desktopeditors.webp"
+   "icon": "icons/onlyoffice-desktopeditors.webp",
+   "popular": 843
   },
   "acrobat-reader": {
    "arch": {
@@ -671,7 +745,8 @@
    },
    "version": "26.003.22210",
    "publisher": "Adobe",
-   "icon": "icons/acrobat-reader.webp"
+   "icon": "icons/acrobat-reader.webp",
+   "popular": 7622
   },
   "SumatraPDF.SumatraPDF": {
    "version": "3.6.1",
@@ -681,7 +756,8 @@
     "x86": 10218872,
     "arm64": 10349944
    },
-   "icon": "icons/sumatrapdf-sumatrapdf.webp"
+   "icon": "icons/sumatrapdf-sumatrapdf.webp",
+   "popular": 864
   },
   "Kingsoft.WPSOffice": {
    "version": "12.2.0.23196",
@@ -689,7 +765,8 @@
    "arch": {
     "x86": 267308336
    },
-   "icon": "icons/kingsoft-wpsoffice.webp"
+   "icon": "icons/kingsoft-wpsoffice.webp",
+   "popular": 538
   },
   "geeksoftwareGmbH.PDF24Creator": {
    "version": "11.36.1",
@@ -699,7 +776,8 @@
     "x86": 460013568,
     "arm64": 498057216
    },
-   "icon": "icons/geeksoftwaregmbh-pdf24creator.webp"
+   "icon": "icons/geeksoftwaregmbh-pdf24creator.webp",
+   "popular": 1032
   },
   "Foxit.FoxitReader": {
    "version": "2026.2.2.39862",
@@ -707,7 +785,8 @@
    "arch": {
     "x64": 371184296
    },
-   "icon": "icons/foxit-foxitreader.webp"
+   "icon": "icons/foxit-foxitreader.webp",
+   "popular": 1122
   },
   "TrackerSoftware.PDF-XChangeEditor": {
    "version": "11.1.2.0",
@@ -717,7 +796,8 @@
     "x86": 303480832,
     "arm64": 324595712
    },
-   "icon": "icons/trackersoftware-pdf-xchangeeditor.webp"
+   "icon": "icons/trackersoftware-pdf-xchangeeditor.webp",
+   "popular": 329
   },
   "PDFgear.PDFgear": {
    "version": "3.0.2",
@@ -725,7 +805,8 @@
    "arch": {
     "x64": 146572424
    },
-   "icon": "icons/pdfgear-pdfgear.webp"
+   "icon": "icons/pdfgear-pdfgear.webp",
+   "popular": 676
   },
   "Cyanfish.NAPS2": {
    "version": "8.6.1",
@@ -734,7 +815,8 @@
     "x64": 66450033,
     "arm64": 44292176
    },
-   "icon": "icons/cyanfish-naps2.webp"
+   "icon": "icons/cyanfish-naps2.webp",
+   "popular": 431
   },
   "PDFsam.PDFsam": {
    "version": "6.0.11.0",
@@ -742,7 +824,8 @@
    "arch": {
     "x64": 96948224
    },
-   "icon": "icons/pdfsam-pdfsam.webp"
+   "icon": "icons/pdfsam-pdfsam.webp",
+   "popular": 199
   },
   "PDFArranger.PDFArranger": {
    "version": "1.14.0",
@@ -750,7 +833,8 @@
    "arch": {
     "x64": 63311360
    },
-   "icon": "icons/pdfarranger-pdfarranger.webp"
+   "icon": "icons/pdfarranger-pdfarranger.webp",
+   "popular": 61
   },
   "SoftMaker.FreeOffice.2024": {
    "version": "1.0.6190",
@@ -758,7 +842,8 @@
    "arch": {
     "x64": 119070720
    },
-   "icon": "icons/softmaker-freeoffice-2024.webp"
+   "icon": "icons/softmaker-freeoffice-2024.webp",
+   "popular": 27
   },
   "KDE.Okular": {
    "version": "26.12.0",
@@ -766,7 +851,8 @@
    "arch": {
     "x64": 164610832
    },
-   "icon": "icons/kde-okular.webp"
+   "icon": "icons/kde-okular.webp",
+   "popular": 246
   },
   "StirlingTools.StirlingPDF": {
    "version": "3.6.3",
@@ -774,7 +860,8 @@
    "arch": {
     "x64": 255336448
    },
-   "icon": "icons/stirlingtools-stirlingpdf.webp"
+   "icon": "icons/stirlingtools-stirlingpdf.webp",
+   "popular": 210
   },
   "Microsoft.PowerBI": {
    "version": "2.161.851.0",
@@ -782,7 +869,8 @@
    "arch": {
     "x64": 653422296
    },
-   "icon": "icons/microsoft-powerbi.webp"
+   "icon": "icons/microsoft-powerbi.webp",
+   "popular": 343
   },
   "Obsidian.Obsidian": {
    "version": "1.16.2",
@@ -790,7 +878,8 @@
    "arch": {
     "any": 250394528
    },
-   "icon": "icons/obsidian-obsidian.webp"
+   "icon": "icons/obsidian-obsidian.webp",
+   "popular": 1889
   },
   "Notion.Notion": {
    "version": "7.48.0",
@@ -799,7 +888,8 @@
     "x64": 118449184,
     "arm64": 112368240
    },
-   "icon": "icons/notion-notion.webp"
+   "icon": "icons/notion-notion.webp",
+   "popular": 1321
   },
   "XPFFZHVGQWWLHB": {
    "version": "16.0.19328.20158",
@@ -807,7 +897,8 @@
    "arch": {
     "any": 7504432
    },
-   "icon": "icons/xpffzhvgqwwlhb.webp"
+   "icon": "icons/xpffzhvgqwwlhb.webp",
+   "popular": 1321
   },
   "Doist.Todoist": {
    "version": "9.37.0",
@@ -816,7 +907,8 @@
     "x64": 125052200,
     "arm64": 119001512
    },
-   "icon": "icons/doist-todoist.webp"
+   "icon": "icons/doist-todoist.webp",
+   "popular": 90
   },
   "9NBLGGH5R558": {
    "version": "2.182.9283.0",
@@ -824,7 +916,8 @@
    "arch": {
     "any": 90972289
    },
-   "icon": "icons/9nblggh5r558.webp"
+   "icon": "icons/9nblggh5r558.webp",
+   "popular": 90
   },
   "Appest.TickTick": {
    "version": "8.2.8.0",
@@ -833,7 +926,8 @@
     "x64": 24404440,
     "x86": 23563544
    },
-   "icon": "icons/appest-ticktick.webp"
+   "icon": "icons/appest-ticktick.webp",
+   "popular": 89
   },
   "Evernote.Evernote": {
    "version": "11.48.3",
@@ -841,7 +935,8 @@
    "arch": {
     "any": 457213632
    },
-   "icon": "icons/evernote-evernote.webp"
+   "icon": "icons/evernote-evernote.webp",
+   "popular": 134
   },
   "Joplin.Joplin": {
    "version": "3.7.27",
@@ -849,7 +944,8 @@
    "arch": {
     "x86": 368936880
    },
-   "icon": "icons/joplin-joplin.webp"
+   "icon": "icons/joplin-joplin.webp",
+   "popular": 98
   },
   "Xmind.Xmind": {
    "version": "27.2.4042",
@@ -857,7 +953,8 @@
    "arch": {
     "x64": 211459680
    },
-   "icon": "icons/xmind-xmind.webp"
+   "icon": "icons/xmind-xmind.webp",
+   "popular": 92
   },
   "Logseq.Logseq": {
    "version": "2.0.4",
@@ -866,7 +963,8 @@
     "x64": 156858056,
     "arm64": 151987768
    },
-   "icon": "icons/logseq-logseq.webp"
+   "icon": "icons/logseq-logseq.webp",
+   "popular": 57
   },
   "AnyAssociation.Anytype": {
    "version": "0.58.0",
@@ -874,7 +972,8 @@
    "arch": {
     "x64": 269910216
    },
-   "icon": "icons/anyassociation-anytype.webp"
+   "icon": "icons/anyassociation-anytype.webp",
+   "popular": 34
   },
   "Automattic.Simplenote": {
    "version": "2.27.3",
@@ -883,7 +982,8 @@
     "x64": 114254960,
     "x86": 108936144
    },
-   "icon": "icons/automattic-simplenote.webp"
+   "icon": "icons/automattic-simplenote.webp",
+   "popular": 16
   },
   "JohannesMillan.superProductivity": {
    "version": "20.4.0",
@@ -892,7 +992,8 @@
     "x64": 261322672,
     "arm64": 261322672
    },
-   "icon": "icons/johannesmillan-superproductivity.webp"
+   "icon": "icons/johannesmillan-superproductivity.webp",
+   "popular": 101
   },
   "calibre.calibre": {
    "version": "9.21.0",
@@ -900,7 +1001,8 @@
    "arch": {
     "x64": 296878080
    },
-   "icon": "icons/calibre-calibre.webp"
+   "icon": "icons/calibre-calibre.webp",
+   "popular": 337
   },
   "Anki.Anki": {
    "version": "26.11",
@@ -909,7 +1011,8 @@
     "x64": 202170368,
     "arm64": 168800256
    },
-   "icon": "icons/anki-anki.webp"
+   "icon": "icons/anki-anki.webp",
+   "popular": 205
   },
   "DeepL.DeepL": {
    "version": "26.12.2",
@@ -917,7 +1020,8 @@
    "arch": {
     "x64": 4795096
    },
-   "icon": "icons/deepl-deepl.webp"
+   "icon": "icons/deepl-deepl.webp",
+   "popular": 34
   },
   "DigitalScholar.Zotero": {
    "version": "11.0.1",
@@ -927,7 +1031,8 @@
     "x86": 115197608,
     "arm64": 119098760
    },
-   "icon": "icons/digitalscholar-zotero.webp"
+   "icon": "icons/digitalscholar-zotero.webp",
+   "popular": 230
   },
   "GeoGebra.Classic": {
    "version": "6.0.940",
@@ -935,7 +1040,8 @@
    "arch": {
     "x86": 139943936
    },
-   "icon": "icons/geogebra-classic.webp"
+   "icon": "icons/geogebra-classic.webp",
+   "popular": 215
   },
   "9PMZ94127M4G": {
    "version": "2.5.2.0",
@@ -951,7 +1057,8 @@
    "arch": {
     "x86": 204843840
    },
-   "icon": "icons/mitmedialab-scratch-3.webp"
+   "icon": "icons/mitmedialab-scratch-3.webp",
+   "popular": 103
   },
   "Stellarium.Stellarium": {
    "version": "26.4",
@@ -960,7 +1067,8 @@
     "x64": 570068576,
     "arm64": 543325064
    },
-   "icon": "icons/stellarium-stellarium.webp"
+   "icon": "icons/stellarium-stellarium.webp",
+   "popular": 15
   },
   "KDE.CrowTranslate": {
    "version": "4.1.0",
@@ -968,7 +1076,8 @@
    "arch": {
     "x64": 92754536
    },
-   "icon": "icons/kde-crowtranslate.webp"
+   "icon": "icons/kde-crowtranslate.webp",
+   "popular": 12
   },
   "xiaoyifang.GoldenDict-ng": {
    "version": "26.11.3",
@@ -976,7 +1085,8 @@
    "arch": {
     "x64": 156585058
    },
-   "icon": "icons/xiaoyifang-goldendict-ng.webp"
+   "icon": "icons/xiaoyifang-goldendict-ng.webp",
+   "popular": 43
   },
   "chrox.Readest": {
    "version": "0.12.36",
@@ -985,7 +1095,8 @@
     "x64": 72183853,
     "arm64": 70392315
    },
-   "icon": "icons/chrox-readest.webp"
+   "icon": "icons/chrox-readest.webp",
+   "popular": 67
   },
   "SMath.SMathStudio": {
    "version": "1.5.0-9678",
@@ -993,7 +1104,8 @@
    "arch": {
     "any": 3551744
    },
-   "icon": "icons/smath-smathstudio.webp"
+   "icon": "icons/smath-smathstudio.webp",
+   "popular": 25
   },
   "OpenAI.ChatGPT": {
    "version": "26.1218.14179.0",
@@ -1002,7 +1114,8 @@
     "x64": 855219759,
     "arm64": 877831330
    },
-   "icon": "icons/openai-chatgpt.webp"
+   "icon": "icons/openai-chatgpt.webp",
+   "popular": 885
   },
   "Anthropic.Claude": {
    "version": "19.56994.1",
@@ -1011,7 +1124,8 @@
     "x64": 277743264,
     "arm64": 265587872
    },
-   "icon": "icons/anthropic-claude.webp"
+   "icon": "icons/anthropic-claude.webp",
+   "popular": 5764
   },
   "Google.GeminiDesktop": {
    "version": "1.29.3",
@@ -1020,7 +1134,8 @@
     "x64": 181350410,
     "arm64": 177924853
    },
-   "icon": "icons/google-geminidesktop.webp"
+   "icon": "icons/google-geminidesktop.webp",
+   "popular": 2064
   },
   "Microsoft.Copilot": {
    "version": "159.0.4402.78",
@@ -1030,7 +1145,8 @@
     "x86": 251670528,
     "arm64": 419418112
    },
-   "icon": "icons/microsoft-copilot.webp"
+   "icon": "icons/microsoft-copilot.webp",
+   "popular": 534
   },
   "9P9XG917PWCJ": {
    "version": "2026.12.32984.0",
@@ -1038,7 +1154,8 @@
    "arch": {
     "any": 391211751
    },
-   "icon": "icons/9p9xg917pwcj.webp"
+   "icon": "icons/9p9xg917pwcj.webp",
+   "popular": 534
   },
   "ElementLabs.LMStudio": {
    "version": "0.4.32+3",
@@ -1047,7 +1164,8 @@
     "x64": 674773008,
     "arm64": 507150656
    },
-   "icon": "icons/elementlabs-lmstudio.webp"
+   "icon": "icons/elementlabs-lmstudio.webp",
+   "popular": 968
   },
   "Ollama.Ollama": {
    "version": "0.40.26",
@@ -1055,7 +1173,8 @@
    "arch": {
     "any": 2109369192
    },
-   "icon": "icons/ollama-ollama.webp"
+   "icon": "icons/ollama-ollama.webp",
+   "popular": 1571
   },
   "Jan.Jan": {
    "version": "0.8.8",
@@ -1063,7 +1182,8 @@
    "arch": {
     "x64": 571697752
    },
-   "icon": "icons/jan-jan.webp"
+   "icon": "icons/jan-jan.webp",
+   "popular": 71
   },
   "kangfenmao.CherryStudio": {
    "version": "2.2.12",
@@ -1072,7 +1192,8 @@
     "x64": 324728208,
     "arm64": 299697576
    },
-   "icon": "icons/kangfenmao-cherrystudio.webp"
+   "icon": "icons/kangfenmao-cherrystudio.webp",
+   "popular": 52
   },
   "Comfy.ComfyUI-Desktop": {
    "version": "1.4.0",
@@ -1080,7 +1201,8 @@
    "arch": {
     "x64": 201318856
    },
-   "icon": "icons/comfy-comfyui-desktop.webp"
+   "icon": "icons/comfy-comfyui-desktop.webp",
+   "popular": 514
   },
   "Anthropic.ClaudeCode": {
    "version": "2.1.356",
@@ -1089,7 +1211,8 @@
     "x64": 328457888,
     "arm64": 348821664
    },
-   "icon": "icons/anthropic-claudecode.webp"
+   "icon": "icons/anthropic-claudecode.webp",
+   "popular": 4237
   },
   "OpenAI.Codex": {
    "version": "0.180.0",
@@ -1098,7 +1221,8 @@
     "x64": 207801519,
     "arm64": 192626741
    },
-   "icon": "icons/openai-codex.webp"
+   "icon": "icons/openai-codex.webp",
+   "popular": 3056
   },
   "SergeyMoskalev.CarambaSwitcher": {
    "version": "2026.12.24.2",
@@ -1106,7 +1230,8 @@
    "arch": {
     "x64": 17199568
    },
-   "icon": "icons/sergeymoskalev-carambaswitcher.webp"
+   "icon": "icons/sergeymoskalev-carambaswitcher.webp",
+   "popular": 74
   },
   "Ditto.Ditto": {
    "version": "3.25.113.0",
@@ -1114,7 +1239,8 @@
    "arch": {
     "x64": 5773896
    },
-   "icon": "icons/ditto-ditto.webp"
+   "icon": "icons/ditto-ditto.webp",
+   "popular": 171
   },
   "AutoHotkey.AutoHotkey": {
    "version": "2.0.36",
@@ -1122,7 +1248,8 @@
    "arch": {
     "any": 3752960
    },
-   "icon": "icons/autohotkey-autohotkey.webp"
+   "icon": "icons/autohotkey-autohotkey.webp",
+   "popular": 782
   },
   "cjpais.Handy": {
    "version": "0.10.3",
@@ -1131,7 +1258,8 @@
     "x64": 17215632,
     "arm64": 11146440
    },
-   "icon": "icons/cjpais-handy.webp"
+   "icon": "icons/cjpais-handy.webp",
+   "popular": 133
   },
   "NVAccess.NVDA": {
    "version": "2026.3",
@@ -1139,7 +1267,8 @@
    "arch": {
     "x86": 69352040
    },
-   "icon": "icons/nvaccess-nvda.webp"
+   "icon": "icons/nvaccess-nvda.webp",
+   "popular": 14
   },
   "Espanso.Espanso": {
    "version": "2.4.1",
@@ -1147,7 +1276,8 @@
    "arch": {
     "x64": 7296664
    },
-   "icon": "icons/espanso-espanso.webp"
+   "icon": "icons/espanso-espanso.webp",
+   "popular": 65
   },
   "Highresolution.X-MouseButtonControl": {
    "version": "2.20.5",
@@ -1155,7 +1285,8 @@
    "arch": {
     "any": 3052792
    },
-   "icon": "icons/highresolution-x-mousebuttoncontrol.webp"
+   "icon": "icons/highresolution-x-mousebuttoncontrol.webp",
+   "popular": 497
   },
   "VideoLAN.VLC": {
    "version": "3.0.24",
@@ -1165,7 +1296,8 @@
     "x86": 61956096,
     "arm64": 57282560
    },
-   "icon": "icons/videolan-vlc.webp"
+   "icon": "icons/videolan-vlc.webp",
+   "popular": 11411
   },
   "Yandex.Music": {
    "version": "5.133.2",
@@ -1173,7 +1305,8 @@
    "arch": {
     "x64": 108798904
    },
-   "icon": "icons/yandex-music.webp"
+   "icon": "icons/yandex-music.webp",
+   "popular": 6643
   },
   "Spotify.Spotify": {
    "version": "1.3.14.3042.gfdd7fef95d9f",
@@ -1183,7 +1316,8 @@
     "arm64": 150890928
    },
    "noAdmin": true,
-   "icon": "icons/spotify-spotify.webp"
+   "icon": "icons/spotify-spotify.webp",
+   "popular": 6643
   },
   "9PCLLLH15SMT": {
    "version": "4.60.2175.0",
@@ -1191,7 +1325,8 @@
    "arch": {
     "any": 16815404
    },
-   "icon": "icons/9pclllh15smt.webp"
+   "icon": "icons/9pclllh15smt.webp",
+   "popular": 274
   },
   "Daum.PotPlayer": {
    "version": "26.10.21.0",
@@ -1201,7 +1336,8 @@
     "x86": 59157464,
     "arm64": 39311080
    },
-   "icon": "icons/daum-potplayer.webp"
+   "icon": "icons/daum-potplayer.webp",
+   "popular": 901
   },
   "CodecGuide.K-LiteCodecPack.Standard": {
    "version": "20.3.0",
@@ -1209,7 +1345,8 @@
    "arch": {
     "any": 40904442
    },
-   "icon": "icons/codecguide-k-litecodecpack-standard.webp"
+   "icon": "icons/codecguide-k-litecodecpack-standard.webp",
+   "popular": 611
   },
   "clsid2.mpc-hc": {
    "version": "2.8.7",
@@ -1218,7 +1355,8 @@
     "x64": 24004341,
     "x86": 22387113
    },
-   "icon": "icons/clsid2-mpc-hc.webp"
+   "icon": "icons/clsid2-mpc-hc.webp",
+   "popular": 359
   },
   "PeterPawlowski.foobar2000": {
    "version": "2.26.6",
@@ -1228,7 +1366,8 @@
     "x86": 7354384,
     "arm64": 7393592
    },
-   "icon": "icons/peterpawlowski-foobar2000.webp"
+   "icon": "icons/peterpawlowski-foobar2000.webp",
+   "popular": 268
   },
   "9P4CLT2RJ1RS": {
    "version": "3.7.1.0",
@@ -1236,7 +1375,8 @@
    "arch": {
     "any": 18130751
    },
-   "icon": "icons/9p4clt2rj1rs.webp"
+   "icon": "icons/9p4clt2rj1rs.webp",
+   "popular": 274
   },
   "Apple.iTunes": {
    "version": "12.13.12.3",
@@ -1245,7 +1385,8 @@
     "x64": 202558432,
     "x86": 172522976
    },
-   "icon": "icons/apple-itunes.webp"
+   "icon": "icons/apple-itunes.webp",
+   "popular": 775
   },
   "9PFHDD62MXS1": {
    "version": "1.1795.15106.0",
@@ -1253,7 +1394,8 @@
    "arch": {
     "any": 439155916
    },
-   "icon": "icons/9pfhdd62mxs1.webp"
+   "icon": "icons/9pfhdd62mxs1.webp",
+   "popular": 775
   },
   "XBMCFoundation.Kodi": {
    "version": "21.3.0.0",
@@ -1262,7 +1404,8 @@
     "x64": 77567958,
     "x86": 62724339
    },
-   "icon": "icons/xbmcfoundation-kodi.webp"
+   "icon": "icons/xbmcfoundation-kodi.webp",
+   "popular": 134
   },
   "mpv-player.mpv": {
    "version": "0.42.0",
@@ -1271,7 +1414,8 @@
     "x64": 65699428,
     "arm64": 47413664
    },
-   "icon": "icons/mpv-player-mpv.webp"
+   "icon": "icons/mpv-player-mpv.webp",
+   "popular": 359
   },
   "MPC-BE.MPC-BE": {
    "version": "1.9.4",
@@ -1280,7 +1424,8 @@
     "x64": 20762957,
     "x86": 18815385
    },
-   "icon": "icons/mpc-be-mpc-be.webp"
+   "icon": "icons/mpc-be-mpc-be.webp",
+   "popular": 263
   },
   "Plex.Plex": {
    "version": "1.115.0",
@@ -1288,7 +1433,8 @@
    "arch": {
     "x64": 187490496
    },
-   "icon": "icons/plex-plex.webp"
+   "icon": "icons/plex-plex.webp",
+   "popular": 156
   },
   "Stremio.Stremio": {
    "version": "4.4.181",
@@ -1296,7 +1442,8 @@
    "arch": {
     "x86": 123114464
    },
-   "icon": "icons/stremio-stremio.webp"
+   "icon": "icons/stremio-stremio.webp",
+   "popular": 392
   },
   "ShareX.ShareX": {
    "version": "22.5.0",
@@ -1304,7 +1451,8 @@
    "arch": {
     "x64": 168213936
    },
-   "icon": "icons/sharex-sharex.webp"
+   "icon": "icons/sharex-sharex.webp",
+   "popular": 2002
   },
   "Skillbrains.Lightshot": {
    "version": "5.5.0.7",
@@ -1312,7 +1460,8 @@
    "arch": {
     "x86": 2786328
    },
-   "icon": "icons/skillbrains-lightshot.webp"
+   "icon": "icons/skillbrains-lightshot.webp",
+   "popular": 490
   },
   "9PJZ3BTL5PV6": {
    "version": "4.7.2.0",
@@ -1320,7 +1469,8 @@
    "arch": {
     "any": 12883817
    },
-   "icon": "icons/9pjz3btl5pv6.webp"
+   "icon": "icons/9pjz3btl5pv6.webp",
+   "popular": 854
   },
   "FastStone.Viewer": {
    "version": "8.5",
@@ -1328,7 +1478,8 @@
    "arch": {
     "x86": 12524744
    },
-   "icon": "icons/faststone-viewer.webp"
+   "icon": "icons/faststone-viewer.webp",
+   "popular": 428
   },
   "DuongDieuPhap.ImageGlass": {
    "version": "10.1.0.1221",
@@ -1337,7 +1488,8 @@
     "x64": 49108182,
     "arm64": 46377968
    },
-   "icon": "icons/duongdieuphap-imageglass.webp"
+   "icon": "icons/duongdieuphap-imageglass.webp",
+   "popular": 462
   },
   "XnSoft.XnViewMP": {
    "version": "1.12.4.0",
@@ -1345,7 +1497,8 @@
    "arch": {
     "x64": 76059480
    },
-   "icon": "icons/xnsoft-xnviewmp.webp"
+   "icon": "icons/xnsoft-xnviewmp.webp",
+   "popular": 201
   },
   "Greenshot.Greenshot": {
    "version": "1.3.328",
@@ -1353,7 +1506,8 @@
    "arch": {
     "x86": 4021336
    },
-   "icon": "icons/greenshot-greenshot.webp"
+   "icon": "icons/greenshot-greenshot.webp",
+   "popular": 824
   },
   "liule.Snipaste": {
    "version": "2.11.3",
@@ -1363,7 +1517,8 @@
     "x86": 16821822,
     "arm64": 19604902
    },
-   "icon": "icons/liule-snipaste.webp"
+   "icon": "icons/liule-snipaste.webp",
+   "popular": 205
   },
   "Flameshot.Flameshot": {
    "version": "15.0.0",
@@ -1371,7 +1526,8 @@
    "arch": {
     "x64": 19062784
    },
-   "icon": "icons/flameshot-flameshot.webp"
+   "icon": "icons/flameshot-flameshot.webp",
+   "popular": 134
   },
   "NGWIN.PicPick": {
    "version": "7.8.0",
@@ -1379,7 +1535,8 @@
    "arch": {
     "x86": 113058232
    },
-   "icon": "icons/ngwin-picpick.webp"
+   "icon": "icons/ngwin-picpick.webp",
+   "popular": 48
   },
   "KDE.digiKam": {
    "version": "9.2.0",
@@ -1387,7 +1544,8 @@
    "arch": {
     "x64": 279626322
    },
-   "icon": "icons/kde-digikam.webp"
+   "icon": "icons/kde-digikam.webp",
+   "popular": 66
   },
   "dotPDN.PaintDotNet": {
    "version": "5.2.1",
@@ -1396,7 +1554,8 @@
     "x64": 141747929,
     "arm64": 130171550
    },
-   "icon": "icons/dotpdn-paintdotnet.webp"
+   "icon": "icons/dotpdn-paintdotnet.webp",
+   "popular": 1265
   },
   "GIMP.GIMP.3": {
    "version": "3.2.8.0",
@@ -1404,7 +1563,8 @@
    "arch": {
     "x64": 185816224
    },
-   "icon": "icons/gimp-gimp-3.webp"
+   "icon": "icons/gimp-gimp-3.webp",
+   "popular": 969
   },
   "KDE.Krita": {
    "version": "5.3.5.0",
@@ -1412,7 +1572,8 @@
    "arch": {
     "x64": 165679320
    },
-   "icon": "icons/kde-krita.webp"
+   "icon": "icons/kde-krita.webp",
+   "popular": 632
   },
   "Figma.Figma": {
    "version": "126.13.7",
@@ -1421,7 +1582,9 @@
     "x64": 163962656,
     "arm64": 161432856
    },
-   "icon": "icons/figma-figma.webp"
+   "icon": "icons/figma-figma.webp",
+   "plate": true,
+   "popular": 180
   },
   "Canva.Canva": {
    "version": "1.130.0",
@@ -1429,7 +1592,8 @@
    "arch": {
     "x64": 233990272
    },
-   "icon": "icons/canva-canva.webp"
+   "icon": "icons/canva-canva.webp",
+   "popular": 348
   },
   "Adobe.CreativeCloud": {
    "version": "6.11.1.1.9",
@@ -1437,7 +1601,8 @@
    "arch": {
     "x86": 3389608
    },
-   "icon": "icons/adobe-creativecloud.webp"
+   "icon": "icons/adobe-creativecloud.webp",
+   "popular": 564
   },
   "Inkscape.Inkscape": {
    "version": "1.4.4",
@@ -1446,7 +1611,9 @@
     "x64": 170323968,
     "arm64": 138498048
    },
-   "icon": "icons/inkscape-inkscape.webp"
+   "icon": "icons/inkscape-inkscape.webp",
+   "plate": true,
+   "popular": 866
   },
   "Canva.Affinity": {
    "version": "3.3.4.5118",
@@ -1455,7 +1622,8 @@
     "x64": 984712492,
     "arm64": 978225369
    },
-   "icon": "icons/canva-affinity.webp"
+   "icon": "icons/canva-affinity.webp",
+   "popular": 528
   },
   "JGraph.Draw": {
    "version": "33.0.9",
@@ -1464,7 +1632,8 @@
     "x64": 152702976,
     "arm64": 140541736
    },
-   "icon": "icons/jgraph-draw.webp"
+   "icon": "icons/jgraph-draw.webp",
+   "popular": 326
   },
   "Celsys.ClipStudioPaint": {
    "version": "5.2.1",
@@ -1472,7 +1641,8 @@
    "arch": {
     "x64": 520885160
    },
-   "icon": "icons/celsys-clipstudiopaint.webp"
+   "icon": "icons/celsys-clipstudiopaint.webp",
+   "popular": 58
   },
   "darktable.darktable": {
    "version": "5.8.0",
@@ -1480,7 +1650,8 @@
    "arch": {
     "x64": 150672808
    },
-   "icon": "icons/darktable-darktable.webp"
+   "icon": "icons/darktable-darktable.webp",
+   "popular": 76
   },
   "Icons8.Lunacy": {
    "version": "16.0.0.0",
@@ -1489,7 +1660,8 @@
     "x64": 98333080,
     "arm64": 95548568
    },
-   "icon": "icons/icons8-lunacy.webp"
+   "icon": "icons/icons8-lunacy.webp",
+   "popular": 39
   },
   "Medibang.MediBangPaintPro": {
    "version": "29.1.0.0",
@@ -1497,7 +1669,8 @@
    "arch": {
     "x64": 43910192
    },
-   "icon": "icons/medibang-medibangpaintpro.webp"
+   "icon": "icons/medibang-medibangpaintpro.webp",
+   "popular": 2
   },
   "Upscayl.Upscayl": {
    "version": "2.15.0",
@@ -1505,7 +1678,8 @@
    "arch": {
     "x64": 260912662
    },
-   "icon": "icons/upscayl-upscayl.webp"
+   "icon": "icons/upscayl-upscayl.webp",
+   "popular": 144
   },
   "OramaInteractive.Pixelorama": {
    "version": "1.2.5",
@@ -1518,7 +1692,8 @@
     "x64": "x86",
     "arm64": "x86"
    },
-   "icon": "icons/oramainteractive-pixelorama.webp"
+   "icon": "icons/oramainteractive-pixelorama.webp",
+   "popular": 22
   },
   "Scribus.Scribus": {
    "version": "1.6.6",
@@ -1527,7 +1702,8 @@
     "x64": 124335541,
     "x86": 108033842
    },
-   "icon": "icons/scribus-scribus.webp"
+   "icon": "icons/scribus-scribus.webp",
+   "popular": 76
   },
   "OBSProject.OBSStudio": {
    "version": "33.1.0",
@@ -1535,7 +1711,8 @@
    "arch": {
     "x64": 194166512
    },
-   "icon": "icons/obsproject-obsstudio.webp"
+   "icon": "icons/obsproject-obsstudio.webp",
+   "popular": 4620
   },
   "ByteDance.CapCut": {
    "version": "10.1.0.4336",
@@ -1543,7 +1720,8 @@
    "arch": {
     "x64": 625315776
    },
-   "icon": "icons/bytedance-capcut.webp"
+   "icon": "icons/bytedance-capcut.webp",
+   "popular": 1473
   },
   "HandBrake.HandBrake": {
    "version": "1.12.0",
@@ -1552,7 +1730,8 @@
     "x64": 26790128,
     "arm64": 19820264
    },
-   "icon": "icons/handbrake-handbrake.webp"
+   "icon": "icons/handbrake-handbrake.webp",
+   "popular": 892
   },
   "Meltytech.Shotcut": {
    "version": "26.11.15",
@@ -1561,7 +1740,8 @@
     "x64": 142844056,
     "arm64": 118927440
    },
-   "icon": "icons/meltytech-shotcut.webp"
+   "icon": "icons/meltytech-shotcut.webp",
+   "popular": 158
   },
   "KDE.Kdenlive": {
    "version": "26.12.0",
@@ -1569,7 +1749,8 @@
    "arch": {
     "x64": 137094240
    },
-   "icon": "icons/kde-kdenlive.webp"
+   "icon": "icons/kde-kdenlive.webp",
+   "popular": 250
   },
   "Movavi.MovaviVideoEditor": {
    "version": "27.6.1",
@@ -1577,7 +1758,8 @@
    "arch": {
     "x64": 122539328
    },
-   "icon": "icons/movavi-movavivideoeditor.webp"
+   "icon": "icons/movavi-movavivideoeditor.webp",
+   "popular": 10
   },
   "Wondershare.Filmora": {
    "version": "16.2.11.23778",
@@ -1585,7 +1767,8 @@
    "arch": {
     "x64": 673780640
    },
-   "icon": "icons/wondershare-filmora.webp"
+   "icon": "icons/wondershare-filmora.webp",
+   "popular": 28
   },
   "9P1J8S7CCWWT": {
    "version": "4.8.10320.0",
@@ -1593,7 +1776,8 @@
    "arch": {
     "any": 59181660
    },
-   "icon": "icons/9p1j8s7ccwwt.webp"
+   "icon": "icons/9p1j8s7ccwwt.webp",
+   "popular": 892
   },
   "BandicamCompany.Bandicam": {
    "version": "27.0.7.2687",
@@ -1601,7 +1785,8 @@
    "arch": {
     "x64": 63419688
    },
-   "icon": "icons/bandicamcompany-bandicam.webp"
+   "icon": "icons/bandicamcompany-bandicam.webp",
+   "popular": 59
   },
   "NickeManarin.ScreenToGif": {
    "version": "2.43.4",
@@ -1611,7 +1796,8 @@
     "x86": 73968173,
     "arm64": 74416522
    },
-   "icon": "icons/nickemanarin-screentogif.webp"
+   "icon": "icons/nickemanarin-screentogif.webp",
+   "popular": 76
   },
   "Streamlabs.Streamlabs": {
    "version": "1.22.6",
@@ -1619,7 +1805,8 @@
    "arch": {
     "x64": 336665112
    },
-   "icon": "icons/streamlabs-streamlabs.webp"
+   "icon": "icons/streamlabs-streamlabs.webp",
+   "popular": 60
   },
   "Gyan.FFmpeg": {
    "version": "9.1",
@@ -1627,7 +1814,8 @@
    "arch": {
     "x64": 264268459
    },
-   "icon": "icons/gyan-ffmpeg.webp"
+   "icon": "icons/gyan-ffmpeg.webp",
+   "popular": 8477
   },
   "MoritzBunkus.MKVToolNix": {
    "version": "103.0.0",
@@ -1636,7 +1824,8 @@
     "x64": 36874768,
     "x86": 36949624
    },
-   "icon": "icons/moritzbunkus-mkvtoolnix.webp"
+   "icon": "icons/moritzbunkus-mkvtoolnix.webp",
+   "popular": 361
   },
   "Nikse.SubtitleEdit": {
    "version": "5.5.0.0",
@@ -1644,7 +1833,8 @@
    "arch": {
     "x64": 62678607
    },
-   "icon": "icons/nikse-subtitleedit.webp"
+   "icon": "icons/nikse-subtitleedit.webp",
+   "popular": 127
   },
   "MediaArea.MediaInfo.GUI": {
    "version": "26.12",
@@ -1654,7 +1844,8 @@
     "x86": 19973592,
     "arm64": 10347608
    },
-   "icon": "icons/mediaarea-mediainfo-gui.webp"
+   "icon": "icons/mediaarea-mediainfo-gui.webp",
+   "popular": 275
   },
   "Audacity.Audacity": {
    "version": "4.0.2.263060742",
@@ -1663,7 +1854,8 @@
     "x64": 49823744,
     "arm64": 38240256
    },
-   "icon": "icons/audacity-audacity.webp"
+   "icon": "icons/audacity-audacity.webp",
+   "popular": 1172
   },
   "VB-Audio.Voicemeeter.Banana": {
    "version": "2.1.2.2",
@@ -1671,7 +1863,8 @@
    "arch": {
     "any": 43280257
    },
-   "icon": "icons/vb-audio-voicemeeter-banana.webp"
+   "icon": "icons/vb-audio-voicemeeter-banana.webp",
+   "popular": 76
   },
   "File-New-Project.EarTrumpet": {
    "version": "2.3.0.0",
@@ -1679,7 +1872,9 @@
    "arch": {
     "x86": 2229824
    },
-   "icon": "icons/file-new-project-eartrumpet.webp"
+   "icon": "icons/file-new-project-eartrumpet.webp",
+   "plate": true,
+   "popular": 827
   },
   "FxSound.FxSound": {
    "version": "1.2.18.0",
@@ -1689,7 +1884,8 @@
     "x86": 78348496,
     "arm64": 70796616
    },
-   "icon": "icons/fxsound-fxsound.webp"
+   "icon": "icons/fxsound-fxsound.webp",
+   "popular": 448
   },
   "Cockos.REAPER": {
    "version": "7.86",
@@ -1699,7 +1895,8 @@
     "x86": 16500840,
     "arm64": 13734312
    },
-   "icon": "icons/cockos-reaper.webp"
+   "icon": "icons/cockos-reaper.webp",
+   "popular": 136
   },
   "FlorianHeidenreich.Mp3tag": {
    "version": "3.37.2",
@@ -1708,7 +1905,8 @@
     "x64": 6082032,
     "x86": 5551232
    },
-   "icon": "icons/florianheidenreich-mp3tag.webp"
+   "icon": "icons/florianheidenreich-mp3tag.webp",
+   "popular": 333
   },
   "LMMS.LMMS": {
    "version": "1.2.2",
@@ -1717,7 +1915,8 @@
     "x64": 36829951,
     "x86": 33349896
    },
-   "icon": "icons/lmms-lmms.webp"
+   "icon": "icons/lmms-lmms.webp",
+   "popular": 13
   },
   "Musescore.Musescore": {
    "version": "4.7.8.261202124",
@@ -1725,7 +1924,8 @@
    "arch": {
     "x64": 134897664
    },
-   "icon": "icons/musescore-musescore.webp"
+   "icon": "icons/musescore-musescore.webp",
+   "popular": 49
   },
   "AtomixProductions.VirtualDJ": {
    "version": "8.5.9813.0",
@@ -1733,7 +1933,8 @@
    "arch": {
     "x64": 591962112
    },
-   "icon": "icons/atomixproductions-virtualdj.webp"
+   "icon": "icons/atomixproductions-virtualdj.webp",
+   "popular": 53
   },
   "BlenderFoundation.Blender": {
    "version": "5.3.1",
@@ -1742,7 +1943,8 @@
     "x64": 383569920,
     "arm64": 263421952
    },
-   "icon": "icons/blenderfoundation-blender.webp"
+   "icon": "icons/blenderfoundation-blender.webp",
+   "popular": 1053
   },
   "Autodesk.Fusion": {
    "version": "2707.1.38",
@@ -1750,7 +1952,8 @@
    "arch": {
     "x64": 13652896
    },
-   "icon": "icons/autodesk-fusion.webp"
+   "icon": "icons/autodesk-fusion.webp",
+   "popular": 143
   },
   "FreeCAD.FreeCAD": {
    "version": "26.3",
@@ -1758,7 +1961,8 @@
    "arch": {
     "x64": 451798984
    },
-   "icon": "icons/freecad-freecad.webp"
+   "icon": "icons/freecad-freecad.webp",
+   "popular": 277
   },
   "Trimble.SketchUp.2027": {
    "version": "27.0.300",
@@ -1766,7 +1970,8 @@
    "arch": {
     "x64": 1374974400
    },
-   "icon": "icons/trimble-sketchup-2027.webp"
+   "icon": "icons/trimble-sketchup-2027.webp",
+   "popular": 284
   },
   "Ultimaker.Cura": {
    "version": "5.14.1",
@@ -1774,7 +1979,8 @@
    "arch": {
     "x64": 193929216
    },
-   "icon": "icons/ultimaker-cura.webp"
+   "icon": "icons/ultimaker-cura.webp",
+   "popular": 56
   },
   "SoftFever.OrcaSlicer": {
    "version": "2.5.5",
@@ -1783,7 +1989,8 @@
     "x64": 160428704,
     "arm64": 145186408
    },
-   "icon": "icons/softfever-orcaslicer.webp"
+   "icon": "icons/softfever-orcaslicer.webp",
+   "popular": 248
   },
   "Bambulab.Bambustudio": {
    "version": "02.09.02.65",
@@ -1791,7 +1998,8 @@
    "arch": {
     "x64": 402267744
    },
-   "icon": "icons/bambulab-bambustudio.webp"
+   "icon": "icons/bambulab-bambustudio.webp",
+   "popular": 363
   },
   "Prusa3D.PrusaSlicer": {
    "version": "2.9.8",
@@ -1799,7 +2007,8 @@
    "arch": {
     "x64": 96720288
    },
-   "icon": "icons/prusa3d-prusaslicer.webp"
+   "icon": "icons/prusa3d-prusaslicer.webp",
+   "popular": 87
   },
   "eTeks.SweetHome3D": {
    "version": "7.5",
@@ -1807,7 +2016,8 @@
    "arch": {
     "x86": 84920048
    },
-   "icon": "icons/eteks-sweethome3d.webp"
+   "icon": "icons/eteks-sweethome3d.webp",
+   "popular": 54
   },
   "LibreCAD.LibreCAD": {
    "version": "2.2.1.6",
@@ -1816,7 +2026,8 @@
     "x64": 84583257,
     "x86": 70199973
    },
-   "icon": "icons/librecad-librecad.webp"
+   "icon": "icons/librecad-librecad.webp",
+   "popular": 96
   },
   "Valve.Steam": {
    "version": "2.10.91.91",
@@ -1824,7 +2035,8 @@
    "arch": {
     "x86": 2380800
    },
-   "icon": "icons/valve-steam.webp"
+   "icon": "icons/valve-steam.webp",
+   "popular": 9680
   },
   "EpicGames.EpicGamesLauncher": {
    "version": "1.3.210.0",
@@ -1832,7 +2044,8 @@
    "arch": {
     "x64": 264237056
    },
-   "icon": "icons/epicgames-epicgameslauncher.webp"
+   "icon": "icons/epicgames-epicgameslauncher.webp",
+   "popular": 4121
   },
   "Blizzard.BattleNet": {
    "version": "2.0.0.4232",
@@ -1840,7 +2053,8 @@
    "arch": {
     "x86": 4700880
    },
-   "icon": "icons/blizzard-battlenet.webp"
+   "icon": "icons/blizzard-battlenet.webp",
+   "popular": 1094
   },
   "9MV0B5HZVK9Z": {
    "version": "2701.1001.45.0",
@@ -1848,7 +2062,8 @@
    "arch": {
     "any": 532148526
    },
-   "icon": "icons/9mv0b5hzvk9z.webp"
+   "icon": "icons/9mv0b5hzvk9z.webp",
+   "popular": 860
   },
   "ElectronicArts.EADesktop": {
    "version": "13.847.2.6362",
@@ -1856,7 +2071,8 @@
    "arch": {
     "x64": 2141216
    },
-   "icon": "icons/electronicarts-eadesktop.webp"
+   "icon": "icons/electronicarts-eadesktop.webp",
+   "popular": 860
   },
   "Ubisoft.Connect": {
    "version": "175.4.0.13459",
@@ -1864,7 +2080,8 @@
    "arch": {
     "x86": 263106208
    },
-   "icon": "icons/ubisoft-connect.webp"
+   "icon": "icons/ubisoft-connect.webp",
+   "popular": 799
   },
   "GOG.Galaxy": {
    "version": "2.1.10.56",
@@ -1872,7 +2089,8 @@
    "arch": {
     "x86": 342291968
    },
-   "icon": "icons/gog-galaxy.webp"
+   "icon": "icons/gog-galaxy.webp",
+   "popular": 727
   },
   "RockstarGames.Launcher": {
    "version": "1.0.111.3202",
@@ -1880,7 +2098,8 @@
    "arch": {
     "x64": 110667384
    },
-   "icon": "icons/rockstargames-launcher.webp"
+   "icon": "icons/rockstargames-launcher.webp",
+   "popular": 401
   },
   "Mojang.MinecraftLauncher": {
    "version": "2.0.0.0",
@@ -1888,7 +2107,8 @@
    "arch": {
     "x86": 2248704
    },
-   "icon": "icons/mojang-minecraftlauncher.webp"
+   "icon": "icons/mojang-minecraftlauncher.webp",
+   "popular": 593
   },
   "PrismLauncher.PrismLauncher": {
    "version": "12.0.0",
@@ -1897,7 +2117,8 @@
     "x86": 24189520,
     "arm64": 22491616
    },
-   "icon": "icons/prismlauncher-prismlauncher.webp"
+   "icon": "icons/prismlauncher-prismlauncher.webp",
+   "popular": 619
   },
   "Playnite.Playnite": {
    "version": "10.68",
@@ -1905,7 +2126,8 @@
    "arch": {
     "x86": 163316199
    },
-   "icon": "icons/playnite-playnite.webp"
+   "icon": "icons/playnite-playnite.webp",
+   "popular": 325
   },
   "Libretro.RetroArch": {
    "version": "1.22.2",
@@ -1914,7 +2136,9 @@
     "x64": 209037907,
     "x86": 206800128
    },
-   "icon": "icons/libretro-retroarch.webp"
+   "icon": "icons/libretro-retroarch.webp",
+   "plate": true,
+   "popular": 189
   },
   "PCSX2Team.PCSX2": {
    "version": "2.8.2",
@@ -1922,7 +2146,8 @@
    "arch": {
     "x64": 46714216
    },
-   "icon": "icons/pcsx2team-pcsx2.webp"
+   "icon": "icons/pcsx2team-pcsx2.webp",
+   "popular": 181
   },
   "PPSSPPTeam.PPSSPP": {
    "version": "2.0.2",
@@ -1932,7 +2157,8 @@
     "x86": 22760248,
     "arm64": 21035823
    },
-   "icon": "icons/ppssppteam-ppsspp.webp"
+   "icon": "icons/ppssppteam-ppsspp.webp",
+   "popular": 189
   },
   "MoonlightGameStreamingProject.Moonlight": {
    "version": "6.2.0.0",
@@ -1940,7 +2166,8 @@
    "arch": {
     "any": 55920336
    },
-   "icon": "icons/moonlightgamestreamingproject-moonlight.webp"
+   "icon": "icons/moonlightgamestreamingproject-moonlight.webp",
+   "popular": 239
   },
   "LizardByte.Sunshine": {
    "version": "2026.914.233613",
@@ -1949,7 +2176,8 @@
     "x64": 33710080,
     "arm64": 24541615
    },
-   "icon": "icons/lizardbyte-sunshine.webp"
+   "icon": "icons/lizardbyte-sunshine.webp",
+   "popular": 619
   },
   "NexusMods.Vortex": {
    "version": "2.12.0",
@@ -1957,7 +2185,8 @@
    "arch": {
     "x64": 383602560
    },
-   "icon": "icons/nexusmods-vortex.webp"
+   "icon": "icons/nexusmods-vortex.webp",
+   "popular": 182
   },
   "BlueStack.BlueStacks": {
    "version": "5.22.166.1003",
@@ -1965,7 +2194,8 @@
    "arch": {
     "x64": 3736512576
    },
-   "icon": "icons/bluestack-bluestacks.webp"
+   "icon": "icons/bluestack-bluestacks.webp",
+   "popular": 313
   },
   "HeroicGamesLauncher.HeroicGamesLauncher": {
    "version": "2.22.4",
@@ -1974,7 +2204,8 @@
     "x64": 154830152,
     "arm64": 153766816
    },
-   "icon": "icons/heroicgameslauncher-heroicgameslauncher.webp"
+   "icon": "icons/heroicgameslauncher-heroicgameslauncher.webp",
+   "popular": 175
   },
   "7zip.7zip": {
    "version": "26.07",
@@ -1984,7 +2215,8 @@
     "x86": 1574912,
     "arm64": 1595487
    },
-   "icon": "icons/7zip-7zip.webp"
+   "icon": "icons/7zip-7zip.webp",
+   "popular": 11185
   },
   "RARLab.WinRAR": {
    "version": "7.30.0",
@@ -1992,7 +2224,8 @@
    "arch": {
     "x64": 3926088
    },
-   "icon": "icons/rarlab-winrar.webp"
+   "icon": "icons/rarlab-winrar.webp",
+   "popular": 9053
   },
   "M2Team.NanaZip": {
    "version": "7.0.1935.0",
@@ -2000,7 +2233,8 @@
    "arch": {
     "any": 12610492
    },
-   "icon": "icons/m2team-nanazip.webp"
+   "icon": "icons/m2team-nanazip.webp",
+   "popular": 852
   },
   "Bandisoft.Bandizip": {
    "version": "8.03",
@@ -2009,7 +2243,8 @@
     "x64": 12788784,
     "arm64": 10408288
    },
-   "icon": "icons/bandisoft-bandizip.webp"
+   "icon": "icons/bandisoft-bandizip.webp",
+   "popular": 113
   },
   "Giorgiotani.Peazip": {
    "version": "11.5.0",
@@ -2018,7 +2253,8 @@
     "x64": 11612343,
     "x86": 8717317
    },
-   "icon": "icons/giorgiotani-peazip.webp"
+   "icon": "icons/giorgiotani-peazip.webp",
+   "popular": 333
   },
   "mcmilk.7zip-zstd": {
    "version": "26.02-v1.5.7-R2",
@@ -2028,7 +2264,8 @@
     "x86": 2851521,
     "arm64": 3001051
    },
-   "icon": "icons/mcmilk-7zip-zstd.webp"
+   "icon": "icons/mcmilk-7zip-zstd.webp",
+   "popular": 225
   },
   "voidtools.Everything": {
    "version": "1.4.1.1032",
@@ -2038,7 +2275,8 @@
     "x86": 2215936,
     "arm64": 1933207
    },
-   "icon": "icons/voidtools-everything.webp"
+   "icon": "icons/voidtools-everything.webp",
+   "popular": 3491
   },
   "Ghisler.TotalCommander": {
    "version": "11.58.1",
@@ -2047,7 +2285,8 @@
     "x64": 7474440,
     "x86": 6276472
    },
-   "icon": "icons/ghisler-totalcommander.webp"
+   "icon": "icons/ghisler-totalcommander.webp",
+   "popular": 385
   },
   "AntibodySoftware.WizTree": {
    "version": "4.35",
@@ -2055,7 +2294,8 @@
    "arch": {
     "any": 5349640
    },
-   "icon": "icons/antibodysoftware-wiztree.webp"
+   "icon": "icons/antibodysoftware-wiztree.webp",
+   "popular": 1328
   },
   "QL-Win.QuickLook": {
    "version": "4.6.0",
@@ -2063,7 +2303,8 @@
    "arch": {
     "x86": 104877788
    },
-   "icon": "icons/ql-win-quicklook.webp"
+   "icon": "icons/ql-win-quicklook.webp",
+   "popular": 182
   },
   "alexx2000.DoubleCommander": {
    "version": "1.2.13",
@@ -2072,7 +2313,8 @@
     "x64": 17277680,
     "x86": 16261868
    },
-   "icon": "icons/alexx2000-doublecommander.webp"
+   "icon": "icons/alexx2000-doublecommander.webp",
+   "popular": 79
   },
   "FilesCommunity.Files": {
    "version": "4.4.0",
@@ -2080,7 +2322,8 @@
    "arch": {
     "any": 64364517
    },
-   "icon": "icons/filescommunity-files.webp"
+   "icon": "icons/filescommunity-files.webp",
+   "popular": 182
   },
   "CodeSector.TeraCopy": {
    "version": "4.0.5",
@@ -2088,7 +2331,8 @@
    "arch": {
     "x64": 15405824
    },
-   "icon": "icons/codesector-teracopy.webp"
+   "icon": "icons/codesector-teracopy.webp",
+   "popular": 493
   },
   "WinDirStat.WinDirStat": {
    "version": "2.9.3",
@@ -2098,7 +2342,8 @@
     "x86": 2334720,
     "arm64": 2396160
    },
-   "icon": "icons/windirstat-windirstat.webp"
+   "icon": "icons/windirstat-windirstat.webp",
+   "popular": 462
   },
   "Flow-Launcher.Flow-Launcher": {
    "version": "2.1.4",
@@ -2106,7 +2351,8 @@
    "arch": {
     "x86": 101789184
    },
-   "icon": "icons/flow-launcher-flow-launcher.webp"
+   "icon": "icons/flow-launcher-flow-launcher.webp",
+   "popular": 429
   },
   "FarManager.FarManager": {
    "version": "3.0.6699",
@@ -2116,7 +2362,8 @@
     "x86": 13811712,
     "arm64": 14159872
    },
-   "icon": "icons/farmanager-farmanager.webp"
+   "icon": "icons/farmanager-farmanager.webp",
+   "popular": 75
   },
   "TGRMNSoftware.BulkRenameUtility": {
    "version": "4.1.0.1",
@@ -2124,7 +2371,8 @@
    "arch": {
     "any": 12814424
    },
-   "icon": "icons/tgrmnsoftware-bulkrenameutility.webp"
+   "icon": "icons/tgrmnsoftware-bulkrenameutility.webp",
+   "popular": 131
   },
   "JAMSoftware.TreeSize.Free": {
    "version": "4.8.1.610",
@@ -2132,7 +2380,8 @@
    "arch": {
     "x64": 16267504
    },
-   "icon": "icons/jamsoftware-treesize-free.webp"
+   "icon": "icons/jamsoftware-treesize-free.webp",
+   "popular": 280
   },
   "qarmin.czkawka.gui": {
    "version": "12.0.2",
@@ -2140,7 +2389,8 @@
    "arch": {
     "any": 88805585
    },
-   "icon": "icons/qarmin-czkawka-gui.webp"
+   "icon": "icons/qarmin-czkawka-gui.webp",
+   "popular": 47
   },
   "MilosParipovic.OneCommander": {
    "version": "3.108.0",
@@ -2148,7 +2398,8 @@
    "arch": {
     "x64": 69129728
    },
-   "icon": "icons/milosparipovic-onecommander.webp"
+   "icon": "icons/milosparipovic-onecommander.webp",
+   "popular": 74
   },
   "Yandex.Disk": {
    "version": "3.2.53.5236",
@@ -2157,7 +2408,8 @@
     "x64": 66397208,
     "x86": 63830552
    },
-   "icon": "icons/yandex-disk.webp"
+   "icon": "icons/yandex-disk.webp",
+   "popular": 932
   },
   "Google.GoogleDrive": {
    "version": "135.0.1.0",
@@ -2165,7 +2417,8 @@
    "arch": {
     "any": 266881398
    },
-   "icon": "icons/google-googledrive.webp"
+   "icon": "icons/google-googledrive.webp",
+   "popular": 2678
   },
   "Microsoft.OneDrive": {
    "version": "26.218.1108.0006",
@@ -2175,7 +2428,8 @@
     "x86": 142349712,
     "arm64": 145364840
    },
-   "icon": "icons/microsoft-onedrive.webp"
+   "icon": "icons/microsoft-onedrive.webp",
+   "popular": 932
   },
   "Dropbox.Dropbox": {
    "version": "281.4.5455",
@@ -2185,7 +2439,8 @@
     "x86": 305475584,
     "arm64": 310849536
    },
-   "icon": "icons/dropbox-dropbox.webp"
+   "icon": "icons/dropbox-dropbox.webp",
+   "popular": 671
   },
   "9PKTQ5699M62": {
    "version": "15.11.50.0",
@@ -2193,7 +2448,8 @@
    "arch": {
     "any": 359315973
    },
-   "icon": "icons/9pktq5699m62.webp"
+   "icon": "icons/9pktq5699m62.webp",
+   "popular": 388
   },
   "Mega.MEGASync": {
    "version": "7.0.1.0",
@@ -2202,7 +2458,8 @@
     "x64": 73696056,
     "x86": 67280680
    },
-   "icon": "icons/mega-megasync.webp"
+   "icon": "icons/mega-megasync.webp",
+   "popular": 196
   },
   "Nextcloud.NextcloudDesktop": {
    "version": "35.0.7",
@@ -2210,7 +2467,8 @@
    "arch": {
     "x64": 63414272
    },
-   "icon": "icons/nextcloud-nextclouddesktop.webp"
+   "icon": "icons/nextcloud-nextclouddesktop.webp",
+   "popular": 255
   },
   "Syncthing.Syncthing": {
    "version": "2.2.0",
@@ -2220,7 +2478,8 @@
     "x86": 14231835,
     "arm64": 13219005
    },
-   "icon": "icons/syncthing-syncthing.webp"
+   "icon": "icons/syncthing-syncthing.webp",
+   "popular": 402
   },
   "pCloudAG.pCloudDrive": {
    "version": "5.2.4.0",
@@ -2229,7 +2488,8 @@
     "x64": 115416720,
     "x86": 104166384
    },
-   "icon": "icons/pcloudag-pclouddrive.webp"
+   "icon": "icons/pcloudag-pclouddrive.webp",
+   "popular": 58
   },
   "Proton.ProtonDrive": {
    "version": "3.2.0",
@@ -2238,7 +2498,8 @@
     "x64": 86810768,
     "arm64": 79953856
    },
-   "icon": "icons/proton-protondrive.webp"
+   "icon": "icons/proton-protondrive.webp",
+   "popular": 282
   },
   "Rclone.Rclone": {
    "version": "1.76.1",
@@ -2248,7 +2509,8 @@
     "x86": 29765219,
     "arm64": 28584004
    },
-   "icon": "icons/rclone-rclone.webp"
+   "icon": "icons/rclone-rclone.webp",
+   "popular": 253
   },
   "Google.QuickShare": {
    "version": "1.0.2757.0",
@@ -2256,7 +2518,8 @@
    "arch": {
     "x64": 57850540
    },
-   "icon": "icons/google-quickshare.webp"
+   "icon": "icons/google-quickshare.webp",
+   "popular": 350
   },
   "qBittorrent.qBittorrent": {
    "version": "5.3.2",
@@ -2264,7 +2527,8 @@
    "arch": {
     "x64": 50744180
    },
-   "icon": "icons/qbittorrent-qbittorrent.webp"
+   "icon": "icons/qbittorrent-qbittorrent.webp",
+   "popular": 4178
   },
   "SoftDeluxe.FreeDownloadManager": {
    "version": "6.38.0.7290",
@@ -2272,7 +2536,8 @@
    "arch": {
     "x64": 54556344
    },
-   "icon": "icons/softdeluxe-freedownloadmanager.webp"
+   "icon": "icons/softdeluxe-freedownloadmanager.webp",
+   "popular": 774
   },
   "AppWork.JDownloader": {
    "version": "2.0",
@@ -2282,7 +2547,8 @@
     "x86": 31156296,
     "arm64": 74030152
    },
-   "icon": "icons/appwork-jdownloader.webp"
+   "icon": "icons/appwork-jdownloader.webp",
+   "popular": 1713
   },
   "Transmission.Transmission": {
    "version": "4.1.4",
@@ -2291,7 +2557,8 @@
     "x64": 23457792,
     "x86": 20717568
    },
-   "icon": "icons/transmission-transmission.webp"
+   "icon": "icons/transmission-transmission.webp",
+   "popular": 180
   },
   "yt-dlp.yt-dlp": {
    "version": "2026.12.12",
@@ -2309,7 +2576,8 @@
      "x86"
     ]
    },
-   "icon": "icons/yt-dlp-yt-dlp.webp"
+   "icon": "icons/yt-dlp-yt-dlp.webp",
+   "popular": 3869
   },
   "Nickvision.Parabolic": {
    "version": "2026.5.0",
@@ -2318,7 +2586,8 @@
     "x64": 234814697,
     "arm64": 191518786
    },
-   "icon": "icons/nickvision-parabolic.webp"
+   "icon": "icons/nickvision-parabolic.webp",
+   "popular": 68
   },
   "amir1376.ABDownloadManager": {
    "version": "1.12.0",
@@ -2327,7 +2596,8 @@
     "x64": 78746114,
     "arm64": 76340874
    },
-   "icon": "icons/amir1376-abdownloadmanager.webp"
+   "icon": "icons/amir1376-abdownloadmanager.webp",
+   "popular": 827
   },
   "agalwood.Motrix": {
    "version": "2.7.2",
@@ -2336,7 +2606,8 @@
     "x64": 133599388,
     "arm64": 127557415
    },
-   "icon": "icons/agalwood-motrix.webp"
+   "icon": "icons/agalwood-motrix.webp",
+   "popular": 73
   },
   "subhra74.XtremeDownloadManager": {
    "version": "9.0.13",
@@ -2345,7 +2616,8 @@
     "x64": 67371008,
     "arm64": 64856064
    },
-   "icon": "icons/subhra74-xtremedownloadmanager.webp"
+   "icon": "icons/subhra74-xtremedownloadmanager.webp",
+   "popular": 443
   },
   "aria2.aria2": {
    "version": "1.37.0",
@@ -2354,7 +2626,8 @@
     "x64": 2475379,
     "x86": 2558495
    },
-   "icon": "icons/aria2-aria2.webp"
+   "icon": "icons/aria2-aria2.webp",
+   "popular": 299
   },
   "Microsoft.PowerToys": {
    "version": "0.103.3622",
@@ -2363,7 +2636,8 @@
     "x64": 315682184,
     "arm64": 309351624
    },
-   "icon": "icons/microsoft-powertoys.webp"
+   "icon": "icons/microsoft-powertoys.webp",
+   "popular": 4810
   },
   "StartIsBack.StartAllBack": {
    "version": "3.9.30",
@@ -2371,7 +2645,8 @@
    "arch": {
     "x64": 2142784
    },
-   "icon": "icons/startisback-startallback.webp"
+   "icon": "icons/startisback-startallback.webp",
+   "popular": 399
   },
   "Rainmeter.Rainmeter": {
    "version": "5.0.3.5430",
@@ -2379,7 +2654,8 @@
    "arch": {
     "x64": 1595664
    },
-   "icon": "icons/rainmeter-rainmeter.webp"
+   "icon": "icons/rainmeter-rainmeter.webp",
+   "popular": 462
   },
   "CharlesMilette.TranslucentTB": {
    "version": "2026.4.0.0",
@@ -2387,7 +2663,8 @@
    "arch": {
     "any": 4271517
    },
-   "icon": "icons/charlesmilette-translucenttb.webp"
+   "icon": "icons/charlesmilette-translucenttb.webp",
+   "popular": 592
   },
   "RamenSoftware.Windhawk": {
    "version": "1.7.3",
@@ -2395,7 +2672,8 @@
    "arch": {
     "x86": 11570480
    },
-   "icon": "icons/ramensoftware-windhawk.webp"
+   "icon": "icons/ramensoftware-windhawk.webp",
+   "popular": 1517
   },
   "valinet.ExplorerPatcher": {
    "version": "26100.9711.71.3",
@@ -2403,7 +2681,8 @@
    "arch": {
     "x64": 12328448,
     "arm64": 12007424
-   }
+   },
+   "popular": 92
   },
   "Open-Shell.Open-Shell-Menu": {
    "version": "4.4.198",
@@ -2411,7 +2690,8 @@
    "arch": {
     "any": 9924608
    },
-   "icon": "icons/open-shell-open-shell-menu.webp"
+   "icon": "icons/open-shell-open-shell-menu.webp",
+   "popular": 162
   },
   "rocksdanister.LivelyWallpaper": {
    "version": "2.2.1.0",
@@ -2419,7 +2699,8 @@
    "arch": {
     "x64": 218063717
    },
-   "icon": "icons/rocksdanister-livelywallpaper.webp"
+   "icon": "icons/rocksdanister-livelywallpaper.webp",
+   "popular": 344
   },
   "Devolutions.UniGetUI": {
    "version": "2027.1.0",
@@ -2428,7 +2709,8 @@
     "x64": 42314384,
     "arm64": 39987272
    },
-   "icon": "icons/devolutions-unigetui.webp"
+   "icon": "icons/devolutions-unigetui.webp",
+   "popular": 1261
   },
   "ArminOsaj.AutoDarkMode": {
    "version": "11.1.1.1",
@@ -2437,7 +2719,8 @@
     "x86": 110719920,
     "arm64": 104840216
    },
-   "icon": "icons/arminosaj-autodarkmode.webp"
+   "icon": "icons/arminosaj-autodarkmode.webp",
+   "popular": 67
   },
   "OO-Software.ShutUp10": {
    "version": "3.8.1146",
@@ -2447,7 +2730,8 @@
     "x86": 71304744,
     "arm64": 71992784
    },
-   "icon": "icons/oo-software-shutup10.webp"
+   "icon": "icons/oo-software-shutup10.webp",
+   "popular": 414
   },
   "flux.flux": {
    "version": "4.150",
@@ -2455,7 +2739,8 @@
    "arch": {
     "x86": 682320
    },
-   "icon": "icons/flux-flux.webp"
+   "icon": "icons/flux-flux.webp",
+   "popular": 136
   },
   "xanderfrangos.twinkletray": {
    "version": "1.17.2",
@@ -2463,7 +2748,8 @@
    "arch": {
     "x64": 92407640
    },
-   "icon": "icons/xanderfrangos-twinkletray.webp"
+   "icon": "icons/xanderfrangos-twinkletray.webp",
+   "popular": 182
   },
   "Microsoft.Sysinternals.Autoruns": {
    "version": "14.31",
@@ -2471,7 +2757,8 @@
    "arch": {
     "any": 3343962
    },
-   "icon": "icons/microsoft-sysinternals-autoruns.webp"
+   "icon": "icons/microsoft-sysinternals-autoruns.webp",
+   "popular": 659
   },
   "RevoUninstaller.RevoUninstaller": {
    "version": "2.7.5",
@@ -2479,7 +2766,8 @@
    "arch": {
     "x86": 11848784
    },
-   "icon": "icons/revouninstaller-revouninstaller.webp"
+   "icon": "icons/revouninstaller-revouninstaller.webp",
+   "popular": 1222
   },
   "Klocman.BulkCrapUninstaller": {
    "version": "6.3.0.0",
@@ -2487,7 +2775,8 @@
    "arch": {
     "x86": 9430340
    },
-   "icon": "icons/klocman-bulkcrapuninstaller.webp"
+   "icon": "icons/klocman-bulkcrapuninstaller.webp",
+   "popular": 1100
   },
   "GeekUninstaller.GeekUninstaller": {
    "version": "1.6.1.201",
@@ -2495,7 +2784,8 @@
    "arch": {
     "x86": 4866336
    },
-   "icon": "icons/geekuninstaller-geekuninstaller.webp"
+   "icon": "icons/geekuninstaller-geekuninstaller.webp",
+   "popular": 543
   },
   "CrystalIDEASoftware.UninstallTool": {
    "version": "3.8.2",
@@ -2503,7 +2793,8 @@
    "arch": {
     "x64": 7213944
    },
-   "icon": "icons/crystalideasoftware-uninstalltool.webp"
+   "icon": "icons/crystalideasoftware-uninstalltool.webp",
+   "popular": 39
   },
   "lostindark.DriverStoreExplorer": {
    "version": "1.0.75",
@@ -2511,7 +2802,8 @@
    "arch": {
     "any": 878670
    },
-   "icon": "icons/lostindark-driverstoreexplorer.webp"
+   "icon": "icons/lostindark-driverstoreexplorer.webp",
+   "popular": 148
   },
   "CrystalRich.LockHunter": {
    "version": "3.4.3.146",
@@ -2519,7 +2811,8 @@
    "arch": {
     "any": 3376672
    },
-   "icon": "icons/crystalrich-lockhunter.webp"
+   "icon": "icons/crystalrich-lockhunter.webp",
+   "popular": 80
   },
   "BleachBit.BleachBit": {
    "version": "6.0.6.633",
@@ -2527,7 +2820,8 @@
    "arch": {
     "x86": 15140856
    },
-   "icon": "icons/bleachbit-bleachbit.webp"
+   "icon": "icons/bleachbit-bleachbit.webp",
+   "popular": 416
   },
   "CPUID.CPU-Z": {
    "version": "3.02.1",
@@ -2535,7 +2829,8 @@
    "arch": {
     "any": 4869352
    },
-   "icon": "icons/cpuid-cpu-z.webp"
+   "icon": "icons/cpuid-cpu-z.webp",
+   "popular": 713
   },
   "TechPowerUp.GPU-Z": {
    "version": "2.72.0",
@@ -2543,7 +2838,8 @@
    "arch": {
     "x86": 13037344
    },
-   "icon": "icons/techpowerup-gpu-z.webp"
+   "icon": "icons/techpowerup-gpu-z.webp",
+   "popular": 832
   },
   "REALiX.HWiNFO": {
    "version": "8.70",
@@ -2551,7 +2847,8 @@
    "arch": {
     "any": 23144704
    },
-   "icon": "icons/realix-hwinfo.webp"
+   "icon": "icons/realix-hwinfo.webp",
+   "popular": 1484
   },
   "CrystalDewWorld.CrystalDiskInfo": {
    "version": "9.9.6",
@@ -2559,7 +2856,8 @@
    "arch": {
     "any": 6251608
    },
-   "icon": "icons/crystaldewworld-crystaldiskinfo.webp"
+   "icon": "icons/crystaldewworld-crystaldiskinfo.webp",
+   "popular": 1525
   },
   "Guru3D.Afterburner": {
    "version": "4.6.6",
@@ -2567,7 +2865,8 @@
    "arch": {
     "x86": 42443037
    },
-   "icon": "icons/guru3d-afterburner.webp"
+   "icon": "icons/guru3d-afterburner.webp",
+   "popular": 1343
   },
   "CrystalDewWorld.CrystalDiskMark": {
    "version": "9.0.4",
@@ -2575,7 +2874,8 @@
    "arch": {
     "any": 4526832
    },
-   "icon": "icons/crystaldewworld-crystaldiskmark.webp"
+   "icon": "icons/crystaldewworld-crystaldiskmark.webp",
+   "popular": 394
   },
   "XP8CLZL93F5Z4P": {
    "version": "Unknown",
@@ -2584,7 +2884,8 @@
     "x64": 184787896,
     "arm64": 188662352
    },
-   "icon": "icons/xp8clzl93f5z4p.webp"
+   "icon": "icons/xp8clzl93f5z4p.webp",
+   "popular": 1343
   },
   "Wagnardsoft.DisplayDriverUninstaller": {
    "version": "18.1.5.3",
@@ -2592,7 +2893,8 @@
    "arch": {
     "x64": 1747240
    },
-   "icon": "icons/wagnardsoft-displaydriveruninstaller.webp"
+   "icon": "icons/wagnardsoft-displaydriveruninstaller.webp",
+   "popular": 285
   },
   "Rem0o.FanControl": {
    "version": "291",
@@ -2600,7 +2902,8 @@
    "arch": {
     "x64": 23827568
    },
-   "icon": "icons/rem0o-fancontrol.webp"
+   "icon": "icons/rem0o-fancontrol.webp",
+   "popular": 503
   },
   "OCBase.OCCT.Personal": {
    "version": "18.0.4.0",
@@ -2608,7 +2911,8 @@
    "arch": {
     "x64": 181771120
    },
-   "icon": "icons/ocbase-occt-personal.webp"
+   "icon": "icons/ocbase-occt-personal.webp",
+   "popular": 332
   },
   "Geeks3D.FurMark.2": {
    "version": "2.10.2.0",
@@ -2617,7 +2921,8 @@
     "x64": 34021396,
     "x86": 33855771
    },
-   "icon": "icons/geeks3d-furmark-2.webp"
+   "icon": "icons/geeks3d-furmark-2.webp",
+   "popular": 197
   },
   "Maxon.CinebenchR23": {
    "version": "23.200",
@@ -2625,7 +2930,8 @@
    "arch": {
     "x64": 261956799
    },
-   "icon": "icons/maxon-cinebenchr23.webp"
+   "icon": "icons/maxon-cinebenchr23.webp",
+   "popular": 3110
   },
   "Victoria.Victoria": {
    "version": "5.37",
@@ -2633,7 +2939,8 @@
    "arch": {
     "x86": 1577599
    },
-   "icon": "icons/victoria-victoria.webp"
+   "icon": "icons/victoria-victoria.webp",
+   "popular": 38
   },
   "GlennDelahoy.SnappyDriverInstallerOrigin": {
    "version": "2.0.10.898",
@@ -2641,7 +2948,8 @@
    "arch": {
     "any": 11757018
    },
-   "icon": "icons/glenndelahoy-snappydriverinstallerorigin.webp"
+   "icon": "icons/glenndelahoy-snappydriverinstallerorigin.webp",
+   "popular": 723
   },
   "Intel.IntelDriverAndSupportAssistant": {
    "version": "26.2.0.7",
@@ -2649,7 +2957,8 @@
    "arch": {
     "x86": 8724776
    },
-   "icon": "icons/intel-inteldriverandsupportassistant.webp"
+   "icon": "icons/intel-inteldriverandsupportassistant.webp",
+   "popular": 486
   },
   "Logitech.GHUB": {
    "version": "2026.8.1032159",
@@ -2657,7 +2966,8 @@
    "arch": {
     "x64": 71348656
    },
-   "icon": "icons/logitech-ghub.webp"
+   "icon": "icons/logitech-ghub.webp",
+   "popular": 709
   },
   "CPUID.HWMonitor": {
    "version": "1.69",
@@ -2665,7 +2975,8 @@
    "arch": {
     "x86": 3686632
    },
-   "icon": "icons/cpuid-hwmonitor.webp"
+   "icon": "icons/cpuid-hwmonitor.webp",
+   "popular": 599
   },
   "RazerInc.RazerInstaller.Synapse4": {
    "version": "2.6.0.890",
@@ -2673,7 +2984,8 @@
    "arch": {
     "x86": 14923464
    },
-   "icon": "icons/razerinc-razerinstaller-synapse4.webp"
+   "icon": "icons/razerinc-razerinstaller-synapse4.webp",
+   "popular": 285
   },
   "XPDDT99J9GKB5C": {
    "version": "9.0.1.950",
@@ -2681,7 +2993,8 @@
    "arch": {
     "x86": 204621384
    },
-   "icon": "icons/xpddt99j9gkb5c.webp"
+   "icon": "icons/xpddt99j9gkb5c.webp",
+   "popular": 394
   },
   "Rufus.Rufus": {
    "version": "4.16",
@@ -2691,7 +3004,8 @@
     "x86": 1929720,
     "arm64": 5490168
    },
-   "icon": "icons/rufus-rufus.webp"
+   "icon": "icons/rufus-rufus.webp",
+   "popular": 1963
   },
   "Ventoy.Ventoy": {
    "version": "1.1.18",
@@ -2699,7 +3013,8 @@
    "arch": {
     "any": 16680699
    },
-   "icon": "icons/ventoy-ventoy.webp"
+   "icon": "icons/ventoy-ventoy.webp",
+   "popular": 785
   },
   "Microsoft.MediaCreationTool": {
    "version": "10.0.26100.7019",
@@ -2707,7 +3022,8 @@
    "arch": {
     "x86": 21591048
    },
-   "icon": "icons/microsoft-mediacreationtool.webp"
+   "icon": "icons/microsoft-mediacreationtool.webp",
+   "popular": 239
   },
   "Piriform.Recuva": {
    "version": "1.55.0.133",
@@ -2715,7 +3031,8 @@
    "arch": {
     "any": 25699472
    },
-   "icon": "icons/piriform-recuva.webp"
+   "icon": "icons/piriform-recuva.webp",
+   "popular": 93
   },
   "MiniTool.PartitionWizard.Free": {
    "version": "14",
@@ -2723,7 +3040,8 @@
    "arch": {
     "x86": 89830912
    },
-   "icon": "icons/minitool-partitionwizard-free.webp"
+   "icon": "icons/minitool-partitionwizard-free.webp",
+   "popular": 633
   },
   "EZBSystems.UltraISO": {
    "version": "9.76",
@@ -2731,7 +3049,8 @@
    "arch": {
     "x86": 5129936
    },
-   "icon": "icons/ezbsystems-ultraiso.webp"
+   "icon": "icons/ezbsystems-ultraiso.webp",
+   "popular": 77
   },
   "Balena.Etcher": {
    "version": "2.1.12",
@@ -2739,7 +3058,8 @@
    "arch": {
     "x64": 273744536
    },
-   "icon": "icons/balena-etcher.webp"
+   "icon": "icons/balena-etcher.webp",
+   "popular": 310
   },
   "DMDE.DataRecovery.GUI": {
    "version": "4.4.4",
@@ -2748,7 +3068,8 @@
     "x64": 2624462,
     "x86": 2070395
    },
-   "icon": "icons/dmde-datarecovery-gui.webp"
+   "icon": "icons/dmde-datarecovery-gui.webp",
+   "popular": 84
   },
   "R-Tools.R-Studio": {
    "version": "9.5.191877",
@@ -2756,7 +3077,8 @@
    "arch": {
     "any": 76467920
    },
-   "icon": "icons/r-tools-r-studio.webp"
+   "icon": "icons/r-tools-r-studio.webp",
+   "popular": 0
   },
   "CGSecurity.TestDisk": {
    "version": "7.3",
@@ -2764,7 +3086,8 @@
    "arch": {
     "x64": 30304361
    },
-   "icon": "icons/cgsecurity-testdisk.webp"
+   "icon": "icons/cgsecurity-testdisk.webp",
+   "popular": 75
   },
   "Hasleo.BackupSuiteFree": {
    "version": "6.0.2.0",
@@ -2772,7 +3095,8 @@
    "arch": {
     "x86": 44003560
    },
-   "icon": "icons/hasleo-backupsuitefree.webp"
+   "icon": "icons/hasleo-backupsuitefree.webp",
+   "popular": 84
   },
   "Veeam.VeeamAgent": {
    "version": "13.2.0.151",
@@ -2780,7 +3104,8 @@
    "arch": {
     "x64": 180980040
    },
-   "icon": "icons/veeam-veeamagent.webp"
+   "icon": "icons/veeam-veeamagent.webp",
+   "popular": 550
   },
   "Bitwarden.Bitwarden": {
    "version": "2026.11.2",
@@ -2789,7 +3114,8 @@
     "x64": 210551998,
     "arm64": 208481968
    },
-   "icon": "icons/bitwarden-bitwarden.webp"
+   "icon": "icons/bitwarden-bitwarden.webp",
+   "popular": 1776
   },
   "KeePassXCTeam.KeePassXC": {
    "version": "2.8.0",
@@ -2798,7 +3124,8 @@
     "x64": 69419008,
     "arm64": 58859520
    },
-   "icon": "icons/keepassxcteam-keepassxc.webp"
+   "icon": "icons/keepassxcteam-keepassxc.webp",
+   "popular": 603
   },
   "Malwarebytes.Malwarebytes": {
    "version": "5.8.3.438",
@@ -2806,7 +3133,8 @@
    "arch": {
     "any": 440745328
    },
-   "icon": "icons/malwarebytes-malwarebytes.webp"
+   "icon": "icons/malwarebytes-malwarebytes.webp",
+   "popular": 794
   },
   "Malwarebytes.AdwCleaner": {
    "version": "8.8.2.649",
@@ -2814,7 +3142,9 @@
    "arch": {
     "x86": 9701752
    },
-   "icon": "icons/malwarebytes-adwcleaner.webp"
+   "icon": "icons/malwarebytes-adwcleaner.webp",
+   "plate": true,
+   "popular": 60
   },
   "IDRIX.VeraCrypt": {
    "version": "1.26.31",
@@ -2822,7 +3152,8 @@
    "arch": {
     "x64": 56094720
    },
-   "icon": "icons/idrix-veracrypt.webp"
+   "icon": "icons/idrix-veracrypt.webp",
+   "popular": 261
   },
   "DominikReichl.KeePass": {
    "version": "2.62.0",
@@ -2830,7 +3161,8 @@
    "arch": {
     "any": 3389440
    },
-   "icon": "icons/dominikreichl-keepass.webp"
+   "icon": "icons/dominikreichl-keepass.webp",
+   "popular": 397
   },
   "AgileBits.1Password": {
    "version": "8.12.50.20",
@@ -2838,7 +3170,8 @@
    "arch": {
     "any": 538400078
    },
-   "icon": "icons/agilebits-1password.webp"
+   "icon": "icons/agilebits-1password.webp",
+   "popular": 522
   },
   "Proton.ProtonPass": {
    "version": "1.46.0",
@@ -2846,7 +3179,8 @@
    "arch": {
     "x64": 192780551
    },
-   "icon": "icons/proton-protonpass.webp"
+   "icon": "icons/proton-protonpass.webp",
+   "popular": 420
   },
   "XPDNZJFNCR1B07": {
    "version": "26.11.11250.3915",
@@ -2854,7 +3188,8 @@
    "arch": {
     "x86": 971332472
    },
-   "icon": "icons/xpdnzjfncr1b07.webp"
+   "icon": "icons/xpdnzjfncr1b07.webp",
+   "popular": 794
   },
   "ESET.Nod32": {
    "version": "19.2.10.0",
@@ -2863,7 +3198,8 @@
     "x64": 89745128,
     "arm64": 88823016
    },
-   "icon": "icons/eset-nod32.webp"
+   "icon": "icons/eset-nod32.webp",
+   "popular": 153
   },
   "Proton.ProtonAuthenticator": {
    "version": "1.1.7",
@@ -2871,7 +3207,8 @@
    "arch": {
     "x64": 17797120
    },
-   "icon": "icons/proton-protonauthenticator.webp"
+   "icon": "icons/proton-protonauthenticator.webp",
+   "popular": 173
   },
   "Henry++.simplewall": {
    "version": "3.9.2.1",
@@ -2879,7 +3216,8 @@
    "arch": {
     "x64": 1039885
    },
-   "icon": "icons/henry-simplewall.webp"
+   "icon": "icons/henry-simplewall.webp",
+   "popular": 45
   },
   "Safing.Portmaster": {
    "version": "2.2.9",
@@ -2887,7 +3225,8 @@
    "arch": {
     "x64": 73297928
    },
-   "icon": "icons/safing-portmaster.webp"
+   "icon": "icons/safing-portmaster.webp",
+   "popular": 98
   },
   "Cryptomator.Cryptomator": {
    "version": "1.20.0",
@@ -2895,7 +3234,8 @@
    "arch": {
     "x64": 53571584
    },
-   "icon": "icons/cryptomator-cryptomator.webp"
+   "icon": "icons/cryptomator-cryptomator.webp",
+   "popular": 119
   },
   "Sandboxie.Plus": {
    "version": "1.19.2",
@@ -2904,7 +3244,8 @@
     "x64": 25620552,
     "arm64": 22979288
    },
-   "icon": "icons/sandboxie-plus.webp"
+   "icon": "icons/sandboxie-plus.webp",
+   "popular": 62
   },
   "GnuPG.Gpg4win": {
    "version": "5.1.2",
@@ -2912,7 +3253,8 @@
    "arch": {
     "x64": 44836536
    },
-   "icon": "icons/gnupg-gpg4win.webp"
+   "icon": "icons/gnupg-gpg4win.webp",
+   "popular": 106
   },
   "AmneziaVPN.AmneziaVPN": {
    "version": "5.1.1.10",
@@ -2920,7 +3262,8 @@
    "arch": {
     "x64": 116049160
    },
-   "icon": "icons/amneziavpn-amneziavpn.webp"
+   "icon": "icons/amneziavpn-amneziavpn.webp",
+   "popular": 64
   },
   "WireGuard.WireGuard": {
    "version": "1.1.1",
@@ -2930,7 +3273,8 @@
     "x86": 3264512,
     "arm64": 2949120
    },
-   "icon": "icons/wireguard-wireguard.webp"
+   "icon": "icons/wireguard-wireguard.webp",
+   "popular": 461
   },
   "OpenVPNTechnologies.OpenVPN": {
    "version": "2.7.1001",
@@ -2940,7 +3284,8 @@
     "x86": 5201920,
     "arm64": 6254592
    },
-   "icon": "icons/openvpntechnologies-openvpn.webp"
+   "icon": "icons/openvpntechnologies-openvpn.webp",
+   "popular": 266
   },
   "Proton.ProtonVPN": {
    "version": "5.1.10",
@@ -2949,7 +3294,8 @@
     "x64": 135335720,
     "arm64": 120704688
    },
-   "icon": "icons/proton-protonvpn.webp"
+   "icon": "icons/proton-protonvpn.webp",
+   "popular": 1665
   },
   "Cloudflare.Warp": {
    "version": "26.9.4083.0",
@@ -2957,7 +3303,8 @@
    "arch": {
     "x64": 68591616
    },
-   "icon": "icons/cloudflare-warp.webp"
+   "icon": "icons/cloudflare-warp.webp",
+   "popular": 925
   },
   "Tailscale.Tailscale": {
    "version": "1.106.6",
@@ -2967,7 +3314,8 @@
     "x86": 32886784,
     "arm64": 178188288
    },
-   "icon": "icons/tailscale-tailscale.webp"
+   "icon": "icons/tailscale-tailscale.webp",
+   "popular": 1567
   },
   "Famatech.RadminVPN": {
    "version": "2.1.4952.2",
@@ -2975,7 +3323,8 @@
    "arch": {
     "x86": 55371080
    },
-   "icon": "icons/famatech-radminvpn.webp"
+   "icon": "icons/famatech-radminvpn.webp",
+   "popular": 261
   },
   "Hiddify.Next": {
    "version": "5.9.15",
@@ -2983,7 +3332,8 @@
    "arch": {
     "x64": 51208848
    },
-   "icon": "icons/hiddify-next.webp"
+   "icon": "icons/hiddify-next.webp",
+   "popular": 29
   },
   "2dust.v2rayN": {
    "version": "7.25.6",
@@ -2992,7 +3342,8 @@
     "x64": 168730000,
     "arm64": 155862162
    },
-   "icon": "icons/2dust-v2rayn.webp"
+   "icon": "icons/2dust-v2rayn.webp",
+   "popular": 71
   },
   "ZeroTier.ZeroTierOne": {
    "version": "1.16.2",
@@ -3000,7 +3351,8 @@
    "arch": {
     "x86": 12003840
    },
-   "icon": "icons/zerotier-zerotierone.webp"
+   "icon": "icons/zerotier-zerotierone.webp",
+   "popular": 119
   },
   "Windscribe.Windscribe": {
    "version": "2.26.9",
@@ -3009,7 +3361,8 @@
     "x64": 39927256,
     "arm64": 32648664
    },
-   "icon": "icons/windscribe-windscribe.webp"
+   "icon": "icons/windscribe-windscribe.webp",
+   "popular": 145
   },
   "AnyDesk.AnyDesk": {
    "version": "9.8.6",
@@ -3017,7 +3370,8 @@
    "arch": {
     "x86": 8701880
    },
-   "icon": "icons/anydesk-anydesk.webp"
+   "icon": "icons/anydesk-anydesk.webp",
+   "popular": 1253
   },
   "TeamViewer.TeamViewer": {
    "version": "15.85.6",
@@ -3027,7 +3381,8 @@
     "x86": 89755839,
     "arm64": 91248137
    },
-   "icon": "icons/teamviewer-teamviewer.webp"
+   "icon": "icons/teamviewer-teamviewer.webp",
+   "popular": 945
   },
   "TeamViewer.TeamViewer.QuickSupport": {
    "version": "15.85.6.0",
@@ -3036,7 +3391,8 @@
     "x64": 37769248,
     "x86": 34679392
    },
-   "icon": "icons/teamviewer-teamviewer-quicksupport.webp"
+   "icon": "icons/teamviewer-teamviewer-quicksupport.webp",
+   "popular": 81
   },
   "Google.ChromeRemoteDesktopHost": {
    "version": "159.0.8154.7",
@@ -3044,7 +3400,8 @@
    "arch": {
     "x86": 23720863
    },
-   "icon": "icons/google-chromeremotedesktophost.webp"
+   "icon": "icons/google-chromeremotedesktophost.webp",
+   "popular": 489
   },
   "Parsec.Parsec": {
    "version": "150.104.1.0",
@@ -3052,7 +3409,8 @@
    "arch": {
     "x64": 4403720
    },
-   "icon": "icons/parsec-parsec.webp"
+   "icon": "icons/parsec-parsec.webp",
+   "popular": 439
   },
   "GlavSoft.TightVNC": {
    "version": "2.8.91",
@@ -3061,7 +3419,8 @@
     "x64": 2465792,
     "x86": 2179072
    },
-   "icon": "icons/glavsoft-tightvnc.webp"
+   "icon": "icons/glavsoft-tightvnc.webp",
+   "popular": 169
   },
   "uvncbvba.UltraVNC": {
    "version": "1.8.3.2",
@@ -3070,7 +3429,8 @@
     "x64": 6256464,
     "x86": 5457808
    },
-   "icon": "icons/uvncbvba-ultravnc.webp"
+   "icon": "icons/uvncbvba-ultravnc.webp",
+   "popular": 201
   },
   "RealVNC.VNCConnect.Viewer": {
    "version": "8.7.0.16",
@@ -3078,7 +3438,8 @@
    "arch": {
     "x64": 21910153
    },
-   "icon": "icons/realvnc-vncconnect-viewer.webp"
+   "icon": "icons/realvnc-vncconnect-viewer.webp",
+   "popular": 301
   },
   "Famatech.Radmin.Client": {
    "version": "3.5.2.1",
@@ -3086,7 +3447,8 @@
    "arch": {
     "x86": 5409792
    },
-   "icon": "icons/famatech-radmin-client.webp"
+   "icon": "icons/famatech-radmin-client.webp",
+   "popular": 17
   },
   "Famatech.Radmin.Server": {
    "version": "3.52.1.0000",
@@ -3094,7 +3456,8 @@
    "arch": {
     "x86": 6313984
    },
-   "icon": "icons/famatech-radmin-server.webp"
+   "icon": "icons/famatech-radmin-server.webp",
+   "popular": 31
   },
   "NoMachine.NoMachine": {
    "version": "10.3.10",
@@ -3103,7 +3466,8 @@
     "x64": 103966344,
     "x86": 82062952
    },
-   "icon": "icons/nomachine-nomachine.webp"
+   "icon": "icons/nomachine-nomachine.webp",
+   "popular": 28
   },
   "PuTTY.PuTTY": {
    "version": "0.85.0.0",
@@ -3113,7 +3477,8 @@
     "x86": 3512832,
     "arm64": 3303936
    },
-   "icon": "icons/putty-putty.webp"
+   "icon": "icons/putty-putty.webp",
+   "popular": 1889
   },
   "WinSCP.WinSCP": {
    "version": "6.7.2",
@@ -3121,7 +3486,8 @@
    "arch": {
     "x86": 13186936
    },
-   "icon": "icons/winscp-winscp.webp"
+   "icon": "icons/winscp-winscp.webp",
+   "popular": 1533
   },
   "WiresharkFoundation.Wireshark": {
    "version": "5.0.1",
@@ -3129,7 +3495,8 @@
    "arch": {
     "x64": 88838144
    },
-   "icon": "icons/wiresharkfoundation-wireshark.webp"
+   "icon": "icons/wiresharkfoundation-wireshark.webp",
+   "popular": 972
   },
   "Microsoft.Sysinternals.Suite": {
    "version": "2026-12-15",
@@ -3139,7 +3506,8 @@
     "x86": 377893883,
     "arm64": 80656494
    },
-   "icon": "icons/microsoft-sysinternals-suite.webp"
+   "icon": "icons/microsoft-sysinternals-suite.webp",
+   "popular": 1172
   },
   "Mikrotik.Winbox": {
    "version": "4.5",
@@ -3148,7 +3516,8 @@
     "x64": 21556649,
     "arm64": 16708401
    },
-   "icon": "icons/mikrotik-winbox.webp"
+   "icon": "icons/mikrotik-winbox.webp",
+   "popular": 301
   },
   "Famatech.AdvancedIPScanner": {
    "version": "2.5.4594.1",
@@ -3156,7 +3525,9 @@
    "arch": {
     "x86": 21050672
    },
-   "icon": "icons/famatech-advancedipscanner.webp"
+   "icon": "icons/famatech-advancedipscanner.webp",
+   "plate": true,
+   "popular": 335
   },
   "Mobatek.MobaXterm": {
    "version": "26.7.0.5580",
@@ -3164,7 +3535,8 @@
    "arch": {
     "x86": 26706882
    },
-   "icon": "icons/mobatek-mobaxterm.webp"
+   "icon": "icons/mobatek-mobaxterm.webp",
+   "popular": 501
   },
   "Insecure.Nmap": {
    "version": "7.80",
@@ -3172,7 +3544,8 @@
    "arch": {
     "x86": 26922800
    },
-   "icon": "icons/insecure-nmap.webp"
+   "icon": "icons/insecure-nmap.webp",
+   "popular": 402
   },
   "Termius.Termius": {
    "version": "10.4.1",
@@ -3180,7 +3553,8 @@
    "arch": {
     "any": 343825648
    },
-   "icon": "icons/termius-termius.webp"
+   "icon": "icons/termius-termius.webp",
+   "popular": 435
   },
   "Microsoft.Sysinternals.RDCMan": {
    "version": "3.23.0.0",
@@ -3188,7 +3562,8 @@
    "arch": {
     "any": 131079048
    },
-   "icon": "icons/microsoft-sysinternals-rdcman.webp"
+   "icon": "icons/microsoft-sysinternals-rdcman.webp",
+   "popular": 210
   },
   "angryziber.AngryIPScanner": {
    "version": "3.12.2",
@@ -3196,7 +3571,8 @@
    "arch": {
     "x86": 25130119
    },
-   "icon": "icons/angryziber-angryipscanner.webp"
+   "icon": "icons/angryziber-angryipscanner.webp",
+   "popular": 240
   },
   "BornToBeRoot.NETworkManager": {
    "version": "2026.12.18.0",
@@ -3205,7 +3581,8 @@
     "x64": 28393472,
     "arm64": 27734016
    },
-   "icon": "icons/borntoberoot-networkmanager.webp"
+   "icon": "icons/borntoberoot-networkmanager.webp",
+   "popular": 19
   },
   "leeter.WinMTR": {
    "version": "0.99",
@@ -3214,7 +3591,8 @@
     "x64": 1513720,
     "arm64": 1430649
    },
-   "icon": "icons/leeter-winmtr.webp"
+   "icon": "icons/leeter-winmtr.webp",
+   "popular": 59
   },
   "ar51an.iPerf3": {
    "version": "3.22.2",
@@ -3222,7 +3600,9 @@
    "arch": {
     "x64": 1214289
    },
-   "icon": "icons/ar51an-iperf3.webp"
+   "icon": "icons/ar51an-iperf3.webp",
+   "plate": true,
+   "popular": 477
   },
   "Iterate.Cyberduck": {
    "version": "9.7.0.46636",
@@ -3230,7 +3610,8 @@
    "arch": {
     "x64": 176320512
    },
-   "icon": "icons/iterate-cyberduck.webp"
+   "icon": "icons/iterate-cyberduck.webp",
+   "popular": 33
   },
   "Microsoft.WindowsAdminCenter": {
    "version": "3.0.0.6",
@@ -3238,7 +3619,8 @@
    "arch": {
     "x64": 404128248
    },
-   "icon": "icons/microsoft-windowsadmincenter.webp"
+   "icon": "icons/microsoft-windowsadmincenter.webp",
+   "popular": 265
   },
   "Microsoft.VisualStudioCode": {
    "version": "1.151.1",
@@ -3247,7 +3629,8 @@
     "x64": 261851472,
     "arm64": 243750272
    },
-   "icon": "icons/microsoft-visualstudiocode.webp"
+   "icon": "icons/microsoft-visualstudiocode.webp",
+   "popular": 10518
   },
   "Microsoft.VisualStudio.Community": {
    "version": "18.13.2",
@@ -3255,7 +3638,8 @@
    "arch": {
     "x64": 6027560
    },
-   "icon": "icons/microsoft-visualstudio-community.webp"
+   "icon": "icons/microsoft-visualstudio-community.webp",
+   "popular": 1021
   },
   "Anysphere.Cursor": {
    "version": "3.37.9",
@@ -3264,7 +3648,8 @@
     "x64": 188242776,
     "arm64": 178854320
    },
-   "icon": "icons/anysphere-cursor.webp"
+   "icon": "icons/anysphere-cursor.webp",
+   "popular": 1223
   },
   "Notepad++.Notepad++": {
    "version": "8.9.9.1",
@@ -3274,7 +3659,8 @@
     "x86": 6897152,
     "arm64": 6717024
    },
-   "icon": "icons/notepad-notepad.webp"
+   "icon": "icons/notepad-notepad.webp",
+   "popular": 5367
   },
   "JetBrains.PyCharm": {
    "version": "2026.3.2",
@@ -3283,7 +3669,8 @@
     "x64": 1109023648,
     "arm64": 1103131464
    },
-   "icon": "icons/jetbrains-pycharm.webp"
+   "icon": "icons/jetbrains-pycharm.webp",
+   "popular": 238
   },
   "JetBrains.IntelliJIDEA": {
    "version": "2026.3.2",
@@ -3292,7 +3679,8 @@
     "x64": 1313128080,
     "arm64": 1308376416
    },
-   "icon": "icons/jetbrains-intellijidea.webp"
+   "icon": "icons/jetbrains-intellijidea.webp",
+   "popular": 185
   },
   "Google.AndroidStudio": {
    "version": "2026.2.3.7",
@@ -3300,7 +3688,8 @@
    "arch": {
     "x64": 1517395294
    },
-   "icon": "icons/google-androidstudio.webp"
+   "icon": "icons/google-androidstudio.webp",
+   "popular": 805
   },
   "JetBrains.WebStorm": {
    "version": "2026.3.2",
@@ -3309,7 +3698,8 @@
     "x64": 1025384408,
     "arm64": 1020632520
    },
-   "icon": "icons/jetbrains-webstorm.webp"
+   "icon": "icons/jetbrains-webstorm.webp",
+   "popular": 26
   },
   "JetBrains.PhpStorm": {
    "version": "2026.3.2",
@@ -3318,7 +3708,8 @@
     "x64": 992176888,
     "arm64": 987424040
    },
-   "icon": "icons/jetbrains-phpstorm.webp"
+   "icon": "icons/jetbrains-phpstorm.webp",
+   "popular": 14
   },
   "JetBrains.Rider": {
    "version": "2026.3.2.1",
@@ -3327,7 +3718,8 @@
     "x64": 2080037400,
     "arm64": 2038447512
    },
-   "icon": "icons/jetbrains-rider.webp"
+   "icon": "icons/jetbrains-rider.webp",
+   "popular": 94
   },
   "JetBrains.CLion": {
    "version": "2026.3.2",
@@ -3336,7 +3728,8 @@
     "x64": 1896127392,
     "arm64": 1846215144
    },
-   "icon": "icons/jetbrains-clion.webp"
+   "icon": "icons/jetbrains-clion.webp",
+   "popular": 53
   },
   "JetBrains.Toolbox": {
    "version": "3.10.2.0",
@@ -3345,7 +3738,8 @@
     "x64": 218640272,
     "arm64": 257957792
    },
-   "icon": "icons/jetbrains-toolbox.webp"
+   "icon": "icons/jetbrains-toolbox.webp",
+   "popular": 258
   },
   "SublimeHQ.SublimeText.4": {
    "version": "4.0.0.421500",
@@ -3353,7 +3747,8 @@
    "arch": {
     "x64": 21975760
    },
-   "icon": "icons/sublimehq-sublimetext-4.webp"
+   "icon": "icons/sublimehq-sublimetext-4.webp",
+   "popular": 432
   },
   "ZedIndustries.Zed": {
    "version": "1.33.0",
@@ -3362,7 +3757,8 @@
     "x64": 71222488,
     "arm64": 62748832
    },
-   "icon": "icons/zedindustries-zed.webp"
+   "icon": "icons/zedindustries-zed.webp",
+   "popular": 882
   },
   "Google.AntigravityIDE": {
    "version": "2.10.0",
@@ -3371,7 +3767,8 @@
     "x64": 199339802,
     "arm64": 193325818
    },
-   "icon": "icons/google-antigravityide.webp"
+   "icon": "icons/google-antigravityide.webp",
+   "popular": 763
   },
   "ArduinoSA.IDE.stable": {
    "version": "2.3.11",
@@ -3379,7 +3776,8 @@
    "arch": {
     "x64": 169410560
    },
-   "icon": "icons/arduinosa-ide-stable.webp"
+   "icon": "icons/arduinosa-ide-stable.webp",
+   "popular": 376
   },
   "Neovim.Neovim": {
    "version": "0.13.0",
@@ -3388,7 +3786,8 @@
     "x64": 12942297,
     "arm64": 13491160
    },
-   "icon": "icons/neovim-neovim.webp"
+   "icon": "icons/neovim-neovim.webp",
+   "popular": 423
   },
   "Unity.UnityHub": {
    "version": "4.0.4.65535",
@@ -3397,7 +3796,8 @@
     "x64": 62111495,
     "arm64": 59010375
    },
-   "icon": "icons/unity-unityhub.webp"
+   "icon": "icons/unity-unityhub.webp",
+   "popular": 315
   },
   "GodotEngine.GodotEngine": {
    "version": "4.8",
@@ -3407,7 +3807,8 @@
     "x86": 72551845,
     "arm64": 70380193
    },
-   "icon": "icons/godotengine-godotengine.webp"
+   "icon": "icons/godotengine-godotengine.webp",
+   "popular": 432
   },
   "Posit.RStudio": {
    "version": "2026.12.1+304",
@@ -3415,7 +3816,8 @@
    "arch": {
     "x64": 381245080
    },
-   "icon": "icons/posit-rstudio.webp"
+   "icon": "icons/posit-rstudio.webp",
+   "popular": 233
   },
   "Git.Git": {
    "version": "2.56.1.2",
@@ -3424,7 +3826,8 @@
     "x64": 75244576,
     "arm64": 72881112
    },
-   "icon": "icons/git-git.webp"
+   "icon": "icons/git-git.webp",
+   "popular": 5364
   },
   "GitHub.GitHubDesktop": {
    "version": "4.0.1",
@@ -3433,7 +3836,8 @@
     "x64": 289211168,
     "arm64": 288894752
    },
-   "icon": "icons/github-githubdesktop.webp"
+   "icon": "icons/github-githubdesktop.webp",
+   "popular": 1433
   },
   "GitHub.cli": {
    "version": "2.108.0",
@@ -3443,7 +3847,8 @@
     "x86": 15044608,
     "arm64": 14032896
    },
-   "icon": "icons/github-cli.webp"
+   "icon": "icons/github-cli.webp",
+   "popular": 1032
   },
   "TortoiseGit.TortoiseGit": {
    "version": "2.19.1.0",
@@ -3453,7 +3858,8 @@
     "x86": 15753216,
     "arm64": 15515648
    },
-   "icon": "icons/tortoisegit-tortoisegit.webp"
+   "icon": "icons/tortoisegit-tortoisegit.webp",
+   "popular": 70
   },
   "Fork.Fork": {
    "version": "2.25.0",
@@ -3461,7 +3867,8 @@
    "arch": {
     "x64": 70800544
    },
-   "icon": "icons/fork-fork.webp"
+   "icon": "icons/fork-fork.webp",
+   "popular": 139
   },
   "Atlassian.Sourcetree": {
    "version": "3.4.34",
@@ -3469,7 +3876,8 @@
    "arch": {
     "any": 25407144
    },
-   "icon": "icons/atlassian-sourcetree.webp"
+   "icon": "icons/atlassian-sourcetree.webp",
+   "popular": 157
   },
   "Axosoft.GitKraken": {
    "version": "12.8.0",
@@ -3477,7 +3885,8 @@
    "arch": {
     "x64": 394077616
    },
-   "icon": "icons/axosoft-gitkraken.webp"
+   "icon": "icons/axosoft-gitkraken.webp",
+   "popular": 54
   },
   "WinMerge.WinMerge": {
    "version": "2.16.60.2",
@@ -3490,7 +3899,8 @@
    "auto": {
     "arm64": "x64"
    },
-   "icon": "icons/winmerge-winmerge.webp"
+   "icon": "icons/winmerge-winmerge.webp",
+   "popular": 578
   },
   "JesseDuffield.lazygit": {
    "version": "0.68.0",
@@ -3500,7 +3910,8 @@
     "x86": 7899829,
     "arm64": 7270710
    },
-   "icon": "icons/jesseduffield-lazygit.webp"
+   "icon": "icons/jesseduffield-lazygit.webp",
+   "popular": 115
   },
   "GitExtensionsTeam.GitExtensions": {
    "version": "7.2.1.7",
@@ -3509,7 +3920,8 @@
     "x64": 26427392,
     "arm64": 25985024
    },
-   "icon": "icons/gitextensionsteam-gitextensions.webp"
+   "icon": "icons/gitextensionsteam-gitextensions.webp",
+   "popular": 98
   },
   "Python.Python.3.15": {
    "version": "3.15.3",
@@ -3519,7 +3931,8 @@
     "x86": 34082664,
     "arm64": 35218368
    },
-   "icon": "icons/python-python-3-15.webp"
+   "icon": "icons/python-python-3-15.webp",
+   "popular": 324
   },
   "OpenJS.NodeJS.LTS": {
    "version": "26.15.1",
@@ -3528,7 +3941,8 @@
     "x64": 36802560,
     "arm64": 32636928
    },
-   "icon": "icons/openjs-nodejs-lts.webp"
+   "icon": "icons/openjs-nodejs-lts.webp",
+   "popular": 4618
   },
   "EclipseAdoptium.Temurin.25.JDK": {
    "version": "25.0.5.102",
@@ -3536,7 +3950,8 @@
    "arch": {
     "x64": 116097024
    },
-   "icon": "icons/eclipseadoptium-temurin-25-jdk.webp"
+   "icon": "icons/eclipseadoptium-temurin-25-jdk.webp",
+   "popular": 632
   },
   "Python.Python.3.14": {
    "version": "3.14.11",
@@ -3546,7 +3961,8 @@
     "x86": 31828984,
     "arm64": 32759592
    },
-   "icon": "icons/python-python-3-14.webp"
+   "icon": "icons/python-python-3-14.webp",
+   "popular": 5629
   },
   "Microsoft.DotNet.SDK.10": {
    "version": "10.0.405",
@@ -3556,7 +3972,8 @@
     "x86": 205820624,
     "arm64": 206686728
    },
-   "icon": "icons/microsoft-dotnet-sdk-10.webp"
+   "icon": "icons/microsoft-dotnet-sdk-10.webp",
+   "popular": 2121
   },
   "GoLang.Go": {
    "version": "1.27.5",
@@ -3566,7 +3983,8 @@
     "x86": 62627458,
     "arm64": 61573834
    },
-   "icon": "icons/golang-go.webp"
+   "icon": "icons/golang-go.webp",
+   "popular": 1178
   },
   "Rustlang.Rustup": {
    "version": "1.29.3",
@@ -3576,7 +3994,9 @@
     "x86": 9997824,
     "arm64": 11361792
    },
-   "icon": "icons/rustlang-rustup.webp"
+   "icon": "icons/rustlang-rustup.webp",
+   "plate": true,
+   "popular": 545
   },
   "Microsoft.VisualStudio.BuildTools": {
    "version": "18.13.2",
@@ -3584,7 +4004,8 @@
    "arch": {
     "x64": 6027480
    },
-   "icon": "icons/microsoft-visualstudio-buildtools.webp"
+   "icon": "icons/microsoft-visualstudio-buildtools.webp",
+   "popular": 1209
   },
   "EclipseAdoptium.Temurin.21.JDK": {
    "version": "21.0.13.102",
@@ -3592,7 +4013,8 @@
    "arch": {
     "x64": 179687424
    },
-   "icon": "icons/eclipseadoptium-temurin-21-jdk.webp"
+   "icon": "icons/eclipseadoptium-temurin-21-jdk.webp",
+   "popular": 443
   },
   "Microsoft.DotNet.SDK.11": {
    "version": "11.0.101",
@@ -3602,7 +4024,8 @@
     "x86": 217614408,
     "arm64": 219735528
    },
-   "icon": "icons/microsoft-dotnet-sdk-11.webp"
+   "icon": "icons/microsoft-dotnet-sdk-11.webp",
+   "popular": 187
   },
   "PHP.PHP.8.6": {
    "version": "8.6.1",
@@ -3611,7 +4034,8 @@
     "x64": 39628417,
     "x86": 34747363
    },
-   "icon": "icons/php-php-8-6.webp"
+   "icon": "icons/php-php-8-6.webp",
+   "popular": 179
   },
   "MSYS2.MSYS2": {
    "version": "20261216",
@@ -3620,7 +4044,8 @@
     "x64": 85310832,
     "arm64": 80863584
    },
-   "icon": "icons/msys2-msys2.webp"
+   "icon": "icons/msys2-msys2.webp",
+   "popular": 325
   },
   "Kitware.CMake": {
    "version": "4.5.2",
@@ -3630,7 +4055,8 @@
     "x86": 38023168,
     "arm64": 38297600
    },
-   "icon": "icons/kitware-cmake.webp"
+   "icon": "icons/kitware-cmake.webp",
+   "popular": 388
   },
   "AuthorSoftware.NVMWindows": {
    "version": "2.1.0",
@@ -3639,7 +4065,8 @@
     "x64": 11276952,
     "arm64": 10305184
    },
-   "icon": "icons/authorsoftware-nvmwindows.webp"
+   "icon": "icons/authorsoftware-nvmwindows.webp",
+   "popular": 454
   },
   "astral-sh.uv": {
    "version": "0.14.0",
@@ -3649,7 +4076,8 @@
     "x86": 16597018,
     "arm64": 16033577
    },
-   "icon": "icons/astral-sh-uv.webp"
+   "icon": "icons/astral-sh-uv.webp",
+   "popular": 3417
   },
   "Anaconda.Miniconda3": {
    "version": "py314_26.10.0-0",
@@ -3658,7 +4086,8 @@
     "x64": 165537176,
     "arm64": 172618280
    },
-   "icon": "icons/anaconda-miniconda3.webp"
+   "icon": "icons/anaconda-miniconda3.webp",
+   "popular": 147
   },
   "LLVM.LLVM": {
    "version": "23.1.7",
@@ -3667,7 +4096,8 @@
     "x64": 639592177,
     "arm64": 577933467
    },
-   "icon": "icons/llvm-llvm.webp"
+   "icon": "icons/llvm-llvm.webp",
+   "popular": 452
   },
   "Oven-sh.Bun": {
    "version": "1.5.0",
@@ -3676,7 +4106,8 @@
     "x64": 81664439,
     "arm64": 77585480
    },
-   "icon": "icons/oven-sh-bun.webp"
+   "icon": "icons/oven-sh-bun.webp",
+   "popular": 743
   },
   "RProject.R": {
    "version": "4.6.2",
@@ -3684,7 +4115,8 @@
    "arch": {
     "x64": 91363600
    },
-   "icon": "icons/rproject-r.webp"
+   "icon": "icons/rproject-r.webp",
+   "popular": 108
   },
   "RubyInstallerTeam.RubyWithDevKit.4.0": {
    "version": "4.0.10-1",
@@ -3693,7 +4125,8 @@
     "x64": 139536632,
     "arm64": 196060568
    },
-   "icon": "icons/rubyinstallerteam-rubywithdevkit-4-0.webp"
+   "icon": "icons/rubyinstallerteam-rubywithdevkit-4-0.webp",
+   "popular": 70
   },
   "postman": {
    "arch": {
@@ -3702,7 +4135,8 @@
    },
    "version": "12.42.3",
    "publisher": "Postman",
-   "icon": "icons/postman.webp"
+   "icon": "icons/postman.webp",
+   "popular": 783
   },
   "DBeaver.DBeaver.Community": {
    "version": "26.3.1",
@@ -3716,7 +4150,8 @@
      "x64"
     ]
    },
-   "icon": "icons/dbeaver-dbeaver-community.webp"
+   "icon": "icons/dbeaver-dbeaver-community.webp",
+   "popular": 802
   },
   "PostgreSQL.PostgreSQL.18": {
    "version": "18.7-4",
@@ -3724,7 +4159,8 @@
    "arch": {
     "x64": 419027296
    },
-   "icon": "icons/postgresql-postgresql-18.webp"
+   "icon": "icons/postgresql-postgresql-18.webp",
+   "popular": 757
   },
   "Microsoft.SQLServerManagementStudio.22": {
    "version": "22.13.2",
@@ -3732,7 +4168,8 @@
    "arch": {
     "x64": 6027504
    },
-   "icon": "icons/microsoft-sqlservermanagementstudio-22.webp"
+   "icon": "icons/microsoft-sqlservermanagementstudio-22.webp",
+   "popular": 1227
   },
   "HeidiSQL.HeidiSQL": {
    "version": "12.23.0.7453",
@@ -3740,7 +4177,8 @@
    "arch": {
     "x64": 18270872
    },
-   "icon": "icons/heidisql-heidisql.webp"
+   "icon": "icons/heidisql-heidisql.webp",
+   "popular": 96
   },
   "PostgreSQL.pgAdmin": {
    "version": "9.20",
@@ -3748,7 +4186,8 @@
    "arch": {
     "x64": 236769176
    },
-   "icon": "icons/postgresql-pgadmin.webp"
+   "icon": "icons/postgresql-pgadmin.webp",
+   "popular": 150
   },
   "Oracle.MySQLWorkbench": {
    "version": "26.10.0.1",
@@ -3756,7 +4195,8 @@
    "arch": {
     "x64": 287358976
    },
-   "icon": "icons/oracle-mysqlworkbench.webp"
+   "icon": "icons/oracle-mysqlworkbench.webp",
+   "popular": 545
   },
   "MongoDB.Compass.Full": {
    "version": "1.55.0",
@@ -3764,7 +4204,8 @@
    "arch": {
     "x64": 207519744
    },
-   "icon": "icons/mongodb-compass-full.webp"
+   "icon": "icons/mongodb-compass-full.webp",
+   "popular": 62
   },
   "DBBrowserForSQLite.DBBrowserForSQLite": {
    "version": "3.13.1",
@@ -3774,7 +4215,8 @@
     "x86": 17891328,
     "arm64": 19156992
    },
-   "icon": "icons/dbbrowserforsqlite-dbbrowserforsqlite.webp"
+   "icon": "icons/dbbrowserforsqlite-dbbrowserforsqlite.webp",
+   "popular": 173
   },
   "Insomnia.Insomnia": {
    "version": "13.5.0",
@@ -3782,7 +4224,8 @@
    "arch": {
     "x64": 675316416
    },
-   "icon": "icons/insomnia-insomnia.webp"
+   "icon": "icons/insomnia-insomnia.webp",
+   "popular": 106
   },
   "Bruno.Bruno": {
    "version": "4.4.0",
@@ -3791,7 +4234,8 @@
     "x64": 149932640,
     "arm64": 145312152
    },
-   "icon": "icons/bruno-bruno.webp"
+   "icon": "icons/bruno-bruno.webp",
+   "popular": 626
   },
   "Telerik.Fiddler.Classic": {
    "version": "6.0.20262.10021",
@@ -3799,7 +4243,8 @@
    "arch": {
     "any": 4824784
    },
-   "icon": "icons/telerik-fiddler-classic.webp"
+   "icon": "icons/telerik-fiddler-classic.webp",
+   "popular": 30
   },
   "LeNgocKhoa.Laragon": {
    "version": "8.11.0",
@@ -3807,7 +4252,8 @@
    "arch": {
     "x86": 242989552
    },
-   "icon": "icons/lengockhoa-laragon.webp"
+   "icon": "icons/lengockhoa-laragon.webp",
+   "popular": 36
   },
   "RedisInsight.RedisInsight": {
    "version": "3.12.0",
@@ -3815,7 +4261,8 @@
    "arch": {
     "x64": 134719544
    },
-   "icon": "icons/redisinsight-redisinsight.webp"
+   "icon": "icons/redisinsight-redisinsight.webp",
+   "popular": 115
   },
   "Docker.DockerDesktop": {
    "version": "4.103.0",
@@ -3824,7 +4271,8 @@
     "x64": 619714480,
     "arm64": 563188144
    },
-   "icon": "icons/docker-dockerdesktop.webp"
+   "icon": "icons/docker-dockerdesktop.webp",
+   "popular": 2055
   },
   "Oracle.VirtualBox": {
    "version": "7.2.24",
@@ -3832,7 +4280,8 @@
    "arch": {
     "x64": 178092640
    },
-   "icon": "icons/oracle-virtualbox.webp"
+   "icon": "icons/oracle-virtualbox.webp",
+   "popular": 789
   },
   "Microsoft.WSL": {
    "version": "3.0.5",
@@ -3840,7 +4289,8 @@
    "arch": {
     "any": 712442507
    },
-   "icon": "icons/microsoft-wsl.webp"
+   "icon": "icons/microsoft-wsl.webp",
+   "popular": 809
   },
   "Canonical.Ubuntu.2404": {
    "version": "2404.0.5.0",
@@ -3848,7 +4298,8 @@
    "arch": {
     "any": 699830531
    },
-   "icon": "icons/canonical-ubuntu-2404.webp"
+   "icon": "icons/canonical-ubuntu-2404.webp",
+   "popular": 140
   },
   "RedHat.Podman-Desktop": {
    "version": "1.31.0",
@@ -3857,7 +4308,8 @@
     "x64": 166615536,
     "arm64": 159180496
    },
-   "icon": "icons/redhat-podman-desktop.webp"
+   "icon": "icons/redhat-podman-desktop.webp",
+   "popular": 115
   },
   "Kubernetes.kubectl": {
    "version": "1.38.0",
@@ -3867,7 +4319,8 @@
     "x86": 59501568,
     "arm64": 57180672
    },
-   "icon": "icons/kubernetes-kubectl.webp"
+   "icon": "icons/kubernetes-kubectl.webp",
+   "popular": 126
   },
   "SUSE.RancherDesktop": {
    "version": "1.25.0",
@@ -3875,7 +4328,8 @@
    "arch": {
     "x64": 710930432
    },
-   "icon": "icons/suse-rancherdesktop.webp"
+   "icon": "icons/suse-rancherdesktop.webp",
+   "popular": 62
   },
   "Kubernetes.minikube": {
    "version": "1.39.0",
@@ -3883,7 +4337,8 @@
    "arch": {
     "x64": 54308621
    },
-   "icon": "icons/kubernetes-minikube.webp"
+   "icon": "icons/kubernetes-minikube.webp",
+   "popular": 9
   },
   "Helm.Helm": {
    "version": "4.3.3",
@@ -3892,7 +4347,8 @@
     "x64": 20873210,
     "arm64": 18091906
    },
-   "icon": "icons/helm-helm.webp"
+   "icon": "icons/helm-helm.webp",
+   "popular": 146
   },
   "Freelensapp.Freelens": {
    "version": "2.2.0",
@@ -3901,7 +4357,8 @@
     "x64": 176434048,
     "arm64": 166275632
    },
-   "icon": "icons/freelensapp-freelens.webp"
+   "icon": "icons/freelensapp-freelens.webp",
+   "popular": 985
   },
   "SoftwareFreedomConservancy.QEMU": {
    "version": "11.2.0",
@@ -3910,7 +4367,8 @@
     "x64": 199224856,
     "arm64": 153125961
    },
-   "icon": "icons/softwarefreedomconservancy-qemu.webp"
+   "icon": "icons/softwarefreedomconservancy-qemu.webp",
+   "popular": 215
   },
   "Microsoft.WindowsTerminal": {
    "version": "1.25.3551.0",
@@ -3918,7 +4376,8 @@
    "arch": {
     "any": 23815669
    },
-   "icon": "icons/microsoft-windowsterminal.webp"
+   "icon": "icons/microsoft-windowsterminal.webp",
+   "popular": 3320
   },
   "Microsoft.PowerShell": {
    "version": "7.7.1.0",
@@ -3926,7 +4385,8 @@
    "arch": {
     "any": 369499509
    },
-   "icon": "icons/microsoft-powershell.webp"
+   "icon": "icons/microsoft-powershell.webp",
+   "popular": 2574
   },
   "JanDeDobbeleer.OhMyPosh": {
    "version": "33.6.1",
@@ -3935,7 +4395,8 @@
     "x64": 6158384,
     "arm64": 5499043
    },
-   "icon": "icons/jandedobbeleer-ohmyposh.webp"
+   "icon": "icons/jandedobbeleer-ohmyposh.webp",
+   "popular": 410
   },
   "junegunn.fzf": {
    "version": "0.77.0",
@@ -3944,7 +4405,8 @@
     "x64": 2215936,
     "arm64": 2011136
    },
-   "icon": "icons/junegunn-fzf.webp"
+   "icon": "icons/junegunn-fzf.webp",
+   "popular": 348
   },
   "BurntSushi.ripgrep.MSVC": {
    "version": "16.0.0",
@@ -3953,7 +4415,8 @@
     "x64": 1782487,
     "x86": 1631464,
     "arm64": 1672586
-   }
+   },
+   "popular": 743
   },
   "jqlang.jq": {
    "version": "1.8.2",
@@ -3963,7 +4426,8 @@
     "x86": 1082368,
     "arm64": 973312
    },
-   "icon": "icons/jqlang-jq.webp"
+   "icon": "icons/jqlang-jq.webp",
+   "popular": 605
   },
   "Starship.Starship": {
    "version": "1.28.1",
@@ -3973,7 +4437,8 @@
     "x86": 6144000,
     "arm64": 6234112
    },
-   "icon": "icons/starship-starship.webp"
+   "icon": "icons/starship-starship.webp",
+   "popular": 202
   },
   "gerardog.gsudo": {
    "version": "2.6.1",
@@ -3983,7 +4448,8 @@
     "x86": 1847296,
     "arm64": 1966080
    },
-   "icon": "icons/gerardog-gsudo.webp"
+   "icon": "icons/gerardog-gsudo.webp",
+   "popular": 73
   },
   "ajeetdsouza.zoxide": {
    "version": "0.11.0",
@@ -3992,7 +4458,8 @@
     "x64": 578744,
     "arm64": 537110
    },
-   "icon": "icons/ajeetdsouza-zoxide.webp"
+   "icon": "icons/ajeetdsouza-zoxide.webp",
+   "popular": 151
   },
   "sharkdp.bat": {
    "version": "0.27.0",
@@ -4001,7 +4468,8 @@
     "x64": 4014447,
     "x86": 3773283,
     "arm64": 3828480
-   }
+   },
+   "popular": 109
   },
   "sharkdp.fd": {
    "version": "10.5.2",
@@ -4011,7 +4479,8 @@
     "x86": 1408275,
     "arm64": 1388549
    },
-   "icon": "icons/sharkdp-fd.webp"
+   "icon": "icons/sharkdp-fd.webp",
+   "popular": 269
   },
   "Fastfetch-cli.Fastfetch": {
    "version": "2.74.0",
@@ -4020,7 +4489,8 @@
     "x64": 1535797,
     "arm64": 1440131
    },
-   "icon": "icons/fastfetch-cli-fastfetch.webp"
+   "icon": "icons/fastfetch-cli-fastfetch.webp",
+   "popular": 916
   },
   "Eugeny.Tabby": {
    "version": "1.0.238",
@@ -4029,7 +4499,8 @@
     "x64": 169744184,
     "arm64": 150590024
    },
-   "icon": "icons/eugeny-tabby.webp"
+   "icon": "icons/eugeny-tabby.webp",
+   "popular": 170
   },
   "Warp.Warp": {
    "version": "v0.2026.12.16.08.18.stable_00",
@@ -4038,7 +4509,8 @@
     "x64": null,
     "arm64": null
    },
-   "icon": "icons/warp-warp.webp"
+   "icon": "icons/warp-warp.webp",
+   "popular": 207
   }
  }
 }

@@ -47,7 +47,12 @@ for (const p of packs) {
   if (new Set(p.apps).size !== p.apps.length) errors.push(`Набор «${p.name}»: повторы`);
   for (const id of p.apps) if (!seen.has(id)) errors.push(`Набор «${p.name}»: нет программы ${id}`);
 }
-// С --exact winget сравнивает запрос не только с ID, но и с именем и псевдонимом чужих пакетов.
+const { near, downloads } = readJson('catalog/popularity.json');
+for (const id of [...Object.keys(near), ...Object.keys(downloads)]) if (!seen.has(id)) warnings.push(`popularity.json: в каталоге нет программы ${id}, строку можно удалить`);
+for (const [id, other] of Object.entries(near)) if (!(other in downloads)) errors.push(`popularity.json: ${id} стоит рядом с ${other}, а у той нет числа`);
+const unranked = [...seen.keys()].filter((id) => !(id in near) && !(id in downloads));
+if (unranked.length) warnings.push(`нет в popularity.json, при сортировке будут в конце: ${unranked.join(', ')}`);
+// В команде одним вызовом ID идут без --id, и winget сравнивает их ещё с именами и псевдонимами чужих пакетов.
 const byName = new Map();
 for (const [id, name] of index) if (name) byName.set(name.toLowerCase(), id);
 for (const id of wingetIds.keys()) {

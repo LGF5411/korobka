@@ -1,10 +1,28 @@
-import { archChoices, buildCmdFile, buildPlan, decodeSet, encodeSet, fitsShell, isSafeId, joinLines, sizeFor, toItems } from './command.js';
+import { FORMATS, archChoices, buildCmdFile, buildPlan, decodeSet, encodeSet, fitsShell, isSafeId, joinLines, sizeFor, toItems } from './command.js';
 import { treemap, withFloor } from './treemap.js';
 
 const $ = (id) => document.getElementById(id);
 const SYSTEMS = ['x64', 'x86', 'arm64'];
 const ARCH_NAMES = { x64: 'x64', x86: 'x86', arm64: 'ARM64' };
-const OPTION_DEFAULTS = { silent: true, agree: true, noUpgrade: false, single: false };
+const OPTION_DEFAULTS = { silent: true, agree: true, noUpgrade: false, format: 'loop' };
+const FORMAT_NOTES = {
+  loop: 'Программы ставятся по очереди. Если одна не встанет, остальные всё равно установятся.',
+  lines: 'Каждая программа отдельной строкой, лишнюю легко удалить. Если Терминал переспросит про вставку нескольких строк, соглашайтесь.',
+  single: 'Самая короткая, нужен winget 1.5 или новее. Если winget не найдёт хоть одну программу, остальные из того же вызова тоже не поставит.',
+};
+/** Куда вставлять команду. Строку для cmd PowerShell не поймёт, а некоторые программы не ставятся от администратора. */
+const WHERE = {
+  powershell: {
+    admin: 'в Терминал (администратор)', user: 'в обычный Терминал, без прав администратора', inUser: 'в обычном Терминале',
+    openAdmin: 'Нажмите правой кнопкой на «Пуск» и выберите «Терминал (администратор)» или «Windows PowerShell (администратор)».',
+    openUser: 'Нажмите правой кнопкой на «Пуск» и выберите «Терминал» или «Windows PowerShell», без слова «администратор».',
+  },
+  cmd: {
+    admin: 'в командную строку (администратор)', user: 'в обычную командную строку, без прав администратора', inUser: 'в обычной командной строке',
+    openAdmin: 'Нажмите «Пуск», напечатайте cmd и выберите «Запуск от имени администратора».',
+    openUser: 'Нажмите «Пуск», напечатайте cmd и нажмите Enter.',
+  },
+};
 
 /** Небольшая замена createElement: текст всегда вставляется как текст, не как HTML. */
 function h(tag, props = {}, ...children) {
@@ -53,6 +71,8 @@ const prefer = new Map();     // разрядность, выбранная ещ
 let system = 'x64';
 let shell = 'powershell';
 let options = { ...OPTION_DEFAULTS };
+let sort = 'pick';            // порядок программ внутри категорий
+let popularOn = '';           // на какую дату собрана популярность
 
 const choicesOf = (app) => archChoices(app, system);
 const runnable = (app) => choicesOf(app) !== null;
@@ -86,7 +106,7 @@ async function detectSystem() {
 function icon(app, size = 44) {
   const letter = () => h('span', { class: 'ic letter', 'aria-hidden': 'true' }, (app.name.match(/[\p{L}\p{N}]/u) ?? ['?'])[0].toUpperCase());
   if (!app.icon) return letter();
-  const img = h('img', { class: 'ic', src: app.icon, alt: '', width: size, height: size, loading: 'lazy', decoding: 'async' });
+  const img = h('img', { class: app.plate ? 'ic plate' : 'ic', src: app.icon, alt: '', width: size, height: size, loading: 'lazy', decoding: 'async' });
   img.addEventListener('error', () => img.replaceWith(letter()), { once: true });
   return img;
 }
@@ -199,9 +219,9 @@ function renderCatalog() {
       for (const key of touched) toggle(key, on, { quiet: true });
       changed(touched);
     } });
+    cat.list = h('ul', { class: 'apps' }, list);
     const section = h('section', { class: 'cat', id: `c-${cat.slug}`, 'aria-labelledby': `t-${cat.slug}` },
-      h('div', { class: 'head' }, h('h2', { id: `t-${cat.slug}` }, cat.name), all),
-      h('ul', { class: 'apps' }, list));
+      h('div', { class: 'head' }, h('h2', { id: `t-${cat.slug}` }, cat.name), all), cat.list);
     cat.section = section;
     cat.rows = list;
     cat.badge = h('b', { hidden: true });
@@ -232,16 +252,67 @@ function renderCatalog() {
   for (const m of marks) io.observe(m.section);
 }
 
+/* ---------- Порядок ---------- */
+/** Точный размер, потом «от …» (сколько докачается, неизвестно), потом без размера. */
+const sizeGroup = (app) => (!runnable(app) || sizeOf(app) == null ? 2 : app.web ? 1 : 0);
+const bySize = (sign) => (a, b) => sizeGroup(a) - sizeGroup(b) || sign * ((sizeOf(a) ?? 0) - (sizeOf(b) ?? 0));
+const SORTS = {
+  pick: { note: '' },
+  popular: {
+    get note() { return `Внутри каждой категории, по загрузкам через winstall.app на ${popularOn}. Для программ из Microsoft Store и программ Яндекса место примерное, программы без данных в конце.`; },
+    compare: (a, b) => (b.popular ?? -1) - (a.popular ?? -1),
+  },
+  light: { note: 'Внутри каждой категории сначала лёгкие. Программы с пометкой «от» стоят ниже: они докачивают остальное, и полный размер неизвестен.', compare: bySize(1) },
+  heavy: { note: 'Внутри каждой категории сначала тяжёлые. Программы с пометкой «от» стоят ниже: они докачивают остальное, и полный размер неизвестен.', compare: bySize(-1) },
+};
+/** Переставляет программы внутри категорий. При смене разрядности одной программы не вызывается: строка убежала бы из-под руки. */
+function arrange() {
+  const { note, compare } = SORTS[sort];
+  for (const cat of categories) cat.list.append(...(compare ? [...cat.rows].sort((a, b) => compare(a.app, b.app)) : cat.rows));
+  $('sort-note').textContent = note;
+  $('sort-note').hidden = !note;
+}
+
 /* ---------- Наборы ---------- */
+let openPack = null;
+
+/** Состав открывается под своим рядом карточек, во всю ширину: сами карточки не сдвигаются и дыр в сетке нет. */
+function placePanel() {
+  if (!openPack) return;
+  const { card, panel } = openPack;
+  const columns = getComputedStyle($('pack-grid')).gridTemplateColumns.split(' ').length;
+  const row = Math.floor(packs.indexOf(openPack) / columns);
+  panel.style.order = Math.min((row + 1) * columns, packs.length) * 2 - 1;
+  panel.style.setProperty('--notch', `${card.offsetLeft - $('pack-grid').offsetLeft + card.offsetWidth / 2}px`);
+}
+function showPack(pack) {
+  const was = openPack;
+  const top = pack?.card.getBoundingClientRect().top;
+  openPack = pack;
+  for (const p of [was, pack]) {
+    if (!p) continue;
+    const on = p === pack;
+    p.panel.hidden = !on;
+    p.card.classList.toggle('is-open', on);
+    p.opener.setAttribute('aria-expanded', String(on));
+  }
+  placePanel();
+  if (!pack) return;
+  // Закрылся состав набора выше: возвращаем карточку туда, где на неё нажали, и показываем её состав.
+  scrollBy(0, pack.card.getBoundingClientRect().top - top);
+  // Карточка была выше экрана (пришли из сообщения): показываем состав с начала, а не с конца.
+  pack.panel.scrollIntoView({ block: top < 0 ? 'start' : 'nearest' });
+}
+
 function renderPacks() {
   for (const pack of packs) {
     // Шесть одинаковых значков Visual C++ ничего не говорят о наборе: из каждой серии версий берём один
     const kinds = [...new Map([...pack.apps].reverse().map((a) => [a.name.replace(/\s*\d.*$/, ''), a])).values()].reverse();
-    const strip = h('div', { class: 'strip', 'aria-hidden': 'true' }, kinds.slice(0, 9).map((a) => icon(a, 26)));
-    const weight = h('div', { class: 'pack-weight' });
+    const strip = h('div', { class: 'strip', 'aria-hidden': 'true' }, kinds.map((a) => icon(a, 26)));
+    const weight = h('span', { class: 'pack-weight' });
+    const count = h('span', { class: 'pack-count' });
     const add = h('button', { type: 'button' });
-    const listId = `pack-${pack.slug}`;
-    const open = h('button', { type: 'button', class: 'soft', 'aria-expanded': 'false', 'aria-controls': listId }, 'Состав');
+    const panelId = `pack-${pack.slug}`;
     const items = pack.apps.map((app) => {
       const box = h('input', { type: 'checkbox', onchange: () => toggle(app.id, box.checked) });
       const size = h('span', { class: 'size' });
@@ -253,30 +324,32 @@ function renderPacks() {
       };
       return el;
     });
-    const list = h('div', { class: 'pack-list', id: listId, hidden: true }, items);
-    const card = h('article', { class: 'pack', 'aria-label': pack.name },
-      h('div', {}, h('h3', {}, pack.name), h('p', {}, pack.desc)), strip, list,
-      h('div', { class: 'pack-foot' }, weight, h('div', { class: 'pack-buttons' }, open, add)));
-    const setOpen = (on) => {
-      list.hidden = !on;
-      card.classList.toggle('is-open', on);
-      open.setAttribute('aria-expanded', String(on));
-      open.textContent = on ? 'Свернуть' : 'Состав';
-    };
-    open.addEventListener('click', () => setOpen(list.hidden));
+    // Название — кнопка, которая накрывает всю карточку: нажатие в любом месте показывает состав.
+    pack.opener = h('button', { type: 'button', class: 'pack-open', 'aria-expanded': 'false', 'aria-controls': panelId, onclick: () => showPack(openPack === pack ? null : pack) }, pack.name);
+    pack.panel = h('div', { class: 'pack-panel', id: panelId, role: 'group', 'aria-label': `Состав набора «${pack.name}»`, hidden: true }, items);
+    pack.card = h('article', { class: 'pack' }, h('h3', {}, pack.opener), h('p', {}, pack.desc), strip,
+      h('div', { class: 'pack-foot' }, h('div', { class: 'pack-info' }, weight, count), add));
+    pack.card.style.order = packs.indexOf(pack) * 2;
     const usable = () => pack.apps.filter(runnable);
     const isFull = (p) => p.apps.filter(runnable).every((a) => selected.has(a.id));
     pack.add = () => {
       const missing = usable().filter((a) => !selected.has(a.id)).map((a) => a.id);
       for (const key of missing) toggle(key, true, { quiet: true });
       changed(missing);
-      toast(`Набор «${pack.name}» в коробке`);
+      toast(`Набор «${pack.name}» в коробке`, openPack === pack ? null : 'Убрать лишнее', () => {
+        openBox(false);
+        leaveSearch();
+        showPack(pack);
+        pack.opener.focus({ preventScroll: true });
+      });
     };
     add.addEventListener('click', () => {
-      if (!isFull(pack)) { pack.add(); setOpen(true); return; }
+      if (!isFull(pack)) { pack.add(); return; }
       // Не трогаем то, что входит в другой набор, который тоже добавлен целиком.
       const keep = new Set(packs.filter((p) => p !== pack && isFull(p)).flatMap((p) => p.apps.map((a) => a.id)));
-      takeOut(pack.apps.map((a) => a.id).filter((k) => !keep.has(k)), `Набор «${pack.name}» убран`);
+      const extra = pack.apps.map((a) => a.id).filter((k) => selected.has(k) && !keep.has(k));
+      if (extra.length) takeOut(extra, `Набор «${pack.name}» убран`);
+      else toast('Эти программы входят и в другие добавленные наборы, поэтому остались в коробке.');
     });
     const own = new Set(pack.apps.map((a) => a.id));
     packViews.push({
@@ -285,15 +358,17 @@ function renderPacks() {
         const list = usable();
         const left = list.filter((a) => !selected.has(a.id)).length;
         const total = list.reduce((s, a) => s + (sizeOf(a) ?? 0), 0);
-        weight.replaceChildren(`${list.some((a) => a.web || sizeOf(a) == null) ? 'от ' : ''}${formatSize(total)}`, h('small', {}, programs(list.length)));
-        add.className = left ? 'yellow' : 'soft';
+        weight.replaceChildren(`${list.some((a) => a.web || sizeOf(a) == null) ? 'от ' : ''}${formatSize(total)}`);
+        count.textContent = programs(list.length);
+        add.className = left ? 'accent' : 'soft';
         add.textContent = !left ? 'Убрать' : left === list.length ? 'Добавить' : `Добавить ${left}`;
         add.setAttribute('aria-label', `${add.textContent}${left && left < list.length ? ' недостающих' : ''}: набор «${pack.name}»`);
         items.forEach((i) => i.sync());
       },
     });
-    $('pack-grid').append(card);
+    $('pack-grid').append(pack.card, pack.panel);
   }
+  new ResizeObserver(placePanel).observe($('pack-grid'));
 }
 
 /* ---------- Коробка ---------- */
@@ -391,16 +466,21 @@ function syncBox() {
   plan = buildPlan(items, options, shell);
   const onlyUser = !plan.admin.length && plan.user.length > 0;
   const main = onlyUser ? plan.user : plan.admin;
-  $('command').textContent = n ? joinLines(main, shell) : 'winget install …';
-  const fits = fitsShell(main, shell);
+  $('command').textContent = n ? joinLines(main, shell, options.format) : 'winget install …';
+  const fits = fitsShell(main, shell, options.format);
   $('too-long').hidden = fits;
   const names = list.filter((a) => a.noAdmin).map((a) => a.name).join(', ');
   $('user-part').hidden = !plan.user.length;
+  const where = WHERE[shell];
   $('user-note').textContent = onlyUser
-    ? `${names}: запускайте в обычном Терминале, без прав администратора.`
-    : `${names}: не ставится от администратора. Выполните отдельно в обычном Терминале:`;
+    ? `${names}: запускайте ${where.inUser}, без прав администратора.`
+    : `${names}: не ставится от администратора. Выполните отдельно ${where.inUser}:`;
+  $('howto-open').textContent = onlyUser ? where.openUser : where.openAdmin;
   $('user-command').hidden = $('copy-user').hidden = onlyUser;
-  $('user-command').textContent = joinLines(plan.user, shell);
+  $('user-command').textContent = joinLines(plan.user, shell, options.format);
+  // Вопрос о лицензии прочитал бы следующую вставленную строку как ответ, и та программа не поставилась бы.
+  $('format-note').textContent = FORMAT_NOTES[options.format]
+    + (options.format === 'lines' && !options.agree ? ' Включите «Принимать лицензии автоматически», иначе вопрос winget о лицензии собьёт следующие строки.' : '');
   for (const id of ['download', 'share']) $(id).disabled = !n;
   $('copy').disabled = !n || !fits;
 }
@@ -562,6 +642,7 @@ async function openSet(known, rest) {
     return;
   }
   const mine = unchecked;
+  if (!mine.length) return; // пока грузился индекс, набор заменили или очистили
   unchecked = [];
   for (const [key] of mine) if (customApp(key) && !selected.has(key)) selected.set(key, null);
   changed();
@@ -603,7 +684,7 @@ async function copyText(text, from) {
   }
 }
 async function copyCommand(lines, from, done) {
-  const ok = await copyText(joinLines(lines, shell), from);
+  const ok = await copyText(joinLines(lines, shell, options.format), from);
   toast(ok ? done : 'Браузер не дал скопировать. Команда выделена: нажмите Ctrl+C.');
   if (ok) $('howto').open = true;
 }
@@ -615,11 +696,16 @@ function shareUrl() {
   return url.href;
 }
 
+/** Переход к категории или набору отменяет поиск, иначе раздел может быть скрыт. */
+function leaveSearch() {
+  if (!$('search').value) return;
+  $('search').value = '';
+  search();
+}
+
 function bind() {
   $('search').addEventListener('input', search);
   $('more-next').addEventListener('click', showMore);
-  // Переход к категории отменяет поиск, иначе раздел может быть скрыт.
-  const leaveSearch = () => { if ($('search').value) { $('search').value = ''; search(); } };
   $('rail').addEventListener('click', leaveSearch);
   $('jump').addEventListener('change', () => { leaveSearch(); document.getElementById($('jump').value)?.scrollIntoView(); });
   document.addEventListener('keydown', (e) => {
@@ -631,6 +717,7 @@ function bind() {
     system = e.target.value;
     store.set('system', system);
     sync();
+    if (sort === 'light' || sort === 'heavy') arrange();
     const note = misfits();
     if (note) toast(note);
   });
@@ -642,6 +729,19 @@ function bind() {
       syncBox();
     });
   }
+  // Раскрытый раздел не должен остаться под закреплёнными кнопками. Каталог при этом стоит на месте.
+  for (const el of document.querySelectorAll('.box details')) {
+    el.addEventListener('toggle', () => {
+      if (!el.open) return;
+      const y = scrollY;
+      el.scrollIntoView({ block: 'nearest' });
+      scrollTo(scrollX, y);
+    });
+  }
+  $('format').value = options.format;
+  $('format').addEventListener('change', (e) => { options.format = e.target.value; store.set('options', options); syncBox(); });
+  $('sort').value = sort;
+  $('sort').addEventListener('change', (e) => { sort = e.target.value; store.set('sort', sort); arrange(); });
   for (const el of document.querySelectorAll('[name=shell]')) {
     el.checked = el.value === shell;
     el.addEventListener('change', () => { shell = el.value; store.set('shell', shell); syncBox(); });
@@ -652,12 +752,14 @@ function bind() {
     focusBox();
   });
   $('copy').addEventListener('click', () => {
-    const lines = plan.admin.length ? plan.admin : plan.user;
-    copyCommand(lines, $('command'), plan.admin.length
-      ? 'Команда скопирована. Вставьте её в Терминал (администратор).'
-      : 'Команда скопирована. Вставьте её в обычный Терминал.');
+    const where = WHERE[shell], admin = plan.admin.length > 0;
+    $('howto-open').textContent = admin ? where.openAdmin : where.openUser;
+    copyCommand(admin ? plan.admin : plan.user, $('command'), `Команда скопирована. Вставьте её ${admin ? where.admin : where.user}.`);
   });
-  $('copy-user').addEventListener('click', () => copyCommand(plan.user, $('user-command'), 'Скопировано. Вставьте в обычный Терминал, без прав администратора.'));
+  $('copy-user').addEventListener('click', () => {
+    $('howto-open').textContent = WHERE[shell].openUser; // инструкция откроется сама и должна говорить об этой команде
+    copyCommand(plan.user, $('user-command'), `Скопировано. Вставьте ${WHERE[shell].user}.`);
+  });
   $('download').addEventListener('click', () => {
     const blob = new Blob([buildCmdFile(currentItems(picked()), options)], { type: 'application/octet-stream' });
     const a = h('a', { href: URL.createObjectURL(blob), download: 'korobka-install.cmd' });
@@ -703,16 +805,22 @@ function bindShell() {
 
   const theme = $('theme');
   const dark = matchMedia('(prefers-color-scheme: dark)');
-  const isDark = () => (document.documentElement.dataset.theme ?? (dark.matches ? 'dark' : 'light')) === 'dark';
-  const label = () => { theme.textContent = isDark() ? 'Светлая тема' : 'Тёмная тема'; };
-  theme.addEventListener('click', () => {
-    const next = isDark() ? 'light' : 'dark';
+  let own = false;
+  try { own = ['light', 'dark'].includes(localStorage.getItem('box:theme')); } catch { /* хранилище закрыто */ }
+  const show = (next) => {
     document.documentElement.dataset.theme = next;
+    theme.textContent = next === 'dark' ? 'Светлая тема' : 'Тёмная тема';
+    document.querySelector('meta[name=theme-color]').content = getComputedStyle(document.documentElement).getPropertyValue('--side').trim();
+  };
+  theme.addEventListener('click', () => {
+    const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    show(next);
+    own = true;
     try { localStorage.setItem('box:theme', next); } catch { /* не запомним */ }
-    label();
   });
-  dark.addEventListener('change', label);
-  label();
+  // Пока человек не выбрал тему сам, следуем за системой.
+  dark.addEventListener('change', () => { if (!own) show(dark.matches ? 'dark' : 'light'); });
+  show(document.documentElement.dataset.theme);
 }
 
 /** Что из набора не поставить на выбранной Windows. */
@@ -756,12 +864,13 @@ async function openFromLink() {
   else toast(message);
 }
 
+const longDate = (day) => `${new Date(`${day}T00:00:00`).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' }).replace(/\s?г\.$/, '')} года`;
 function renderFooter(data) {
-  const date = new Date(`${data.updated}T00:00:00`).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
   const repo = location.hostname.match(/^([\w-]+)\.github\.io$/);
   const first = location.pathname.split('/')[1];
   $('footer').append(
-    h('p', {}, `Версии и размеры взяты из манифестов winget, обновлено ${date.replace(/\s?г\.$/, '')} года. Размер показан для установщика: на диске программа займёт больше.`),
+    h('p', {}, `Версии и размеры взяты из манифестов winget, обновлено ${longDate(data.updated)}. Размер показан для установщика: на диске программа займёт больше.`),
+    h('p', {}, 'Порядок по популярности составлен по данным каталога ', h('a', { href: 'https://winstall.app/' }, 'winstall.app'), '.'),
     h('p', {}, 'Сайт не хранит и не раздаёт программы: winget скачивает их у издателей и сверяет контрольную сумму. Названия и логотипы принадлежат их владельцам. ',
       repo && h('a', { href: `https://github.com/${repo[1]}/${first || `${repo[1]}.github.io`}` }, 'Исходный код на GitHub')));
 }
@@ -783,11 +892,18 @@ async function start() {
   })).filter((c) => c.apps.length);
   packs = catalog.packs.map((p) => ({ ...p, apps: p.apps.map((id) => apps.get(id)).filter(Boolean) })).filter((p) => p.apps.length);
 
+  popularOn = longDate(data.popularOn);
+
   const savedSystem = store.get('system');
   system = SYSTEMS.includes(savedSystem) ? savedSystem : await detectSystem();
   $('system').value = system;
   shell = store.get('shell') === 'cmd' ? 'cmd' : 'powershell';
-  for (const [k, v] of Object.entries(store.get('options') ?? {})) if (k in options) options[k] = Boolean(v);
+  const saved = store.get('options') ?? {};
+  for (const k of ['silent', 'agree', 'noUpgrade']) if (k in saved) options[k] = Boolean(saved[k]);
+  if (FORMATS.includes(saved.format)) options.format = saved.format;
+  else if (saved.single === true) options.format = 'single'; // так этот выбор хранила прошлая версия сайта
+  const savedSort = store.get('sort');
+  if (Object.hasOwn(SORTS, savedSort ?? '')) sort = savedSort;
 
   $('search').placeholder = `Найти среди ${data.total.toLocaleString('ru-RU')} пакетов winget`;
   renderPacks();
@@ -795,8 +911,10 @@ async function start() {
   bind();
   renderFooter(data);
   $('packs').hidden = false;
-  const saved = splitSet(store.get('set') ?? '');
-  await Promise.all([openSet(saved.known, saved.rest), openFromLink()]);
+  const mine = splitSet(store.get('set') ?? '');
+  const opening = [openSet(mine.known, mine.rest), openFromLink()];
+  if (sort !== 'pick') arrange(); // не ждём индекс winget: список не должен переставляться под рукой
+  await Promise.all(opening);
 }
 
 bindShell();

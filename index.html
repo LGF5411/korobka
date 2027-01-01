@@ -8,7 +8,7 @@
 <meta name="description" content="Каталог программ для Windows с версиями и размерами. Отметьте нужное или возьмите готовый набор и получите одну команду winget install.">
 <meta property="og:title" content="Коробка: программы для Windows одной командой">
 <meta property="og:description" content="Каталог программ, готовые наборы и одна команда winget, которая всё установит.">
-<meta name="theme-color" content="#ffc400">
+<meta name="theme-color" content="#1f2226">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/sofia-sans-extra-condensed-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/sofia-sans-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
@@ -23,14 +23,14 @@
 
 <div class="layout">
   <nav class="rail" aria-label="Категории">
-    <a class="logo" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 10 16 4l13 6v13l-13 6-13-6z" fill="#ffc400"/><path d="M3 10l13 6 13-6M16 16v13" fill="none" stroke="#16191c" stroke-width="2.2" stroke-linejoin="round"/></svg>Коробка</a>
+    <a class="logo" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 10 16 4l13 6v13l-13 6-13-6z" fill="#e9b65a"/><path d="M3 10l13 6 13-6M16 16v13" fill="none" stroke="#3a2c12" stroke-width="2" stroke-linejoin="round"/></svg>Коробка</a>
     <ul id="rail"></ul>
   </nav>
 
   <main id="main">
     <header class="intro">
       <div class="intro-text">
-        <a class="logo logo-top" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 10 16 4l13 6v13l-13 6-13-6z" fill="#ffc400"/><path d="M3 10l13 6 13-6M16 16v13" fill="none" stroke="#16191c" stroke-width="2.2" stroke-linejoin="round"/></svg>Коробка</a>
+        <a class="logo logo-top" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 10 16 4l13 6v13l-13 6-13-6z" fill="#e9b65a"/><path d="M3 10l13 6 13-6M16 16v13" fill="none" stroke="#3a2c12" stroke-width="2" stroke-linejoin="round"/></svg>Коробка</a>
         <h1>Отметьте программы, заберите одну команду</h1>
         <p>Вставьте её в Терминал, и Windows сама скачает и поставит всё через winget. Он уже встроен в Windows 10 и 11.</p>
       </div>
@@ -43,19 +43,28 @@
         <span class="sr">Найти программу</span>
         <input id="search" type="search" placeholder="Найти программу" autocomplete="off" spellcheck="false">
       </label>
-      <label class="field jump"><span>Категория</span><select id="jump" aria-label="Категория"></select></label>
-      <label class="field"><span>Windows</span>
+      <label class="field jump"><select id="jump" aria-label="Категория"></select></label>
+      <label class="field">
+        <select id="sort" aria-label="Порядок программ">
+          <option value="pick">Без сортировки</option>
+          <option value="popular">По популярности</option>
+          <option value="light">Сначала лёгкие</option>
+          <option value="heavy">Сначала тяжёлые</option>
+        </select>
+      </label>
+      <label class="field">
         <select id="system" aria-label="Разрядность Windows">
-          <option value="x64">64-разрядная</option>
-          <option value="x86">32-разрядная</option>
-          <option value="arm64">ARM64</option>
+          <option value="x64">Windows 64-бит</option>
+          <option value="x86">Windows 32-бит</option>
+          <option value="arm64">Windows ARM64</option>
         </select>
       </label>
     </div>
 
     <p class="status sr" id="found" role="status"></p>
+    <p class="sort-note" id="sort-note" role="status" hidden></p>
     <section id="packs" class="packs" hidden aria-labelledby="packs-title">
-      <div class="head"><h2 id="packs-title">Готовые наборы</h2><p>Добавьте набор целиком, потом уберите из него лишнее.</p></div>
+      <div class="head"><h2 id="packs-title">Готовые наборы</h2><p>Нажмите на карточку, чтобы посмотреть состав и выбрать нужное.</p></div>
       <div class="pack-grid" id="pack-grid"></div>
     </section>
     <div id="catalog"></div>
@@ -91,9 +100,16 @@
             <label><input type="radio" name="shell" value="powershell" checked><span>PowerShell</span></label>
             <label><input type="radio" name="shell" value="cmd"><span>cmd</span></label>
           </fieldset>
+          <select id="format" aria-label="Вид команды" aria-describedby="format-note">
+            <option value="loop">Циклом</option>
+            <option value="lines">По строкам</option>
+            <option value="single">Одним вызовом</option>
+          </select>
         </div>
         <pre id="command" tabindex="0" aria-label="Команда для установки"></pre>
-        <p id="too-long" class="too-long" role="status" hidden>Для cmd команда слишком длинная. Переключитесь на PowerShell или скачайте файл .cmd.</p>
+        <p id="too-long" class="too-long" role="status" hidden>Для cmd такая строка слишком длинная. Выберите вид «По строкам», PowerShell или скачайте файл .cmd.</p>
+        <p id="format-note" class="note"></p>
+        <label class="opt"><input type="checkbox" data-opt="silent"><span>Тихая установка <small>без окон с ходом установки</small></span></label>
         <div id="user-part" hidden>
           <p id="user-note"></p>
           <pre id="user-command" tabindex="0" aria-label="Команда без прав администратора"></pre>
@@ -101,27 +117,27 @@
         </div>
       </div>
 
-      <button type="button" class="main-action" id="copy" disabled>Скопировать команду</button>
-      <div class="actions">
-        <button type="button" class="ghost" id="download" disabled>Скачать файл .cmd</button>
-        <button type="button" class="ghost" id="share" disabled>Ссылка на набор</button>
-      </div>
-
-      <details class="fold"><summary>Параметры команды</summary>
-        <label class="opt"><input type="checkbox" data-opt="silent"><span>Без окон установщиков <small>программы ставятся с настройками по умолчанию</small></span></label>
+      <details class="fold"><summary>Ещё параметры</summary>
         <label class="opt"><input type="checkbox" data-opt="agree"><span>Принимать лицензии автоматически <small>иначе winget спросит о каждой</small></span></label>
         <label class="opt"><input type="checkbox" data-opt="noUpgrade"><span>Не обновлять то, что уже стоит <small>по умолчанию winget поставит свежую версию</small></span></label>
-        <label class="opt"><input type="checkbox" data-opt="single"><span>Всё одним вызовом winget <small>короче, но если одна программа не подойдёт, не поставится ни одна; нужен winget 1.5 или новее</small></span></label>
       </details>
       <details class="fold" id="howto"><summary>Как запустить</summary>
         <ol>
-          <li>Нажмите правой кнопкой на «Пуск» и выберите «Терминал (администратор)» или «Windows PowerShell (администратор)».</li>
+          <li id="howto-open">Нажмите правой кнопкой на «Пуск» и выберите «Терминал (администратор)» или «Windows PowerShell (администратор)».</li>
           <li>Вставьте команду: Ctrl+V или правая кнопка мыши.</li>
           <li>Нажмите Enter и подождите. Окно покажет, что уже установлено.</li>
         </ol>
         <p>Если Windows не знает команду winget, обновите «Установщик приложения» в <a href="https://apps.microsoft.com/detail/9NBLGGH4NNS1" target="_blank" rel="noopener">Microsoft Store</a>.</p>
         <p>Файл .cmd делает то же самое двойным щелчком: сам попросит права и в конце назовёт программы, которые не установились.</p>
       </details>
+
+      <div class="box-foot">
+        <button type="button" class="main-action" id="copy" disabled>Скопировать команду</button>
+        <div class="actions">
+          <button type="button" class="ghost" id="download" disabled>Скачать файл .cmd</button>
+          <button type="button" class="ghost" id="share" disabled>Ссылка на набор</button>
+        </div>
+      </div>
     </div>
   </aside>
 </div>

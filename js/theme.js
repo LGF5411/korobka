@@ -2,5 +2,7 @@
 (() => {
   let saved = null;
   try { saved = localStorage.getItem('box:theme'); } catch { /* хранилище закрыто */ }
-  if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+  const dark = matchMedia('(prefers-color-scheme: dark)');
+  const own = saved === 'light' || saved === 'dark';
+  document.documentElement.dataset.theme = own ? saved : dark.matches ? 'dark' : 'light';
 })();

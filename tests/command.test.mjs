@@ -1,33 +1,44 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import { archChoices, buildCmdFile, buildLines, buildPlan, decodeSet, encodeSet, fitsShell, isSafeId, joinLines, sizeFor, toItems } from '../js/command.js';
+import { FORMATS, archChoices, buildCmdFile, buildLines, buildPlan, decodeSet, encodeSet, fitsShell, isSafeId, joinLines, sizeFor, toItems } from '../js/command.js';
 import { treemap, withFloor } from '../js/treemap.js';
 
 const all = { silent: true, agree: true };
 const TAIL = '--exact --source winget --silent --accept-package-agreements --accept-source-agreements';
 
 test('одна программа — обычная команда winget', () => {
-  assert.deepEqual(buildLines([{ id: 'Git.Git' }], all), [`winget install Git.Git ${TAIL}`]);
-  assert.deepEqual(buildLines([{ id: 'Git.Git' }], all, 'cmd'), [`winget install Git.Git ${TAIL}`]);
+  assert.deepEqual(buildLines([{ id: 'Git.Git' }], all), [`winget install --id Git.Git ${TAIL}`]);
+  assert.deepEqual(buildLines([{ id: 'Git.Git' }], all, 'cmd'), [`winget install --id Git.Git ${TAIL}`]);
 });
 
 test('несколько программ ставятся по очереди и не зависят друг от друга', () => {
   const items = [{ id: '7zip.7zip' }, { id: 'Git.Git' }];
-  assert.deepEqual(buildLines(items, all), [`foreach ($id in '7zip.7zip', 'Git.Git') { winget install $id ${TAIL} }`]);
-  assert.deepEqual(buildLines(items, all, 'cmd'), [`(for %i in (7zip.7zip Git.Git) do @winget install %i ${TAIL})`]);
-  assert.deepEqual(buildLines(items, { ...all, single: true }), [`winget install 7zip.7zip Git.Git ${TAIL}`]);
+  assert.deepEqual(buildLines(items, all), [`foreach ($id in '7zip.7zip', 'Git.Git') { winget install --id $id ${TAIL} }`]);
+  assert.deepEqual(buildLines(items, all, 'cmd'), [`(for %i in (7zip.7zip Git.Git) do @winget install --id %i ${TAIL})`]);
+});
+
+test('вид команды: одним вызовом и по строке на программу', () => {
+  const items = [{ id: '7zip.7zip' }, { id: 'B.B', arch: 'x86' }, { id: 'Git.Git' }];
+  // --id берёт одно значение: с двумя ID winget не находит ничего.
+  assert.deepEqual(buildLines(items, { ...all, format: 'single' })[0], `winget install 7zip.7zip Git.Git ${TAIL}`);
+  for (const shell of ['powershell', 'cmd']) {
+    const lines = buildLines(items, { ...all, format: 'lines' }, shell);
+    assert.equal(lines.length, 3);
+    assert.ok(lines.every((l) => /^winget install --id \S+ --exact .* --silent /.test(l)));
+    assert.equal(joinLines(lines, shell, 'lines').split('\n').length, 3);
+  }
 });
 
 test('другая разрядность, тип установщика и магазин идут отдельными командами', () => {
   const lines = buildLines([
     { id: 'A.A' }, { id: 'B.B', arch: 'x86' }, { id: '9NKSQGP7F2NH', source: 'msstore' }, { id: 'C.C' }, { id: 'D.D', type: 'exe', force: true },
-  ], { single: true });
+  ], { format: 'single' });
   assert.deepEqual(lines, [
     'winget install A.A C.C --exact --source winget',
-    'winget install B.B --exact --source winget --architecture x86',
-    'winget install 9NKSQGP7F2NH --exact --source msstore',
-    'winget install D.D --exact --source winget --installer-type exe --force',
+    'winget install --id B.B --exact --source winget --architecture x86',
+    'winget install --id 9NKSQGP7F2NH --exact --source msstore',
+    'winget install --id D.D --exact --source winget --installer-type exe --force',
   ]);
   assert.equal(joinLines(lines, 'cmd').split(' & ').length, 4);
   assert.equal(joinLines(lines, 'powershell').split('; ').length, 4);
@@ -36,8 +47,8 @@ test('другая разрядность, тип установщика и ма
 
 test('длинный список делится на части и ничего не теряет', () => {
   const items = Array.from({ length: 600 }, (_, i) => ({ id: `Publisher.Application${i}` }));
-  for (const shell of ['powershell', 'cmd']) for (const single of [true, false]) {
-    const lines = buildLines(items, { ...all, single }, shell);
+  for (const shell of ['powershell', 'cmd']) for (const format of FORMATS) {
+    const lines = buildLines(items, { ...all, format }, shell);
     assert.ok(lines.length > 1);
     assert.ok(lines.every((l) => l.length <= 7500));
     assert.deepEqual(lines.flatMap((l) => l.match(/Publisher\.Application\d+/g)), items.map((i) => i.id));
@@ -48,6 +59,7 @@ test('cmd не принимает строку длиннее 8191 знака', 
   const lines = ['a'.repeat(5000), 'b'.repeat(5000)];
   assert.equal(fitsShell(lines, 'cmd'), false);
   assert.equal(fitsShell(lines, 'powershell'), true);
+  assert.equal(fitsShell(lines, 'cmd', 'lines'), true);
   assert.equal(fitsShell(lines.slice(1), 'cmd'), true);
 });
 

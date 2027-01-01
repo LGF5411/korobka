@@ -1,7 +1,7 @@
-// Обновляет data/apps.json (версии, размеры, разрядности), data/index.json (все ID winget)
+// Обновляет data/apps.json (версии, размеры, разрядности, популярность), data/index.json (все ID winget)
 // и докачивает недостающие иконки. Запуск: npm run update [-- --icons] [-- --only id,id]
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
-import { loadIcon } from './lib/icons.mjs';
+import { loadIcon, needsPlate } from './lib/icons.mjs';
 import { bestIcon, findPackage, hasArch, loadManifest, openIndex, pickInstaller, readJson, remoteSize, request } from './lib/winget.mjs';
 
 const ARCHES = ['x64', 'x86', 'arm64'];
@@ -173,7 +173,10 @@ async function worker() {
       if (Object.values(out.arch).some((s) => s == null)) problems.push(`${app.id}: неизвестен размер`);
       const file = iconFile(app.id);
       await icon(app, file, icons, homepage);
-      if (existsSync(file)) out.icon = file;
+      if (existsSync(file)) {
+        out.icon = file;
+        if (await needsPlate(file).catch(() => false)) out.plate = true;
+      }
       result[app.id] = out;
     } catch (e) {
       problems.push(`${app.id}: ${e.message}`);
@@ -190,6 +193,14 @@ async function worker() {
   }
 }
 await Promise.all(Array.from({ length: 24 }, worker));
+// Популярность не скачиваем: это снимок, который правят вручную (почему так, написано в самом файле).
+const popularity = readJson('catalog/popularity.json');
+for (const a of apps) {
+  if (!result[a.id]) continue;
+  const n = popularity.downloads[popularity.near[a.id] ?? a.id];
+  if (n == null) delete result[a.id].popular;
+  else result[a.id].popular = n;
+}
 
 const all = db.prepare('select id, name from packages order by id collate nocase').all();
 const sorted = Object.fromEntries(apps.filter((a) => result[a.id]).map((a) => [a.id, result[a.id]]));
@@ -200,7 +211,7 @@ if (failed.length > limit || gone.length > limit) {
   process.exit(1);
 }
 const today = new Date().toISOString().slice(0, 10);
-writeFileSync('data/apps.json', JSON.stringify({ updated: only ? old.updated ?? today : today, total: all.length, apps: sorted }, null, 1) + '\n');
+writeFileSync('data/apps.json', JSON.stringify({ updated: only ? old.updated ?? today : today, popularOn: popularity.date, total: all.length, apps: sorted }, null, 1) + '\n');
 writeFileSync('data/index.json', '[\n' + all.map((r) => JSON.stringify(r.name === r.id ? [r.id] : [r.id, r.name])).join(',\n') + '\n]\n');
 
 console.log(`Обновлено программ: ${wanted.length - failed.length - gone.length} из ${wanted.length}, в индексе winget ${all.length}`);

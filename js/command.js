@@ -8,7 +8,7 @@ export const isSafeId = (id) => /^[\p{L}\p{N}][\p{L}\p{N}.+_-]{0,127}$/u.test(id
 
 /**
  * @typedef {{ id: string, arch?: string|null, type?: string|null, force?: boolean, source?: string, noAdmin?: boolean, name?: string }} Item
- * @typedef {{ silent?: boolean, agree?: boolean, noUpgrade?: boolean, single?: boolean }} Options
+ * @typedef {{ silent?: boolean, agree?: boolean, noUpgrade?: boolean, format?: 'loop'|'lines'|'single' }} Options
  * @typedef {{ arch: object, variants?: object, skip?: object, auto?: object, together?: boolean }} App
  */
 
@@ -24,13 +24,19 @@ function flags({ arch, type, force, source }, opts) {
 }
 
 /**
- * Несколько ID в одном `winget install` связаны: если для одного нет установщика, winget не ставит ни одного.
- * Поэтому по умолчанию это цикл, где программы ставятся по очереди и не мешают друг другу.
+ * Виды команды:
+ * - loop: цикл, программы ставятся по очереди и не мешают друг другу;
+ * - lines: то же самое, но отдельной строкой на программу;
+ * - single: все ID в одном вызове. Если для одного нет установщика, winget не ставит ни одного.
+ *   Флаг --id здесь нельзя: он берёт только одно значение, и winget отвечает «пакеты не найдены».
  */
-function command(ids, tail, shell, single) {
-  if (ids.length === 1 || single) return `winget install ${ids.join(' ')} ${tail}`;
-  if (shell === 'cmd') return `(for %i in (${ids.join(' ')}) do @winget install %i ${tail})`;
-  return `foreach ($id in ${ids.map((id) => `'${id}'`).join(', ')}) { winget install $id ${tail} }`;
+export const FORMATS = ['loop', 'lines', 'single'];
+
+function command(ids, tail, shell, format) {
+  if (ids.length === 1) return `winget install --id ${ids[0]} ${tail}`;
+  if (format === 'single') return `winget install ${ids.join(' ')} ${tail}`;
+  if (shell === 'cmd') return `(for %i in (${ids.join(' ')}) do @winget install --id %i ${tail})`;
+  return `foreach ($id in ${ids.map((id) => `'${id}'`).join(', ')}) { winget install --id $id ${tail} }`;
 }
 
 /** Группирует программы: в одной команде могут быть только общие источник, разрядность и тип установщика. */
@@ -49,12 +55,13 @@ export function buildLines(items, opts = {}, shell = 'powershell') {
     const tail = flags(g, opts);
     let ids = [];
     const flush = () => {
-      if (ids.length) lines.push(command(ids, tail, shell, opts.single));
+      if (ids.length) lines.push(command(ids, tail, shell, opts.format));
       ids = [];
     };
     for (const id of g.ids) {
       ids.push(id);
-      if (command(ids, tail, shell, opts.single).length > MAX_LINE) {
+      if (opts.format === 'lines') flush();
+      else if (command(ids, tail, shell, opts.format).length > MAX_LINE) {
         ids.pop();
         flush();
         ids.push(id);
@@ -73,11 +80,11 @@ export function buildPlan(items, opts = {}, shell = 'powershell') {
   };
 }
 
-/** Одна строка для вставки: так winget не «съест» следующие команды из буфера ввода. */
-export const joinLines = (lines, shell) => lines.join(shell === 'cmd' ? ' & ' : '; ');
+/** Обычно это одна строка: так winget не «съест» следующие команды из буфера ввода. По строкам — только если попросили. */
+export const joinLines = (lines, shell, format) => lines.join(format === 'lines' ? '\n' : shell === 'cmd' ? ' & ' : '; ');
 
 /** cmd не примет строку длиннее 8191 знака; PowerShell такого предела не имеет. */
-export const fitsShell = (lines, shell) => shell !== 'cmd' || joinLines(lines, shell).length <= 8000;
+export const fitsShell = (lines, shell, format) => shell !== 'cmd' || format === 'lines' || joinLines(lines, shell).length <= 8000;
 
 // Программа уже стоит: 0x8A150061, 0x8A15010D; обновлять нечего: 0x8A15002B.
 const ALREADY = [-1978335135, -1978334963, -1978335189];

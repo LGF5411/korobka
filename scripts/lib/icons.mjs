@@ -52,6 +52,25 @@ export async function normalize(buf) {
     .toBuffer();
 }
 
+const linear = (c) => ((c /= 255) <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4);
+const luminance = (r, g, b) => 0.2126 * linear(r) + 0.7152 * linear(g) + 0.0722 * linear(b);
+const DARK_CARD = luminance(0x2c, 0x30, 0x35); // --card тёмной темы
+
+/** Тёмный значок на прозрачном фоне пропадёт в тёмной теме: таким сайт подкладывает светлую плашку. */
+export async function needsPlate(file) {
+  const px = await sharp(file).resize(48, 48).ensureAlpha().raw().toBuffer();
+  let solid = 0, visible = 0;
+  for (let i = 0; i < px.length; i += 4) {
+    if (px[i + 3] < 128) continue;
+    solid++;
+    const l = luminance(px[i], px[i + 1], px[i + 2]);
+    if ((Math.max(l, DARK_CARD) + 0.05) / (Math.min(l, DARK_CARD) + 0.05) >= 1.7) visible++;
+  }
+  const area = px.length / 4;
+  // Третье условие бережёт тонкие яркие рисунки: площади у них мало, но видно их и без плашки.
+  return solid / area < 0.75 && visible / area < 0.14 && visible / solid < 0.6;
+}
+
 export async function loadIcon({ app, file, manifestIcons, override, homepage }) {
   const id = app.variants ? Object.values(app.variants)[0] : app.id;
   const own = manifestIcons.filter((u) => !PLACEHOLDERS.some((p) => u.includes(p)));
