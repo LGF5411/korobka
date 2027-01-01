@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31",
- "total": 19242,
+ "updated": "2027-01-01",
+ "total": 19543,
  "apps": {
   "vcredist-v14": {
    "arch": {
@@ -1221,12 +1221,12 @@
    "icon": "icons/clsid2-mpc-hc.webp"
   },
   "PeterPawlowski.foobar2000": {
-   "version": "2.26.5",
+   "version": "2.26.6",
    "publisher": "Peter Pawlowski",
    "arch": {
-    "x64": 8366360,
-    "x86": 7320392,
-    "arm64": 7354424
+    "x64": 8410744,
+    "x86": 7354384,
+    "arm64": 7393592
    },
    "icon": "icons/peterpawlowski-foobar2000.webp"
   },
