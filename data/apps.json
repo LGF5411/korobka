@@ -1,7 +1,7 @@
 {
  "updated": "2027-01-01",
  "popularOn": "2027-01-01",
- "total": 19543,
+ "total": 20479,
  "apps": {
   "vcredist-v14": {
    "arch": {
@@ -4389,11 +4389,11 @@
    "popular": 2574
   },
   "JanDeDobbeleer.OhMyPosh": {
-   "version": "33.6.1",
+   "version": "33.7.0",
    "publisher": "Jan De Dobbeleer",
    "arch": {
-    "x64": 6158384,
-    "arm64": 5499043
+    "x64": 6177772,
+    "arm64": 5512781
    },
    "icon": "icons/jandedobbeleer-ohmyposh.webp",
    "popular": 410
