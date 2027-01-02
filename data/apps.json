@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "popularOn": "2027-01-01",
- "total": 20479,
+ "total": 21180,
  "apps": {
   "vcredist-v14": {
    "arch": {
@@ -930,10 +930,10 @@
    "popular": 89
   },
   "Evernote.Evernote": {
-   "version": "11.48.3",
+   "version": "11.49.3",
    "publisher": "Evernote Corporation",
    "arch": {
-    "any": 457213632
+    "any": 459482368
    },
    "icon": "icons/evernote-evernote.webp",
    "popular": 134
